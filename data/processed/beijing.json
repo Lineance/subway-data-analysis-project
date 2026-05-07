@@ -1,0 +1,6081 @@
+{
+  "lines": [
+    {
+      "line_name": "S1线",
+      "line_color": "B35A1F",
+      "station_count": 8
+    },
+    {
+      "line_name": "1号线八通线",
+      "line_color": "CC0000",
+      "station_count": 35
+    },
+    {
+      "line_name": "2号线",
+      "line_color": "0065B3",
+      "station_count": 18
+    },
+    {
+      "line_name": "3号线",
+      "line_color": "E3002A",
+      "station_count": 10
+    },
+    {
+      "line_name": "4号线大兴线",
+      "line_color": "008187",
+      "station_count": 35
+    },
+    {
+      "line_name": "5号线",
+      "line_color": "A61D7F",
+      "station_count": 23
+    },
+    {
+      "line_name": "6号线",
+      "line_color": "D0970A",
+      "station_count": 35
+    },
+    {
+      "line_name": "7号线",
+      "line_color": "F9BE58",
+      "station_count": 30
+    },
+    {
+      "line_name": "8号线",
+      "line_color": "018237",
+      "station_count": 35
+    },
+    {
+      "line_name": "9号线",
+      "line_color": "86B81C",
+      "station_count": 13
+    },
+    {
+      "line_name": "10号线",
+      "line_color": "019AC3",
+      "station_count": 45
+    },
+    {
+      "line_name": "11号线",
+      "line_color": "EE3F42",
+      "station_count": 4
+    },
+    {
+      "line_name": "12号线",
+      "line_color": "B35A1F",
+      "station_count": 20
+    },
+    {
+      "line_name": "13号线",
+      "line_color": "FCD600",
+      "station_count": 17
+    },
+    {
+      "line_name": "14号线",
+      "line_color": "E4A8A3",
+      "station_count": 33
+    },
+    {
+      "line_name": "15号线",
+      "line_color": "793E8C",
+      "station_count": 20
+    },
+    {
+      "line_name": "16号线",
+      "line_color": "6CB46B",
+      "station_count": 30
+    },
+    {
+      "line_name": "17号线",
+      "line_color": "00AD8E",
+      "station_count": 20
+    },
+    {
+      "line_name": "18号线",
+      "line_color": "786DAF",
+      "station_count": 11
+    },
+    {
+      "line_name": "19号线",
+      "line_color": "B97CAF",
+      "station_count": 10
+    },
+    {
+      "line_name": "昌平线",
+      "line_color": "EB81B9",
+      "station_count": 20
+    },
+    {
+      "line_name": "大兴机场线",
+      "line_color": "2249A3",
+      "station_count": 3
+    },
+    {
+      "line_name": "房山线",
+      "line_color": "EE782E",
+      "station_count": 16
+    },
+    {
+      "line_name": "首都机场线",
+      "line_color": "A49ABD",
+      "station_count": 5
+    },
+    {
+      "line_name": "西郊线",
+      "line_color": "FC0601",
+      "station_count": 6
+    },
+    {
+      "line_name": "燕房线",
+      "line_color": "EE782E",
+      "station_count": 9
+    },
+    {
+      "line_name": "亦庄线",
+      "line_color": "F0087D",
+      "station_count": 14
+    }
+  ],
+  "stations": [
+    {
+      "station_name": "苹果园",
+      "original_name": "苹果园",
+      "longitude": 116.178945,
+      "latitude": 39.925686,
+      "line_name": "S1线",
+      "sequence": 0,
+      "is_transfer": true,
+      "transfer_lines": [
+        "6号线",
+        "S1线"
+      ]
+    },
+    {
+      "station_name": "金安桥",
+      "original_name": "金安桥",
+      "longitude": 116.162586,
+      "latitude": 39.923298,
+      "line_name": "S1线",
+      "sequence": 1,
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "6号线",
+        "S1线"
+      ]
+    },
+    {
+      "station_name": "四道桥",
+      "original_name": "四道桥",
+      "longitude": 116.13401,
+      "latitude": 39.91603,
+      "line_name": "S1线",
+      "sequence": 2,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "桥户营",
+      "original_name": "桥户营",
+      "longitude": 116.125809,
+      "latitude": 39.912383,
+      "line_name": "S1线",
+      "sequence": 3,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "上岸",
+      "original_name": "上岸",
+      "longitude": 116.122225,
+      "latitude": 39.905138,
+      "line_name": "S1线",
+      "sequence": 4,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "栗园庄",
+      "original_name": "栗园庄",
+      "longitude": 116.123254,
+      "latitude": 39.89578,
+      "line_name": "S1线",
+      "sequence": 5,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "小园",
+      "original_name": "小园",
+      "longitude": 116.114443,
+      "latitude": 39.890465,
+      "line_name": "S1线",
+      "sequence": 6,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "石厂",
+      "original_name": "石厂",
+      "longitude": 116.100334,
+      "latitude": 39.889378,
+      "line_name": "S1线",
+      "sequence": 7,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "古城",
+      "original_name": "古城",
+      "longitude": 116.190337,
+      "latitude": 39.90745,
+      "line_name": "1号线八通线",
+      "sequence": 0,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "八角游乐园",
+      "original_name": "八角游乐园",
+      "longitude": 116.212684,
+      "latitude": 39.907442,
+      "line_name": "1号线八通线",
+      "sequence": 1,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "八宝山",
+      "original_name": "八宝山",
+      "longitude": 116.235948,
+      "latitude": 39.90744,
+      "line_name": "1号线八通线",
+      "sequence": 2,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "玉泉路",
+      "original_name": "玉泉路",
+      "longitude": 116.252888,
+      "latitude": 39.907433,
+      "line_name": "1号线八通线",
+      "sequence": 3,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "五棵松",
+      "original_name": "五棵松",
+      "longitude": 116.273987,
+      "latitude": 39.907456,
+      "line_name": "1号线八通线",
+      "sequence": 4,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "万寿路",
+      "original_name": "万寿路",
+      "longitude": 116.294765,
+      "latitude": 39.907474,
+      "line_name": "1号线八通线",
+      "sequence": 5,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "公主坟",
+      "original_name": "公主坟",
+      "longitude": 116.309919,
+      "latitude": 39.907469,
+      "line_name": "1号线八通线",
+      "sequence": 6,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "1号线八通线"
+      ]
+    },
+    {
+      "station_name": "军事博物馆",
+      "original_name": "军事博物馆",
+      "longitude": 116.321459,
+      "latitude": 39.907422,
+      "line_name": "1号线八通线",
+      "sequence": 7,
+      "is_transfer": true,
+      "transfer_lines": [
+        "1号线八通线",
+        "9号线"
+      ]
+    },
+    {
+      "station_name": "木樨地",
+      "original_name": "木樨地",
+      "longitude": 116.337583,
+      "latitude": 39.907379,
+      "line_name": "1号线八通线",
+      "sequence": 8,
+      "is_transfer": true,
+      "transfer_lines": [
+        "16号线",
+        "1号线八通线"
+      ]
+    },
+    {
+      "station_name": "南礼士路",
+      "original_name": "南礼士路",
+      "longitude": 116.352583,
+      "latitude": 39.907234,
+      "line_name": "1号线八通线",
+      "sequence": 9,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "复兴门",
+      "original_name": "复兴门",
+      "longitude": 116.356866,
+      "latitude": 39.907242,
+      "line_name": "1号线八通线",
+      "sequence": 10,
+      "is_transfer": true,
+      "transfer_lines": [
+        "1号线八通线",
+        "2号线"
+      ]
+    },
+    {
+      "station_name": "西单",
+      "original_name": "西单",
+      "longitude": 116.374072,
+      "latitude": 39.907383,
+      "line_name": "1号线八通线",
+      "sequence": 11,
+      "is_transfer": true,
+      "transfer_lines": [
+        "1号线八通线",
+        "4号线大兴线"
+      ]
+    },
+    {
+      "station_name": "天安门西",
+      "original_name": "天安门西",
+      "longitude": 116.391278,
+      "latitude": 39.907472,
+      "line_name": "1号线八通线",
+      "sequence": 12,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "天安门东",
+      "original_name": "天安门东",
+      "longitude": 116.401216,
+      "latitude": 39.90778,
+      "line_name": "1号线八通线",
+      "sequence": 13,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "王府井",
+      "original_name": "王府井",
+      "longitude": 116.411571,
+      "latitude": 39.908069,
+      "line_name": "1号线八通线",
+      "sequence": 14,
+      "is_transfer": true,
+      "transfer_lines": [
+        "1号线八通线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "东单",
+      "original_name": "东单",
+      "longitude": 116.41848,
+      "latitude": 39.908325,
+      "line_name": "1号线八通线",
+      "sequence": 15,
+      "is_transfer": true,
+      "transfer_lines": [
+        "1号线八通线",
+        "5号线"
+      ]
+    },
+    {
+      "station_name": "建国门",
+      "original_name": "建国门",
+      "longitude": 116.435806,
+      "latitude": 39.908501,
+      "line_name": "1号线八通线",
+      "sequence": 16,
+      "is_transfer": true,
+      "transfer_lines": [
+        "1号线八通线",
+        "2号线"
+      ]
+    },
+    {
+      "station_name": "永安里",
+      "original_name": "永安里",
+      "longitude": 116.450305,
+      "latitude": 39.909823,
+      "line_name": "1号线八通线",
+      "sequence": 17,
+      "is_transfer": true,
+      "transfer_lines": [
+        "17号线",
+        "1号线八通线"
+      ]
+    },
+    {
+      "station_name": "国贸",
+      "original_name": "国贸",
+      "longitude": 116.461841,
+      "latitude": 39.909104,
+      "line_name": "1号线八通线",
+      "sequence": 18,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "1号线八通线"
+      ]
+    },
+    {
+      "station_name": "大望路",
+      "original_name": "大望路",
+      "longitude": 116.475783,
+      "latitude": 39.908287,
+      "line_name": "1号线八通线",
+      "sequence": 19,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "1号线八通线"
+      ]
+    },
+    {
+      "station_name": "四惠",
+      "original_name": "四惠",
+      "longitude": 116.495456,
+      "latitude": 39.908749,
+      "line_name": "1号线八通线",
+      "sequence": 20,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "四惠东",
+      "original_name": "四惠东",
+      "longitude": 116.515664,
+      "latitude": 39.908495,
+      "line_name": "1号线八通线",
+      "sequence": 21,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "高碑店",
+      "original_name": "高碑店",
+      "longitude": 116.531421,
+      "latitude": 39.909448,
+      "line_name": "1号线八通线",
+      "sequence": 22,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "传媒大学",
+      "original_name": "传媒大学",
+      "longitude": 116.554639,
+      "latitude": 39.909215,
+      "line_name": "1号线八通线",
+      "sequence": 23,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "双桥",
+      "original_name": "双桥",
+      "longitude": 116.57676,
+      "latitude": 39.91014,
+      "line_name": "1号线八通线",
+      "sequence": 24,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "管庄",
+      "original_name": "管庄",
+      "longitude": 116.599002,
+      "latitude": 39.90909,
+      "line_name": "1号线八通线",
+      "sequence": 25,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "八里桥",
+      "original_name": "八里桥",
+      "longitude": 116.618658,
+      "latitude": 39.906121,
+      "line_name": "1号线八通线",
+      "sequence": 26,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "通州北苑",
+      "original_name": "通州北苑",
+      "longitude": 116.637252,
+      "latitude": 39.903864,
+      "line_name": "1号线八通线",
+      "sequence": 27,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "果园",
+      "original_name": "果园",
+      "longitude": 116.646621,
+      "latitude": 39.893329,
+      "line_name": "1号线八通线",
+      "sequence": 28,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "九棵树",
+      "original_name": "九棵树",
+      "longitude": 116.657533,
+      "latitude": 39.890278,
+      "line_name": "1号线八通线",
+      "sequence": 29,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "梨园",
+      "original_name": "梨园",
+      "longitude": 116.66872,
+      "latitude": 39.883677,
+      "line_name": "1号线八通线",
+      "sequence": 30,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "临河里",
+      "original_name": "临河里",
+      "longitude": 116.678811,
+      "latitude": 39.875496,
+      "line_name": "1号线八通线",
+      "sequence": 31,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "土桥",
+      "original_name": "土桥",
+      "longitude": 116.686349,
+      "latitude": 39.871926,
+      "line_name": "1号线八通线",
+      "sequence": 32,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "花庄",
+      "original_name": "花庄",
+      "longitude": 116.695495,
+      "latitude": 39.856722,
+      "line_name": "1号线八通线",
+      "sequence": 33,
+      "is_transfer": true,
+      "transfer_lines": [
+        "1号线八通线",
+        "7号线"
+      ]
+    },
+    {
+      "station_name": "环球度假区",
+      "original_name": "环球度假区",
+      "longitude": 116.679099,
+      "latitude": 39.849152,
+      "line_name": "1号线八通线",
+      "sequence": 34,
+      "is_transfer": true,
+      "transfer_lines": [
+        "1号线八通线",
+        "7号线"
+      ]
+    },
+    {
+      "station_name": "积水潭",
+      "original_name": "积水潭",
+      "longitude": 116.373126,
+      "latitude": 39.948653,
+      "line_name": "2号线",
+      "sequence": 0,
+      "is_transfer": true,
+      "transfer_lines": [
+        "19号线",
+        "2号线"
+      ]
+    },
+    {
+      "station_name": "鼓楼大街",
+      "original_name": "鼓楼大街",
+      "longitude": 116.393776,
+      "latitude": 39.948972,
+      "line_name": "2号线",
+      "sequence": 1,
+      "is_transfer": true,
+      "transfer_lines": [
+        "2号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "安定门",
+      "original_name": "安定门",
+      "longitude": 116.40824,
+      "latitude": 39.94918,
+      "line_name": "2号线",
+      "sequence": 2,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "雍和宫",
+      "original_name": "雍和宫",
+      "longitude": 116.417069,
+      "latitude": 39.949336,
+      "line_name": "2号线",
+      "sequence": 3,
+      "is_transfer": true,
+      "transfer_lines": [
+        "2号线",
+        "5号线"
+      ]
+    },
+    {
+      "station_name": "东直门",
+      "original_name": "东直门",
+      "longitude": 116.435842,
+      "latitude": 39.941626,
+      "line_name": "2号线",
+      "sequence": 4,
+      "is_transfer": true,
+      "transfer_lines": [
+        "13号线",
+        "2号线",
+        "首都机场线"
+      ]
+    },
+    {
+      "station_name": "东四十条",
+      "original_name": "东四十条",
+      "longitude": 116.434137,
+      "latitude": 39.933704,
+      "line_name": "2号线",
+      "sequence": 5,
+      "is_transfer": true,
+      "transfer_lines": [
+        "2号线",
+        "3号线"
+      ]
+    },
+    {
+      "station_name": "朝阳门",
+      "original_name": "朝阳门",
+      "longitude": 116.434584,
+      "latitude": 39.924499,
+      "line_name": "2号线",
+      "sequence": 6,
+      "is_transfer": true,
+      "transfer_lines": [
+        "2号线",
+        "6号线"
+      ]
+    },
+    {
+      "station_name": "建国门",
+      "original_name": "建国门",
+      "longitude": 116.435806,
+      "latitude": 39.908501,
+      "line_name": "2号线",
+      "sequence": 7,
+      "is_transfer": true,
+      "transfer_lines": [
+        "1号线八通线",
+        "2号线"
+      ]
+    },
+    {
+      "station_name": "北京站",
+      "original_name": "北京站",
+      "longitude": 116.427287,
+      "latitude": 39.904983,
+      "line_name": "2号线",
+      "sequence": 8,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "崇文门",
+      "original_name": "崇文门",
+      "longitude": 116.417093,
+      "latitude": 39.901063,
+      "line_name": "2号线",
+      "sequence": 9,
+      "is_transfer": true,
+      "transfer_lines": [
+        "2号线",
+        "5号线"
+      ]
+    },
+    {
+      "station_name": "前门",
+      "original_name": "前门",
+      "longitude": 116.397937,
+      "latitude": 39.900192,
+      "line_name": "2号线",
+      "sequence": 10,
+      "is_transfer": true,
+      "transfer_lines": [
+        "2号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "和平门",
+      "original_name": "和平门",
+      "longitude": 116.384209,
+      "latitude": 39.900098,
+      "line_name": "2号线",
+      "sequence": 11,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "宣武门",
+      "original_name": "宣武门",
+      "longitude": 116.374314,
+      "latitude": 39.899765,
+      "line_name": "2号线",
+      "sequence": 12,
+      "is_transfer": true,
+      "transfer_lines": [
+        "2号线",
+        "4号线大兴线"
+      ]
+    },
+    {
+      "station_name": "长椿街",
+      "original_name": "长椿街",
+      "longitude": 116.363355,
+      "latitude": 39.899433,
+      "line_name": "2号线",
+      "sequence": 13,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "复兴门",
+      "original_name": "复兴门",
+      "longitude": 116.356866,
+      "latitude": 39.907242,
+      "line_name": "2号线",
+      "sequence": 14,
+      "is_transfer": true,
+      "transfer_lines": [
+        "1号线八通线",
+        "2号线"
+      ]
+    },
+    {
+      "station_name": "阜成门",
+      "original_name": "阜成门",
+      "longitude": 116.356009,
+      "latitude": 39.923686,
+      "line_name": "2号线",
+      "sequence": 15,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "车公庄",
+      "original_name": "车公庄",
+      "longitude": 116.354357,
+      "latitude": 39.932397,
+      "line_name": "2号线",
+      "sequence": 16,
+      "is_transfer": true,
+      "transfer_lines": [
+        "2号线",
+        "6号线"
+      ]
+    },
+    {
+      "station_name": "西直门",
+      "original_name": "西直门",
+      "longitude": 116.355426,
+      "latitude": 39.940474,
+      "line_name": "2号线",
+      "sequence": 17,
+      "is_transfer": true,
+      "transfer_lines": [
+        "13号线",
+        "2号线",
+        "4号线大兴线"
+      ]
+    },
+    {
+      "station_name": "东四十条",
+      "original_name": "东四十条",
+      "longitude": 116.434137,
+      "latitude": 39.933704,
+      "line_name": "3号线",
+      "sequence": 0,
+      "is_transfer": true,
+      "transfer_lines": [
+        "2号线",
+        "3号线"
+      ]
+    },
+    {
+      "station_name": "工人体育场",
+      "original_name": "工人体育场",
+      "longitude": 116.450448,
+      "latitude": 39.934058,
+      "line_name": "3号线",
+      "sequence": 1,
+      "is_transfer": true,
+      "transfer_lines": [
+        "17号线",
+        "3号线"
+      ]
+    },
+    {
+      "station_name": "团结湖",
+      "original_name": "团结湖",
+      "longitude": 116.460186,
+      "latitude": 39.933734,
+      "line_name": "3号线",
+      "sequence": 2,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "3号线"
+      ]
+    },
+    {
+      "station_name": "朝阳公园",
+      "original_name": "朝阳公园",
+      "longitude": 116.478291,
+      "latitude": 39.933492,
+      "line_name": "3号线",
+      "sequence": 3,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "3号线"
+      ]
+    },
+    {
+      "station_name": "石佛营",
+      "original_name": "石佛营",
+      "longitude": 116.498874,
+      "latitude": 39.935224,
+      "line_name": "3号线",
+      "sequence": 4,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "朝阳站",
+      "original_name": "朝阳站",
+      "longitude": 116.505761,
+      "latitude": 39.943773,
+      "line_name": "3号线",
+      "sequence": 5,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "姚家园",
+      "original_name": "姚家园",
+      "longitude": 116.527282,
+      "latitude": 39.947749,
+      "line_name": "3号线",
+      "sequence": 6,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "东坝南",
+      "original_name": "东坝南",
+      "longitude": 116.547131,
+      "latitude": 39.95214,
+      "line_name": "3号线",
+      "sequence": 7,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "东坝",
+      "original_name": "东坝",
+      "longitude": 116.547126,
+      "latitude": 39.965732,
+      "line_name": "3号线",
+      "sequence": 8,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "东坝北",
+      "original_name": "东坝北",
+      "longitude": 116.557065,
+      "latitude": 39.975633,
+      "line_name": "3号线",
+      "sequence": 9,
+      "is_transfer": true,
+      "transfer_lines": [
+        "12号线",
+        "3号线"
+      ]
+    },
+    {
+      "station_name": "天宫院",
+      "original_name": "天宫院",
+      "longitude": 116.319932,
+      "latitude": 39.670342,
+      "line_name": "4号线大兴线",
+      "sequence": 0,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "生物医药基地",
+      "original_name": "生物医药基地",
+      "longitude": 116.321662,
+      "latitude": 39.68651,
+      "line_name": "4号线大兴线",
+      "sequence": 1,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "义和庄",
+      "original_name": "义和庄",
+      "longitude": 116.319079,
+      "latitude": 39.712387,
+      "line_name": "4号线大兴线",
+      "sequence": 2,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "黄村火车站",
+      "original_name": "黄村火车站",
+      "longitude": 116.332611,
+      "latitude": 39.722966,
+      "line_name": "4号线大兴线",
+      "sequence": 3,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "黄村西大街",
+      "original_name": "黄村西大街",
+      "longitude": 116.332631,
+      "latitude": 39.731769,
+      "line_name": "4号线大兴线",
+      "sequence": 4,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "清源路",
+      "original_name": "清源路",
+      "longitude": 116.332513,
+      "latitude": 39.742724,
+      "line_name": "4号线大兴线",
+      "sequence": 5,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "枣园",
+      "original_name": "枣园",
+      "longitude": 116.332204,
+      "latitude": 39.753458,
+      "line_name": "4号线大兴线",
+      "sequence": 6,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "高米店南",
+      "original_name": "高米店南",
+      "longitude": 116.331605,
+      "latitude": 39.763489,
+      "line_name": "4号线大兴线",
+      "sequence": 7,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "高米店北",
+      "original_name": "高米店北",
+      "longitude": 116.330787,
+      "latitude": 39.773547,
+      "line_name": "4号线大兴线",
+      "sequence": 8,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "西红门",
+      "original_name": "西红门",
+      "longitude": 116.328689,
+      "latitude": 39.7898,
+      "line_name": "4号线大兴线",
+      "sequence": 9,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "新宫",
+      "original_name": "新宫",
+      "longitude": 116.365549,
+      "latitude": 39.812592,
+      "line_name": "4号线大兴线",
+      "sequence": 10,
+      "is_transfer": true,
+      "transfer_lines": [
+        "19号线",
+        "4号线大兴线"
+      ]
+    },
+    {
+      "station_name": "公益西桥",
+      "original_name": "公益西桥",
+      "longitude": 116.370796,
+      "latitude": 39.836135,
+      "line_name": "4号线大兴线",
+      "sequence": 11,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "角门西",
+      "original_name": "角门西",
+      "longitude": 116.371154,
+      "latitude": 39.84585,
+      "line_name": "4号线大兴线",
+      "sequence": 12,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "4号线大兴线"
+      ]
+    },
+    {
+      "station_name": "马家堡",
+      "original_name": "马家堡",
+      "longitude": 116.371361,
+      "latitude": 39.853109,
+      "line_name": "4号线大兴线",
+      "sequence": 13,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "北京南站",
+      "original_name": "北京南站",
+      "longitude": 116.378963,
+      "latitude": 39.865029,
+      "line_name": "4号线大兴线",
+      "sequence": 14,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "4号线大兴线"
+      ]
+    },
+    {
+      "station_name": "陶然亭",
+      "original_name": "陶然亭",
+      "longitude": 116.374383,
+      "latitude": 39.87847,
+      "line_name": "4号线大兴线",
+      "sequence": 15,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "菜市口",
+      "original_name": "菜市口",
+      "longitude": 116.374425,
+      "latitude": 39.889296,
+      "line_name": "4号线大兴线",
+      "sequence": 16,
+      "is_transfer": true,
+      "transfer_lines": [
+        "4号线大兴线",
+        "7号线"
+      ]
+    },
+    {
+      "station_name": "宣武门",
+      "original_name": "宣武门",
+      "longitude": 116.374314,
+      "latitude": 39.899765,
+      "line_name": "4号线大兴线",
+      "sequence": 17,
+      "is_transfer": true,
+      "transfer_lines": [
+        "2号线",
+        "4号线大兴线"
+      ]
+    },
+    {
+      "station_name": "西单",
+      "original_name": "西单",
+      "longitude": 116.374072,
+      "latitude": 39.907383,
+      "line_name": "4号线大兴线",
+      "sequence": 18,
+      "is_transfer": true,
+      "transfer_lines": [
+        "1号线八通线",
+        "4号线大兴线"
+      ]
+    },
+    {
+      "station_name": "灵境胡同",
+      "original_name": "灵境胡同",
+      "longitude": 116.373746,
+      "latitude": 39.915912,
+      "line_name": "4号线大兴线",
+      "sequence": 19,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "西四",
+      "original_name": "西四",
+      "longitude": 116.373332,
+      "latitude": 39.924206,
+      "line_name": "4号线大兴线",
+      "sequence": 20,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "平安里",
+      "original_name": "平安里",
+      "longitude": 116.372883,
+      "latitude": 39.933949,
+      "line_name": "4号线大兴线",
+      "sequence": 21,
+      "is_transfer": true,
+      "transfer_lines": [
+        "19号线",
+        "4号线大兴线",
+        "6号线"
+      ]
+    },
+    {
+      "station_name": "新街口",
+      "original_name": "新街口",
+      "longitude": 116.367742,
+      "latitude": 39.940667,
+      "line_name": "4号线大兴线",
+      "sequence": 22,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "西直门",
+      "original_name": "西直门",
+      "longitude": 116.355426,
+      "latitude": 39.940474,
+      "line_name": "4号线大兴线",
+      "sequence": 23,
+      "is_transfer": true,
+      "transfer_lines": [
+        "13号线",
+        "2号线",
+        "4号线大兴线"
+      ]
+    },
+    {
+      "station_name": "动物园",
+      "original_name": "动物园",
+      "longitude": 116.339031,
+      "latitude": 39.93825,
+      "line_name": "4号线大兴线",
+      "sequence": 24,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "国家图书馆",
+      "original_name": "国家图书馆",
+      "longitude": 116.32519,
+      "latitude": 39.943114,
+      "line_name": "4号线大兴线",
+      "sequence": 25,
+      "is_transfer": true,
+      "transfer_lines": [
+        "16号线",
+        "4号线大兴线",
+        "9号线"
+      ]
+    },
+    {
+      "station_name": "魏公村",
+      "original_name": "魏公村",
+      "longitude": 116.32322,
+      "latitude": 39.957904,
+      "line_name": "4号线大兴线",
+      "sequence": 26,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "人民大学",
+      "original_name": "人民大学",
+      "longitude": 116.321367,
+      "latitude": 39.966956,
+      "line_name": "4号线大兴线",
+      "sequence": 27,
+      "is_transfer": true,
+      "transfer_lines": [
+        "12号线",
+        "4号线大兴线"
+      ]
+    },
+    {
+      "station_name": "海淀黄庄",
+      "original_name": "海淀黄庄",
+      "longitude": 116.317564,
+      "latitude": 39.975996,
+      "line_name": "4号线大兴线",
+      "sequence": 28,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "4号线大兴线"
+      ]
+    },
+    {
+      "station_name": "中关村",
+      "original_name": "中关村",
+      "longitude": 116.316467,
+      "latitude": 39.983991,
+      "line_name": "4号线大兴线",
+      "sequence": 29,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "北京大学东门",
+      "original_name": "北京大学东门",
+      "longitude": 116.315842,
+      "latitude": 39.992212,
+      "line_name": "4号线大兴线",
+      "sequence": 30,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "圆明园",
+      "original_name": "圆明园",
+      "longitude": 116.310186,
+      "latitude": 39.999662,
+      "line_name": "4号线大兴线",
+      "sequence": 31,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "西苑",
+      "original_name": "西苑",
+      "longitude": 116.290908,
+      "latitude": 39.998258,
+      "line_name": "4号线大兴线",
+      "sequence": 32,
+      "is_transfer": true,
+      "transfer_lines": [
+        "16号线",
+        "4号线大兴线"
+      ]
+    },
+    {
+      "station_name": "北宫门",
+      "original_name": "北宫门",
+      "longitude": 116.277647,
+      "latitude": 40.002373,
+      "line_name": "4号线大兴线",
+      "sequence": 33,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "安河桥北",
+      "original_name": "安河桥北",
+      "longitude": 116.269956,
+      "latitude": 40.012195,
+      "line_name": "4号线大兴线",
+      "sequence": 34,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "宋家庄",
+      "original_name": "宋家庄",
+      "longitude": 116.428368,
+      "latitude": 39.845849,
+      "line_name": "5号线",
+      "sequence": 0,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "5号线",
+        "亦庄线"
+      ]
+    },
+    {
+      "station_name": "刘家窑",
+      "original_name": "刘家窑",
+      "longitude": 116.422119,
+      "latitude": 39.857521,
+      "line_name": "5号线",
+      "sequence": 1,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "蒲黄榆",
+      "original_name": "蒲黄榆",
+      "longitude": 116.423087,
+      "latitude": 39.865584,
+      "line_name": "5号线",
+      "sequence": 2,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "5号线"
+      ]
+    },
+    {
+      "station_name": "天坛东门",
+      "original_name": "天坛东门",
+      "longitude": 116.420833,
+      "latitude": 39.882558,
+      "line_name": "5号线",
+      "sequence": 3,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "磁器口",
+      "original_name": "磁器口",
+      "longitude": 116.41994,
+      "latitude": 39.893172,
+      "line_name": "5号线",
+      "sequence": 4,
+      "is_transfer": true,
+      "transfer_lines": [
+        "5号线",
+        "7号线"
+      ]
+    },
+    {
+      "station_name": "崇文门",
+      "original_name": "崇文门",
+      "longitude": 116.417093,
+      "latitude": 39.901063,
+      "line_name": "5号线",
+      "sequence": 5,
+      "is_transfer": true,
+      "transfer_lines": [
+        "2号线",
+        "5号线"
+      ]
+    },
+    {
+      "station_name": "东单",
+      "original_name": "东单",
+      "longitude": 116.41848,
+      "latitude": 39.908325,
+      "line_name": "5号线",
+      "sequence": 6,
+      "is_transfer": true,
+      "transfer_lines": [
+        "1号线八通线",
+        "5号线"
+      ]
+    },
+    {
+      "station_name": "灯市口",
+      "original_name": "灯市口",
+      "longitude": 116.417783,
+      "latitude": 39.917113,
+      "line_name": "5号线",
+      "sequence": 7,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "东四",
+      "original_name": "东四",
+      "longitude": 116.417493,
+      "latitude": 39.92437,
+      "line_name": "5号线",
+      "sequence": 8,
+      "is_transfer": true,
+      "transfer_lines": [
+        "5号线",
+        "6号线"
+      ]
+    },
+    {
+      "station_name": "张自忠路",
+      "original_name": "张自忠路",
+      "longitude": 116.417156,
+      "latitude": 39.933592,
+      "line_name": "5号线",
+      "sequence": 9,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "北新桥",
+      "original_name": "北新桥",
+      "longitude": 116.416884,
+      "latitude": 39.940782,
+      "line_name": "5号线",
+      "sequence": 10,
+      "is_transfer": true,
+      "transfer_lines": [
+        "5号线",
+        "首都机场线"
+      ]
+    },
+    {
+      "station_name": "雍和宫",
+      "original_name": "雍和宫",
+      "longitude": 116.417069,
+      "latitude": 39.949336,
+      "line_name": "5号线",
+      "sequence": 11,
+      "is_transfer": true,
+      "transfer_lines": [
+        "2号线",
+        "5号线"
+      ]
+    },
+    {
+      "station_name": "和平里北街",
+      "original_name": "和平里北街",
+      "longitude": 116.418504,
+      "latitude": 39.958734,
+      "line_name": "5号线",
+      "sequence": 12,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "和平西桥",
+      "original_name": "和平西桥",
+      "longitude": 116.41797,
+      "latitude": 39.968258,
+      "line_name": "5号线",
+      "sequence": 13,
+      "is_transfer": true,
+      "transfer_lines": [
+        "12号线",
+        "5号线"
+      ]
+    },
+    {
+      "station_name": "惠新西街南口",
+      "original_name": "惠新西街南口",
+      "longitude": 116.417537,
+      "latitude": 39.977121,
+      "line_name": "5号线",
+      "sequence": 14,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "5号线"
+      ]
+    },
+    {
+      "station_name": "惠新西街北口",
+      "original_name": "惠新西街北口",
+      "longitude": 116.417028,
+      "latitude": 39.987836,
+      "line_name": "5号线",
+      "sequence": 15,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "大屯路东",
+      "original_name": "大屯路东",
+      "longitude": 116.417377,
+      "latitude": 40.003841,
+      "line_name": "5号线",
+      "sequence": 16,
+      "is_transfer": true,
+      "transfer_lines": [
+        "15号线",
+        "5号线"
+      ]
+    },
+    {
+      "station_name": "北苑路北",
+      "original_name": "北苑路北",
+      "longitude": 116.418089,
+      "latitude": 40.030436,
+      "line_name": "5号线",
+      "sequence": 17,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "立水桥南",
+      "original_name": "立水桥南",
+      "longitude": 116.414496,
+      "latitude": 40.041956,
+      "line_name": "5号线",
+      "sequence": 18,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "立水桥",
+      "original_name": "立水桥",
+      "longitude": 116.41235,
+      "latitude": 40.053032,
+      "line_name": "5号线",
+      "sequence": 19,
+      "is_transfer": true,
+      "transfer_lines": [
+        "13号线",
+        "5号线"
+      ]
+    },
+    {
+      "station_name": "天通苑南",
+      "original_name": "天通苑南",
+      "longitude": 116.412661,
+      "latitude": 40.066458,
+      "line_name": "5号线",
+      "sequence": 20,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "天通苑",
+      "original_name": "天通苑",
+      "longitude": 116.41289,
+      "latitude": 40.075248,
+      "line_name": "5号线",
+      "sequence": 21,
+      "is_transfer": true,
+      "transfer_lines": [
+        "18号线",
+        "5号线"
+      ]
+    },
+    {
+      "station_name": "天通苑北",
+      "original_name": "天通苑北",
+      "longitude": 116.412888,
+      "latitude": 40.083668,
+      "line_name": "5号线",
+      "sequence": 22,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "潞阳",
+      "original_name": "潞阳",
+      "longitude": 116.757063,
+      "latitude": 39.890059,
+      "line_name": "6号线",
+      "sequence": 0,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "潞城",
+      "original_name": "潞城",
+      "longitude": 116.747434,
+      "latitude": 39.902652,
+      "line_name": "6号线",
+      "sequence": 1,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "东夏园",
+      "original_name": "东夏园",
+      "longitude": 116.73385,
+      "latitude": 39.903147,
+      "line_name": "6号线",
+      "sequence": 2,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "郝家府",
+      "original_name": "郝家府",
+      "longitude": 116.717826,
+      "latitude": 39.903195,
+      "line_name": "6号线",
+      "sequence": 3,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "北运河东",
+      "original_name": "北运河东",
+      "longitude": 116.707056,
+      "latitude": 39.903268,
+      "line_name": "6号线",
+      "sequence": 4,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "北运河西",
+      "original_name": "北运河西",
+      "longitude": 116.688358,
+      "latitude": 39.903024,
+      "line_name": "6号线",
+      "sequence": 5,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "通州北关",
+      "original_name": "通州北关",
+      "longitude": 116.661131,
+      "latitude": 39.917962,
+      "line_name": "6号线",
+      "sequence": 6,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "物资学院路",
+      "original_name": "物资学院路",
+      "longitude": 116.639316,
+      "latitude": 39.926801,
+      "line_name": "6号线",
+      "sequence": 7,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "草房",
+      "original_name": "草房",
+      "longitude": 116.615574,
+      "latitude": 39.924477,
+      "line_name": "6号线",
+      "sequence": 8,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "常营",
+      "original_name": "常营",
+      "longitude": 116.599722,
+      "latitude": 39.925696,
+      "line_name": "6号线",
+      "sequence": 9,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "黄渠",
+      "original_name": "黄渠",
+      "longitude": 116.578266,
+      "latitude": 39.924201,
+      "line_name": "6号线",
+      "sequence": 10,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "褡裢坡",
+      "original_name": "褡裢坡",
+      "longitude": 116.563961,
+      "latitude": 39.924021,
+      "line_name": "6号线",
+      "sequence": 11,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "青年路",
+      "original_name": "青年路",
+      "longitude": 116.517429,
+      "latitude": 39.923168,
+      "line_name": "6号线",
+      "sequence": 12,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "十里堡",
+      "original_name": "十里堡",
+      "longitude": 116.502045,
+      "latitude": 39.923076,
+      "line_name": "6号线",
+      "sequence": 13,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "金台路",
+      "original_name": "金台路",
+      "longitude": 116.478115,
+      "latitude": 39.923556,
+      "line_name": "6号线",
+      "sequence": 14,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "6号线"
+      ]
+    },
+    {
+      "station_name": "呼家楼",
+      "original_name": "呼家楼",
+      "longitude": 116.461618,
+      "latitude": 39.923337,
+      "line_name": "6号线",
+      "sequence": 15,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "6号线"
+      ]
+    },
+    {
+      "station_name": "东大桥",
+      "original_name": "东大桥",
+      "longitude": 116.450379,
+      "latitude": 39.922852,
+      "line_name": "6号线",
+      "sequence": 16,
+      "is_transfer": true,
+      "transfer_lines": [
+        "17号线",
+        "6号线"
+      ]
+    },
+    {
+      "station_name": "朝阳门",
+      "original_name": "朝阳门",
+      "longitude": 116.434584,
+      "latitude": 39.924499,
+      "line_name": "6号线",
+      "sequence": 17,
+      "is_transfer": true,
+      "transfer_lines": [
+        "2号线",
+        "6号线"
+      ]
+    },
+    {
+      "station_name": "东四",
+      "original_name": "东四",
+      "longitude": 116.417493,
+      "latitude": 39.92437,
+      "line_name": "6号线",
+      "sequence": 18,
+      "is_transfer": true,
+      "transfer_lines": [
+        "5号线",
+        "6号线"
+      ]
+    },
+    {
+      "station_name": "南锣鼓巷",
+      "original_name": "南锣鼓巷",
+      "longitude": 116.404192,
+      "latitude": 39.933848,
+      "line_name": "6号线",
+      "sequence": 19,
+      "is_transfer": true,
+      "transfer_lines": [
+        "6号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "北海北",
+      "original_name": "北海北",
+      "longitude": 116.386829,
+      "latitude": 39.933247,
+      "line_name": "6号线",
+      "sequence": 20,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "平安里",
+      "original_name": "平安里",
+      "longitude": 116.372883,
+      "latitude": 39.933949,
+      "line_name": "6号线",
+      "sequence": 21,
+      "is_transfer": true,
+      "transfer_lines": [
+        "19号线",
+        "4号线大兴线",
+        "6号线"
+      ]
+    },
+    {
+      "station_name": "车公庄",
+      "original_name": "车公庄",
+      "longitude": 116.354357,
+      "latitude": 39.932397,
+      "line_name": "6号线",
+      "sequence": 22,
+      "is_transfer": true,
+      "transfer_lines": [
+        "2号线",
+        "6号线"
+      ]
+    },
+    {
+      "station_name": "车公庄西",
+      "original_name": "车公庄西",
+      "longitude": 116.344082,
+      "latitude": 39.932466,
+      "line_name": "6号线",
+      "sequence": 23,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "二里沟",
+      "original_name": "二里沟",
+      "longitude": 116.333701,
+      "latitude": 39.93241,
+      "line_name": "6号线",
+      "sequence": 24,
+      "is_transfer": true,
+      "transfer_lines": [
+        "16号线",
+        "6号线"
+      ]
+    },
+    {
+      "station_name": "白石桥南",
+      "original_name": "白石桥南",
+      "longitude": 116.32568,
+      "latitude": 39.933022,
+      "line_name": "6号线",
+      "sequence": 25,
+      "is_transfer": true,
+      "transfer_lines": [
+        "6号线",
+        "9号线"
+      ]
+    },
+    {
+      "station_name": "花园桥",
+      "original_name": "花园桥",
+      "longitude": 116.310683,
+      "latitude": 39.93234,
+      "line_name": "6号线",
+      "sequence": 26,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "慈寿寺",
+      "original_name": "慈寿寺",
+      "longitude": 116.295467,
+      "latitude": 39.933268,
+      "line_name": "6号线",
+      "sequence": 27,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "6号线"
+      ]
+    },
+    {
+      "station_name": "海淀五路居",
+      "original_name": "海淀五路居",
+      "longitude": 116.276531,
+      "latitude": 39.932584,
+      "line_name": "6号线",
+      "sequence": 28,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "田村",
+      "original_name": "田村",
+      "longitude": 116.252914,
+      "latitude": 39.929503,
+      "line_name": "6号线",
+      "sequence": 29,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "廖公庄",
+      "original_name": "廖公庄",
+      "longitude": 116.227292,
+      "latitude": 39.932422,
+      "line_name": "6号线",
+      "sequence": 30,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "西黄村",
+      "original_name": "西黄村",
+      "longitude": 116.206932,
+      "latitude": 39.933605,
+      "line_name": "6号线",
+      "sequence": 31,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "杨庄",
+      "original_name": "杨庄",
+      "longitude": 116.187004,
+      "latitude": 39.92785,
+      "line_name": "6号线",
+      "sequence": 32,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "苹果园",
+      "original_name": "苹果园",
+      "longitude": 116.178945,
+      "latitude": 39.925686,
+      "line_name": "6号线",
+      "sequence": 33,
+      "is_transfer": true,
+      "transfer_lines": [
+        "6号线",
+        "S1线"
+      ]
+    },
+    {
+      "station_name": "金安桥",
+      "original_name": "金安桥",
+      "longitude": 116.162586,
+      "latitude": 39.923298,
+      "line_name": "6号线",
+      "sequence": 34,
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "6号线",
+        "S1线"
+      ]
+    },
+    {
+      "station_name": "环球度假区",
+      "original_name": "环球度假区",
+      "longitude": 116.679099,
+      "latitude": 39.849152,
+      "line_name": "7号线",
+      "sequence": 0,
+      "is_transfer": true,
+      "transfer_lines": [
+        "1号线八通线",
+        "7号线"
+      ]
+    },
+    {
+      "station_name": "花庄",
+      "original_name": "花庄",
+      "longitude": 116.695495,
+      "latitude": 39.856722,
+      "line_name": "7号线",
+      "sequence": 1,
+      "is_transfer": true,
+      "transfer_lines": [
+        "1号线八通线",
+        "7号线"
+      ]
+    },
+    {
+      "station_name": "高楼金",
+      "original_name": "高楼金",
+      "longitude": 116.68434,
+      "latitude": 39.863154,
+      "line_name": "7号线",
+      "sequence": 2,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "群芳",
+      "original_name": "群芳",
+      "longitude": 116.670792,
+      "latitude": 39.863515,
+      "line_name": "7号线",
+      "sequence": 3,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "万盛东",
+      "original_name": "万盛东",
+      "longitude": 116.657379,
+      "latitude": 39.863491,
+      "line_name": "7号线",
+      "sequence": 4,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "万盛西",
+      "original_name": "万盛西",
+      "longitude": 116.63216,
+      "latitude": 39.863328,
+      "line_name": "7号线",
+      "sequence": 5,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "黑庄户",
+      "original_name": "黑庄户",
+      "longitude": 116.599119,
+      "latitude": 39.858725,
+      "line_name": "7号线",
+      "sequence": 6,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "郎辛庄",
+      "original_name": "郎辛庄",
+      "longitude": 116.569826,
+      "latitude": 39.856496,
+      "line_name": "7号线",
+      "sequence": 7,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "黄厂",
+      "original_name": "黄厂",
+      "longitude": 116.553759,
+      "latitude": 39.848979,
+      "line_name": "7号线",
+      "sequence": 8,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "焦化厂",
+      "original_name": "焦化厂",
+      "longitude": 116.537247,
+      "latitude": 39.855488,
+      "line_name": "7号线",
+      "sequence": 9,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "双合",
+      "original_name": "双合",
+      "longitude": 116.526836,
+      "latitude": 39.859691,
+      "line_name": "7号线",
+      "sequence": 10,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "垡头",
+      "original_name": "垡头",
+      "longitude": 116.511821,
+      "latitude": 39.860728,
+      "line_name": "7号线",
+      "sequence": 11,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "欢乐谷景区",
+      "original_name": "欢乐谷景区",
+      "longitude": 116.500067,
+      "latitude": 39.866505,
+      "line_name": "7号线",
+      "sequence": 12,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "南楼梓庄",
+      "original_name": "南楼梓庄",
+      "longitude": 116.501084,
+      "latitude": 39.874578,
+      "line_name": "7号线",
+      "sequence": 13,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "化工",
+      "original_name": "化工",
+      "longitude": 116.503439,
+      "latitude": 39.887369,
+      "line_name": "7号线",
+      "sequence": 14,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "百子湾",
+      "original_name": "百子湾",
+      "longitude": 116.497768,
+      "latitude": 39.89253,
+      "line_name": "7号线",
+      "sequence": 15,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "大郊亭",
+      "original_name": "大郊亭",
+      "longitude": 116.487935,
+      "latitude": 39.893183,
+      "line_name": "7号线",
+      "sequence": 16,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "九龙山",
+      "original_name": "九龙山",
+      "longitude": 116.478879,
+      "latitude": 39.89321,
+      "line_name": "7号线",
+      "sequence": 17,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "7号线"
+      ]
+    },
+    {
+      "station_name": "双井",
+      "original_name": "双井",
+      "longitude": 116.461834,
+      "latitude": 39.893512,
+      "line_name": "7号线",
+      "sequence": 18,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "7号线"
+      ]
+    },
+    {
+      "station_name": "广渠门外",
+      "original_name": "广渠门外",
+      "longitude": 116.448998,
+      "latitude": 39.893648,
+      "line_name": "7号线",
+      "sequence": 19,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "广渠门内",
+      "original_name": "广渠门内",
+      "longitude": 116.433877,
+      "latitude": 39.893673,
+      "line_name": "7号线",
+      "sequence": 20,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "磁器口",
+      "original_name": "磁器口",
+      "longitude": 116.41994,
+      "latitude": 39.893172,
+      "line_name": "7号线",
+      "sequence": 21,
+      "is_transfer": true,
+      "transfer_lines": [
+        "5号线",
+        "7号线"
+      ]
+    },
+    {
+      "station_name": "桥湾",
+      "original_name": "桥湾",
+      "longitude": 116.408464,
+      "latitude": 39.892725,
+      "line_name": "7号线",
+      "sequence": 22,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "珠市口",
+      "original_name": "珠市口",
+      "longitude": 116.398372,
+      "latitude": 39.891334,
+      "line_name": "7号线",
+      "sequence": 23,
+      "is_transfer": true,
+      "transfer_lines": [
+        "7号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "虎坊桥",
+      "original_name": "虎坊桥",
+      "longitude": 116.384596,
+      "latitude": 39.889486,
+      "line_name": "7号线",
+      "sequence": 24,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "菜市口",
+      "original_name": "菜市口",
+      "longitude": 116.374425,
+      "latitude": 39.889296,
+      "line_name": "7号线",
+      "sequence": 25,
+      "is_transfer": true,
+      "transfer_lines": [
+        "4号线大兴线",
+        "7号线"
+      ]
+    },
+    {
+      "station_name": "广安门内",
+      "original_name": "广安门内",
+      "longitude": 116.358239,
+      "latitude": 39.889418,
+      "line_name": "7号线",
+      "sequence": 26,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "达官营",
+      "original_name": "达官营",
+      "longitude": 116.335608,
+      "latitude": 39.889898,
+      "line_name": "7号线",
+      "sequence": 27,
+      "is_transfer": true,
+      "transfer_lines": [
+        "16号线",
+        "7号线"
+      ]
+    },
+    {
+      "station_name": "湾子",
+      "original_name": "湾子",
+      "longitude": 116.327753,
+      "latitude": 39.889954,
+      "line_name": "7号线",
+      "sequence": 28,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "北京西站",
+      "original_name": "北京西站",
+      "longitude": 116.321218,
+      "latitude": 39.894706,
+      "line_name": "7号线",
+      "sequence": 29,
+      "is_transfer": true,
+      "transfer_lines": [
+        "7号线",
+        "9号线"
+      ]
+    },
+    {
+      "station_name": "瀛海",
+      "original_name": "瀛海",
+      "longitude": 116.448982,
+      "latitude": 39.760713,
+      "line_name": "8号线",
+      "sequence": 0,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "德茂",
+      "original_name": "德茂",
+      "longitude": 116.441467,
+      "latitude": 39.772649,
+      "line_name": "8号线",
+      "sequence": 1,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "五福堂",
+      "original_name": "五福堂",
+      "longitude": 116.423903,
+      "latitude": 39.785046,
+      "line_name": "8号线",
+      "sequence": 2,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "火箭万源",
+      "original_name": "火箭万源",
+      "longitude": 116.418627,
+      "latitude": 39.799287,
+      "line_name": "8号线",
+      "sequence": 3,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "东高地",
+      "original_name": "东高地",
+      "longitude": 116.409427,
+      "latitude": 39.805074,
+      "line_name": "8号线",
+      "sequence": 4,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "和义",
+      "original_name": "和义",
+      "longitude": 116.402073,
+      "latitude": 39.814838,
+      "line_name": "8号线",
+      "sequence": 5,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "大红门南",
+      "original_name": "大红门南",
+      "longitude": 116.401045,
+      "latitude": 39.836715,
+      "line_name": "8号线",
+      "sequence": 6,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "大红门",
+      "original_name": "大红门",
+      "longitude": 116.399154,
+      "latitude": 39.845383,
+      "line_name": "8号线",
+      "sequence": 7,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "海户屯",
+      "original_name": "海户屯",
+      "longitude": 116.400301,
+      "latitude": 39.851805,
+      "line_name": "8号线",
+      "sequence": 8,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "木樨园",
+      "original_name": "木樨园",
+      "longitude": 116.399839,
+      "latitude": 39.859262,
+      "line_name": "8号线",
+      "sequence": 9,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "永定门外",
+      "original_name": "永定门外",
+      "longitude": 116.399369,
+      "latitude": 39.867435,
+      "line_name": "8号线",
+      "sequence": 10,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "天桥",
+      "original_name": "天桥",
+      "longitude": 116.398712,
+      "latitude": 39.88192,
+      "line_name": "8号线",
+      "sequence": 11,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "珠市口",
+      "original_name": "珠市口",
+      "longitude": 116.398372,
+      "latitude": 39.891334,
+      "line_name": "8号线",
+      "sequence": 12,
+      "is_transfer": true,
+      "transfer_lines": [
+        "7号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "前门",
+      "original_name": "前门",
+      "longitude": 116.397937,
+      "latitude": 39.900192,
+      "line_name": "8号线",
+      "sequence": 13,
+      "is_transfer": true,
+      "transfer_lines": [
+        "2号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "王府井",
+      "original_name": "王府井",
+      "longitude": 116.411571,
+      "latitude": 39.908069,
+      "line_name": "8号线",
+      "sequence": 14,
+      "is_transfer": true,
+      "transfer_lines": [
+        "1号线八通线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "金鱼胡同",
+      "original_name": "金鱼胡同",
+      "longitude": 116.411178,
+      "latitude": 39.915387,
+      "line_name": "8号线",
+      "sequence": 15,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "中国美术馆",
+      "original_name": "中国美术馆",
+      "longitude": 116.410803,
+      "latitude": 39.923705,
+      "line_name": "8号线",
+      "sequence": 16,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "南锣鼓巷",
+      "original_name": "南锣鼓巷",
+      "longitude": 116.404192,
+      "latitude": 39.933848,
+      "line_name": "8号线",
+      "sequence": 17,
+      "is_transfer": true,
+      "transfer_lines": [
+        "6号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "什刹海",
+      "original_name": "什刹海",
+      "longitude": 116.396219,
+      "latitude": 39.937583,
+      "line_name": "8号线",
+      "sequence": 18,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "鼓楼大街",
+      "original_name": "鼓楼大街",
+      "longitude": 116.393776,
+      "latitude": 39.948972,
+      "line_name": "8号线",
+      "sequence": 19,
+      "is_transfer": true,
+      "transfer_lines": [
+        "2号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "安德里北街",
+      "original_name": "安德里北街",
+      "longitude": 116.395145,
+      "latitude": 39.957227,
+      "line_name": "8号线",
+      "sequence": 20,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "安华桥",
+      "original_name": "安华桥",
+      "longitude": 116.394159,
+      "latitude": 39.968653,
+      "line_name": "8号线",
+      "sequence": 21,
+      "is_transfer": true,
+      "transfer_lines": [
+        "12号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "北土城",
+      "original_name": "北土城",
+      "longitude": 116.394193,
+      "latitude": 39.976953,
+      "line_name": "8号线",
+      "sequence": 22,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "奥体中心",
+      "original_name": "奥体中心",
+      "longitude": 116.393759,
+      "latitude": 39.985837,
+      "line_name": "8号线",
+      "sequence": 23,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "奥林匹克公园",
+      "original_name": "奥林匹克公园",
+      "longitude": 116.391758,
+      "latitude": 40.002207,
+      "line_name": "8号线",
+      "sequence": 24,
+      "is_transfer": true,
+      "transfer_lines": [
+        "15号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "森林公园南门",
+      "original_name": "森林公园南门",
+      "longitude": 116.3926,
+      "latitude": 40.010122,
+      "line_name": "8号线",
+      "sequence": 25,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "林萃桥",
+      "original_name": "林萃桥",
+      "longitude": 116.372998,
+      "latitude": 40.021906,
+      "line_name": "8号线",
+      "sequence": 26,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "永泰庄",
+      "original_name": "永泰庄",
+      "longitude": 116.35458,
+      "latitude": 40.037728,
+      "line_name": "8号线",
+      "sequence": 27,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "西小口",
+      "original_name": "西小口",
+      "longitude": 116.351644,
+      "latitude": 40.046873,
+      "line_name": "8号线",
+      "sequence": 28,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "育新",
+      "original_name": "育新",
+      "longitude": 116.347328,
+      "latitude": 40.060039,
+      "line_name": "8号线",
+      "sequence": 29,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "霍营",
+      "original_name": "霍营",
+      "longitude": 116.360286,
+      "latitude": 40.071857,
+      "line_name": "8号线",
+      "sequence": 30,
+      "is_transfer": true,
+      "transfer_lines": [
+        "13号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "回龙观东大街",
+      "original_name": "回龙观东大街",
+      "longitude": 116.363027,
+      "latitude": 40.081194,
+      "line_name": "8号线",
+      "sequence": 31,
+      "is_transfer": true,
+      "transfer_lines": [
+        "18号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "平西府",
+      "original_name": "平西府",
+      "longitude": 116.350425,
+      "latitude": 40.090607,
+      "line_name": "8号线",
+      "sequence": 32,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "育知路",
+      "original_name": "育知路",
+      "longitude": 116.326992,
+      "latitude": 40.087863,
+      "line_name": "8号线",
+      "sequence": 33,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "朱辛庄",
+      "original_name": "朱辛庄",
+      "longitude": 116.313698,
+      "latitude": 40.104297,
+      "line_name": "8号线",
+      "sequence": 34,
+      "is_transfer": true,
+      "transfer_lines": [
+        "8号线",
+        "昌平线"
+      ]
+    },
+    {
+      "station_name": "郭公庄",
+      "original_name": "郭公庄",
+      "longitude": 116.301889,
+      "latitude": 39.814322,
+      "line_name": "9号线",
+      "sequence": 0,
+      "is_transfer": true,
+      "transfer_lines": [
+        "9号线",
+        "房山线"
+      ]
+    },
+    {
+      "station_name": "丰台科技园",
+      "original_name": "丰台科技园",
+      "longitude": 116.297176,
+      "latitude": 39.825233,
+      "line_name": "9号线",
+      "sequence": 1,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "科怡路",
+      "original_name": "科怡路",
+      "longitude": 116.297432,
+      "latitude": 39.83248,
+      "line_name": "9号线",
+      "sequence": 2,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "丰台南路",
+      "original_name": "丰台南路",
+      "longitude": 116.296552,
+      "latitude": 39.841106,
+      "line_name": "9号线",
+      "sequence": 3,
+      "is_transfer": true,
+      "transfer_lines": [
+        "16号线",
+        "9号线"
+      ]
+    },
+    {
+      "station_name": "丰台东大街",
+      "original_name": "丰台东大街",
+      "longitude": 116.293857,
+      "latitude": 39.855111,
+      "line_name": "9号线",
+      "sequence": 4,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "七里庄",
+      "original_name": "七里庄",
+      "longitude": 116.294293,
+      "latitude": 39.866981,
+      "line_name": "9号线",
+      "sequence": 5,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "9号线"
+      ]
+    },
+    {
+      "station_name": "六里桥",
+      "original_name": "六里桥",
+      "longitude": 116.302808,
+      "latitude": 39.880239,
+      "line_name": "9号线",
+      "sequence": 6,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "9号线"
+      ]
+    },
+    {
+      "station_name": "六里桥东",
+      "original_name": "六里桥东",
+      "longitude": 116.315142,
+      "latitude": 39.886886,
+      "line_name": "9号线",
+      "sequence": 7,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "北京西站",
+      "original_name": "北京西站",
+      "longitude": 116.321218,
+      "latitude": 39.894706,
+      "line_name": "9号线",
+      "sequence": 8,
+      "is_transfer": true,
+      "transfer_lines": [
+        "7号线",
+        "9号线"
+      ]
+    },
+    {
+      "station_name": "军事博物馆",
+      "original_name": "军事博物馆",
+      "longitude": 116.321459,
+      "latitude": 39.907422,
+      "line_name": "9号线",
+      "sequence": 9,
+      "is_transfer": true,
+      "transfer_lines": [
+        "1号线八通线",
+        "9号线"
+      ]
+    },
+    {
+      "station_name": "白堆子",
+      "original_name": "白堆子",
+      "longitude": 116.325762,
+      "latitude": 39.923818,
+      "line_name": "9号线",
+      "sequence": 10,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "白石桥南",
+      "original_name": "白石桥南",
+      "longitude": 116.32568,
+      "latitude": 39.933022,
+      "line_name": "9号线",
+      "sequence": 11,
+      "is_transfer": true,
+      "transfer_lines": [
+        "6号线",
+        "9号线"
+      ]
+    },
+    {
+      "station_name": "国家图书馆",
+      "original_name": "国家图书馆",
+      "longitude": 116.32519,
+      "latitude": 39.943114,
+      "line_name": "9号线",
+      "sequence": 12,
+      "is_transfer": true,
+      "transfer_lines": [
+        "16号线",
+        "4号线大兴线",
+        "9号线"
+      ]
+    },
+    {
+      "station_name": "巴沟",
+      "original_name": "巴沟",
+      "longitude": 116.293357,
+      "latitude": 39.974414,
+      "line_name": "10号线",
+      "sequence": 0,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "西郊线"
+      ]
+    },
+    {
+      "station_name": "苏州街",
+      "original_name": "苏州街",
+      "longitude": 116.306332,
+      "latitude": 39.975642,
+      "line_name": "10号线",
+      "sequence": 1,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "16号线"
+      ]
+    },
+    {
+      "station_name": "海淀黄庄",
+      "original_name": "海淀黄庄",
+      "longitude": 116.317564,
+      "latitude": 39.975996,
+      "line_name": "10号线",
+      "sequence": 2,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "4号线大兴线"
+      ]
+    },
+    {
+      "station_name": "知春里",
+      "original_name": "知春里",
+      "longitude": 116.328709,
+      "latitude": 39.976334,
+      "line_name": "10号线",
+      "sequence": 3,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "知春路",
+      "original_name": "知春路",
+      "longitude": 116.33996,
+      "latitude": 39.976476,
+      "line_name": "10号线",
+      "sequence": 4,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "13号线"
+      ]
+    },
+    {
+      "station_name": "西土城",
+      "original_name": "西土城",
+      "longitude": 116.354314,
+      "latitude": 39.976372,
+      "line_name": "10号线",
+      "sequence": 5,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "昌平线"
+      ]
+    },
+    {
+      "station_name": "牡丹园",
+      "original_name": "牡丹园",
+      "longitude": 116.369844,
+      "latitude": 39.976603,
+      "line_name": "10号线",
+      "sequence": 6,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "19号线"
+      ]
+    },
+    {
+      "station_name": "健德门",
+      "original_name": "健德门",
+      "longitude": 116.381353,
+      "latitude": 39.976723,
+      "line_name": "10号线",
+      "sequence": 7,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "北土城",
+      "original_name": "北土城",
+      "longitude": 116.394193,
+      "latitude": 39.976953,
+      "line_name": "10号线",
+      "sequence": 8,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "安贞门",
+      "original_name": "安贞门",
+      "longitude": 116.405954,
+      "latitude": 39.977005,
+      "line_name": "10号线",
+      "sequence": 9,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "惠新西街南口",
+      "original_name": "惠新西街南口",
+      "longitude": 116.417537,
+      "latitude": 39.977121,
+      "line_name": "10号线",
+      "sequence": 10,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "5号线"
+      ]
+    },
+    {
+      "station_name": "芍药居",
+      "original_name": "芍药居",
+      "longitude": 116.435914,
+      "latitude": 39.977636,
+      "line_name": "10号线",
+      "sequence": 11,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "13号线"
+      ]
+    },
+    {
+      "station_name": "太阳宫",
+      "original_name": "太阳宫",
+      "longitude": 116.448213,
+      "latitude": 39.973816,
+      "line_name": "10号线",
+      "sequence": 12,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "17号线"
+      ]
+    },
+    {
+      "station_name": "三元桥",
+      "original_name": "三元桥",
+      "longitude": 116.456997,
+      "latitude": 39.961508,
+      "line_name": "10号线",
+      "sequence": 13,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "12号线",
+        "首都机场线"
+      ]
+    },
+    {
+      "station_name": "亮马桥",
+      "original_name": "亮马桥",
+      "longitude": 116.461794,
+      "latitude": 39.949415,
+      "line_name": "10号线",
+      "sequence": 14,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "农业展览馆",
+      "original_name": "农业展览馆",
+      "longitude": 116.461724,
+      "latitude": 39.941344,
+      "line_name": "10号线",
+      "sequence": 15,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "团结湖",
+      "original_name": "团结湖",
+      "longitude": 116.460186,
+      "latitude": 39.933734,
+      "line_name": "10号线",
+      "sequence": 16,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "3号线"
+      ]
+    },
+    {
+      "station_name": "呼家楼",
+      "original_name": "呼家楼",
+      "longitude": 116.461618,
+      "latitude": 39.923337,
+      "line_name": "10号线",
+      "sequence": 17,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "6号线"
+      ]
+    },
+    {
+      "station_name": "金台夕照",
+      "original_name": "金台夕照",
+      "longitude": 116.461743,
+      "latitude": 39.916838,
+      "line_name": "10号线",
+      "sequence": 18,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "国贸",
+      "original_name": "国贸",
+      "longitude": 116.461841,
+      "latitude": 39.909104,
+      "line_name": "10号线",
+      "sequence": 19,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "1号线八通线"
+      ]
+    },
+    {
+      "station_name": "双井",
+      "original_name": "双井",
+      "longitude": 116.461834,
+      "latitude": 39.893512,
+      "line_name": "10号线",
+      "sequence": 20,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "7号线"
+      ]
+    },
+    {
+      "station_name": "劲松",
+      "original_name": "劲松",
+      "longitude": 116.461325,
+      "latitude": 39.884387,
+      "line_name": "10号线",
+      "sequence": 21,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "潘家园",
+      "original_name": "潘家园",
+      "longitude": 116.460926,
+      "latitude": 39.875387,
+      "line_name": "10号线",
+      "sequence": 22,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "十里河",
+      "original_name": "十里河",
+      "longitude": 116.458103,
+      "latitude": 39.866135,
+      "line_name": "10号线",
+      "sequence": 23,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "14号线",
+        "17号线"
+      ]
+    },
+    {
+      "station_name": "分钟寺",
+      "original_name": "分钟寺",
+      "longitude": 116.453976,
+      "latitude": 39.852227,
+      "line_name": "10号线",
+      "sequence": 24,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "成寿寺",
+      "original_name": "成寿寺",
+      "longitude": 116.447531,
+      "latitude": 39.845874,
+      "line_name": "10号线",
+      "sequence": 25,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "宋家庄",
+      "original_name": "宋家庄",
+      "longitude": 116.428368,
+      "latitude": 39.845849,
+      "line_name": "10号线",
+      "sequence": 26,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "5号线",
+        "亦庄线"
+      ]
+    },
+    {
+      "station_name": "石榴庄",
+      "original_name": "石榴庄",
+      "longitude": 116.414103,
+      "latitude": 39.845905,
+      "line_name": "10号线",
+      "sequence": 27,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "大红门",
+      "original_name": "大红门",
+      "longitude": 116.399154,
+      "latitude": 39.845383,
+      "line_name": "10号线",
+      "sequence": 28,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "角门东",
+      "original_name": "角门东",
+      "longitude": 116.385649,
+      "latitude": 39.845135,
+      "line_name": "10号线",
+      "sequence": 29,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "角门西",
+      "original_name": "角门西",
+      "longitude": 116.371154,
+      "latitude": 39.84585,
+      "line_name": "10号线",
+      "sequence": 30,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "4号线大兴线"
+      ]
+    },
+    {
+      "station_name": "草桥",
+      "original_name": "草桥",
+      "longitude": 116.351387,
+      "latitude": 39.845869,
+      "line_name": "10号线",
+      "sequence": 31,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "19号线",
+        "大兴机场线"
+      ]
+    },
+    {
+      "station_name": "纪家庙",
+      "original_name": "纪家庙",
+      "longitude": 116.333381,
+      "latitude": 39.844433,
+      "line_name": "10号线",
+      "sequence": 32,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "首经贸",
+      "original_name": "首经贸",
+      "longitude": 116.320202,
+      "latitude": 39.844463,
+      "line_name": "10号线",
+      "sequence": 33,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "房山线"
+      ]
+    },
+    {
+      "station_name": "丰台站",
+      "original_name": "丰台站",
+      "longitude": 116.304501,
+      "latitude": 39.850249,
+      "line_name": "10号线",
+      "sequence": 34,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "16号线"
+      ]
+    },
+    {
+      "station_name": "泥洼",
+      "original_name": "泥洼",
+      "longitude": 116.304173,
+      "latitude": 39.858609,
+      "line_name": "10号线",
+      "sequence": 35,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "西局",
+      "original_name": "西局",
+      "longitude": 116.304106,
+      "latitude": 39.866676,
+      "line_name": "10号线",
+      "sequence": 36,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "14号线"
+      ]
+    },
+    {
+      "station_name": "六里桥",
+      "original_name": "六里桥",
+      "longitude": 116.302808,
+      "latitude": 39.880239,
+      "line_name": "10号线",
+      "sequence": 37,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "9号线"
+      ]
+    },
+    {
+      "station_name": "莲花桥",
+      "original_name": "莲花桥",
+      "longitude": 116.310347,
+      "latitude": 39.897867,
+      "line_name": "10号线",
+      "sequence": 38,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "公主坟",
+      "original_name": "公主坟",
+      "longitude": 116.309919,
+      "latitude": 39.907469,
+      "line_name": "10号线",
+      "sequence": 39,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "1号线八通线"
+      ]
+    },
+    {
+      "station_name": "西钓鱼台",
+      "original_name": "西钓鱼台",
+      "longitude": 116.298064,
+      "latitude": 39.923481,
+      "line_name": "10号线",
+      "sequence": 40,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "慈寿寺",
+      "original_name": "慈寿寺",
+      "longitude": 116.295467,
+      "latitude": 39.933268,
+      "line_name": "10号线",
+      "sequence": 41,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "6号线"
+      ]
+    },
+    {
+      "station_name": "车道沟",
+      "original_name": "车道沟",
+      "longitude": 116.293818,
+      "latitude": 39.947923,
+      "line_name": "10号线",
+      "sequence": 42,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "长春桥",
+      "original_name": "长春桥",
+      "longitude": 116.294255,
+      "latitude": 39.958527,
+      "line_name": "10号线",
+      "sequence": 43,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "12号线"
+      ]
+    },
+    {
+      "station_name": "火器营",
+      "original_name": "火器营",
+      "longitude": 116.289058,
+      "latitude": 39.965938,
+      "line_name": "10号线",
+      "sequence": 44,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "模式口",
+      "original_name": "模式口",
+      "longitude": 116.156148,
+      "latitude": 39.933369,
+      "line_name": "11号线",
+      "sequence": 0,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "金安桥",
+      "original_name": "金安桥",
+      "longitude": 116.162586,
+      "latitude": 39.923298,
+      "line_name": "11号线",
+      "sequence": 1,
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "6号线",
+        "S1线"
+      ]
+    },
+    {
+      "station_name": "北辛安",
+      "original_name": "北辛安",
+      "longitude": 116.164755,
+      "latitude": 39.915456,
+      "line_name": "11号线",
+      "sequence": 2,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "新首钢",
+      "original_name": "新首钢",
+      "longitude": 116.164806,
+      "latitude": 39.90961,
+      "line_name": "11号线",
+      "sequence": 3,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "东坝北",
+      "original_name": "东坝北",
+      "longitude": 116.557065,
+      "latitude": 39.975633,
+      "line_name": "12号线",
+      "sequence": 0,
+      "is_transfer": true,
+      "transfer_lines": [
+        "12号线",
+        "3号线"
+      ]
+    },
+    {
+      "station_name": "东坝西",
+      "original_name": "东坝西",
+      "longitude": 116.534671,
+      "latitude": 39.97427,
+      "line_name": "12号线",
+      "sequence": 1,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "驼房营",
+      "original_name": "驼房营",
+      "longitude": 116.505628,
+      "latitude": 39.980439,
+      "line_name": "12号线",
+      "sequence": 2,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "高家园",
+      "original_name": "高家园",
+      "longitude": 116.491552,
+      "latitude": 39.980373,
+      "line_name": "12号线",
+      "sequence": 3,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "将台西",
+      "original_name": "将台西",
+      "longitude": 116.480045,
+      "latitude": 39.972663,
+      "line_name": "12号线",
+      "sequence": 4,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "三元桥",
+      "original_name": "三元桥",
+      "longitude": 116.456997,
+      "latitude": 39.961508,
+      "line_name": "12号线",
+      "sequence": 5,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "12号线",
+        "首都机场线"
+      ]
+    },
+    {
+      "station_name": "西坝河",
+      "original_name": "西坝河",
+      "longitude": 116.442254,
+      "latitude": 39.96571,
+      "line_name": "12号线",
+      "sequence": 6,
+      "is_transfer": true,
+      "transfer_lines": [
+        "12号线",
+        "17号线"
+      ]
+    },
+    {
+      "station_name": "光熙门",
+      "original_name": "光熙门",
+      "longitude": 116.431761,
+      "latitude": 39.968337,
+      "line_name": "12号线",
+      "sequence": 7,
+      "is_transfer": true,
+      "transfer_lines": [
+        "12号线",
+        "13号线"
+      ]
+    },
+    {
+      "station_name": "和平西桥",
+      "original_name": "和平西桥",
+      "longitude": 116.41797,
+      "latitude": 39.968258,
+      "line_name": "12号线",
+      "sequence": 8,
+      "is_transfer": true,
+      "transfer_lines": [
+        "12号线",
+        "5号线"
+      ]
+    },
+    {
+      "station_name": "安贞桥",
+      "original_name": "安贞桥",
+      "longitude": 116.407219,
+      "latitude": 39.968912,
+      "line_name": "12号线",
+      "sequence": 9,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "安华桥",
+      "original_name": "安华桥",
+      "longitude": 116.394159,
+      "latitude": 39.968653,
+      "line_name": "12号线",
+      "sequence": 10,
+      "is_transfer": true,
+      "transfer_lines": [
+        "12号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "马甸桥",
+      "original_name": "马甸桥",
+      "longitude": 116.382214,
+      "latitude": 39.968261,
+      "line_name": "12号线",
+      "sequence": 11,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "北太平庄",
+      "original_name": "北太平庄",
+      "longitude": 116.370037,
+      "latitude": 39.967882,
+      "line_name": "12号线",
+      "sequence": 12,
+      "is_transfer": true,
+      "transfer_lines": [
+        "12号线",
+        "19号线"
+      ]
+    },
+    {
+      "station_name": "蓟门桥",
+      "original_name": "蓟门桥",
+      "longitude": 116.35597,
+      "latitude": 39.967747,
+      "line_name": "12号线",
+      "sequence": 13,
+      "is_transfer": true,
+      "transfer_lines": [
+        "12号线",
+        "昌平线"
+      ]
+    },
+    {
+      "station_name": "大钟寺",
+      "original_name": "大钟寺",
+      "longitude": 116.345139,
+      "latitude": 39.966612,
+      "line_name": "12号线",
+      "sequence": 14,
+      "is_transfer": true,
+      "transfer_lines": [
+        "12号线",
+        "13号线"
+      ]
+    },
+    {
+      "station_name": "人民大学",
+      "original_name": "人民大学",
+      "longitude": 116.321367,
+      "latitude": 39.966956,
+      "line_name": "12号线",
+      "sequence": 15,
+      "is_transfer": true,
+      "transfer_lines": [
+        "12号线",
+        "4号线大兴线"
+      ]
+    },
+    {
+      "station_name": "苏州桥",
+      "original_name": "苏州桥",
+      "longitude": 116.307831,
+      "latitude": 39.962314,
+      "line_name": "12号线",
+      "sequence": 16,
+      "is_transfer": true,
+      "transfer_lines": [
+        "12号线",
+        "16号线"
+      ]
+    },
+    {
+      "station_name": "长春桥",
+      "original_name": "长春桥",
+      "longitude": 116.294255,
+      "latitude": 39.958527,
+      "line_name": "12号线",
+      "sequence": 17,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "12号线"
+      ]
+    },
+    {
+      "station_name": "蓝靛厂",
+      "original_name": "蓝靛厂",
+      "longitude": 116.282593,
+      "latitude": 39.957117,
+      "line_name": "12号线",
+      "sequence": 18,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "四季青桥",
+      "original_name": "四季青桥",
+      "longitude": 116.274193,
+      "latitude": 39.942414,
+      "line_name": "12号线",
+      "sequence": 19,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "西直门",
+      "original_name": "西直门",
+      "longitude": 116.355426,
+      "latitude": 39.940474,
+      "line_name": "13号线",
+      "sequence": 0,
+      "is_transfer": true,
+      "transfer_lines": [
+        "13号线",
+        "2号线",
+        "4号线大兴线"
+      ]
+    },
+    {
+      "station_name": "大钟寺",
+      "original_name": "大钟寺",
+      "longitude": 116.345139,
+      "latitude": 39.966612,
+      "line_name": "13号线",
+      "sequence": 1,
+      "is_transfer": true,
+      "transfer_lines": [
+        "12号线",
+        "13号线"
+      ]
+    },
+    {
+      "station_name": "知春路",
+      "original_name": "知春路",
+      "longitude": 116.33996,
+      "latitude": 39.976476,
+      "line_name": "13号线",
+      "sequence": 2,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "13号线"
+      ]
+    },
+    {
+      "station_name": "五道口",
+      "original_name": "五道口",
+      "longitude": 116.337742,
+      "latitude": 39.992894,
+      "line_name": "13号线",
+      "sequence": 3,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "上地",
+      "original_name": "上地",
+      "longitude": 116.320193,
+      "latitude": 40.033007,
+      "line_name": "13号线",
+      "sequence": 4,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "清河站",
+      "original_name": "清河站",
+      "longitude": 116.314961,
+      "latitude": 40.041164,
+      "line_name": "13号线",
+      "sequence": 5,
+      "is_transfer": true,
+      "transfer_lines": [
+        "13号线",
+        "昌平线"
+      ]
+    },
+    {
+      "station_name": "西二旗",
+      "original_name": "西二旗",
+      "longitude": 116.306295,
+      "latitude": 40.053034,
+      "line_name": "13号线",
+      "sequence": 6,
+      "is_transfer": true,
+      "transfer_lines": [
+        "13号线",
+        "昌平线"
+      ]
+    },
+    {
+      "station_name": "龙泽",
+      "original_name": "龙泽",
+      "longitude": 116.319429,
+      "latitude": 40.070882,
+      "line_name": "13号线",
+      "sequence": 7,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "回龙观",
+      "original_name": "回龙观",
+      "longitude": 116.336116,
+      "latitude": 40.0708,
+      "line_name": "13号线",
+      "sequence": 8,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "霍营",
+      "original_name": "霍营",
+      "longitude": 116.360286,
+      "latitude": 40.071857,
+      "line_name": "13号线",
+      "sequence": 9,
+      "is_transfer": true,
+      "transfer_lines": [
+        "13号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "立水桥",
+      "original_name": "立水桥",
+      "longitude": 116.41235,
+      "latitude": 40.053032,
+      "line_name": "13号线",
+      "sequence": 10,
+      "is_transfer": true,
+      "transfer_lines": [
+        "13号线",
+        "5号线"
+      ]
+    },
+    {
+      "station_name": "北苑",
+      "original_name": "北苑",
+      "longitude": 116.434518,
+      "latitude": 40.042997,
+      "line_name": "13号线",
+      "sequence": 11,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "望京西",
+      "original_name": "望京西",
+      "longitude": 116.447987,
+      "latitude": 39.99416,
+      "line_name": "13号线",
+      "sequence": 12,
+      "is_transfer": true,
+      "transfer_lines": [
+        "13号线",
+        "15号线",
+        "17号线"
+      ]
+    },
+    {
+      "station_name": "芍药居",
+      "original_name": "芍药居",
+      "longitude": 116.435914,
+      "latitude": 39.977636,
+      "line_name": "13号线",
+      "sequence": 13,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "13号线"
+      ]
+    },
+    {
+      "station_name": "光熙门",
+      "original_name": "光熙门",
+      "longitude": 116.431761,
+      "latitude": 39.968337,
+      "line_name": "13号线",
+      "sequence": 14,
+      "is_transfer": true,
+      "transfer_lines": [
+        "12号线",
+        "13号线"
+      ]
+    },
+    {
+      "station_name": "柳芳",
+      "original_name": "柳芳",
+      "longitude": 116.432728,
+      "latitude": 39.958157,
+      "line_name": "13号线",
+      "sequence": 15,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "东直门",
+      "original_name": "东直门",
+      "longitude": 116.435842,
+      "latitude": 39.941626,
+      "line_name": "13号线",
+      "sequence": 16,
+      "is_transfer": true,
+      "transfer_lines": [
+        "13号线",
+        "2号线",
+        "首都机场线"
+      ]
+    },
+    {
+      "station_name": "善各庄",
+      "original_name": "善各庄",
+      "longitude": 116.478195,
+      "latitude": 40.02716,
+      "line_name": "14号线",
+      "sequence": 0,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "来广营",
+      "original_name": "来广营",
+      "longitude": 116.466999,
+      "latitude": 40.02043,
+      "line_name": "14号线",
+      "sequence": 1,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "东湖渠",
+      "original_name": "东湖渠",
+      "longitude": 116.467415,
+      "latitude": 40.010566,
+      "line_name": "14号线",
+      "sequence": 2,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "望京",
+      "original_name": "望京",
+      "longitude": 116.469409,
+      "latitude": 39.998521,
+      "line_name": "14号线",
+      "sequence": 3,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "15号线"
+      ]
+    },
+    {
+      "station_name": "阜通",
+      "original_name": "阜通",
+      "longitude": 116.471544,
+      "latitude": 39.991835,
+      "line_name": "14号线",
+      "sequence": 4,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "望京南",
+      "original_name": "望京南",
+      "longitude": 116.48188,
+      "latitude": 39.98467,
+      "line_name": "14号线",
+      "sequence": 5,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "将台",
+      "original_name": "将台",
+      "longitude": 116.490213,
+      "latitude": 39.971026,
+      "line_name": "14号线",
+      "sequence": 6,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "东风北桥",
+      "original_name": "东风北桥",
+      "longitude": 116.485919,
+      "latitude": 39.958375,
+      "line_name": "14号线",
+      "sequence": 7,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "枣营",
+      "original_name": "枣营",
+      "longitude": 116.474947,
+      "latitude": 39.944132,
+      "line_name": "14号线",
+      "sequence": 8,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "朝阳公园",
+      "original_name": "朝阳公园",
+      "longitude": 116.478291,
+      "latitude": 39.933492,
+      "line_name": "14号线",
+      "sequence": 9,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "3号线"
+      ]
+    },
+    {
+      "station_name": "金台路",
+      "original_name": "金台路",
+      "longitude": 116.478115,
+      "latitude": 39.923556,
+      "line_name": "14号线",
+      "sequence": 10,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "6号线"
+      ]
+    },
+    {
+      "station_name": "大望路",
+      "original_name": "大望路",
+      "longitude": 116.475783,
+      "latitude": 39.908287,
+      "line_name": "14号线",
+      "sequence": 11,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "1号线八通线"
+      ]
+    },
+    {
+      "station_name": "九龙山",
+      "original_name": "九龙山",
+      "longitude": 116.478879,
+      "latitude": 39.89321,
+      "line_name": "14号线",
+      "sequence": 12,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "7号线"
+      ]
+    },
+    {
+      "station_name": "平乐园",
+      "original_name": "平乐园",
+      "longitude": 116.477307,
+      "latitude": 39.885275,
+      "line_name": "14号线",
+      "sequence": 13,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "北工大西门",
+      "original_name": "北工大西门",
+      "longitude": 116.477282,
+      "latitude": 39.875294,
+      "line_name": "14号线",
+      "sequence": 14,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "十里河",
+      "original_name": "十里河",
+      "longitude": 116.458103,
+      "latitude": 39.866135,
+      "line_name": "14号线",
+      "sequence": 15,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "14号线",
+        "17号线"
+      ]
+    },
+    {
+      "station_name": "方庄",
+      "original_name": "方庄",
+      "longitude": 116.440244,
+      "latitude": 39.865864,
+      "line_name": "14号线",
+      "sequence": 16,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "蒲黄榆",
+      "original_name": "蒲黄榆",
+      "longitude": 116.423087,
+      "latitude": 39.865584,
+      "line_name": "14号线",
+      "sequence": 17,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "5号线"
+      ]
+    },
+    {
+      "station_name": "景泰",
+      "original_name": "景泰",
+      "longitude": 116.411026,
+      "latitude": 39.86525,
+      "line_name": "14号线",
+      "sequence": 18,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "永定门外",
+      "original_name": "永定门外",
+      "longitude": 116.399369,
+      "latitude": 39.867435,
+      "line_name": "14号线",
+      "sequence": 19,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "北京南站",
+      "original_name": "北京南站",
+      "longitude": 116.378963,
+      "latitude": 39.865029,
+      "line_name": "14号线",
+      "sequence": 20,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "4号线大兴线"
+      ]
+    },
+    {
+      "station_name": "景风门",
+      "original_name": "景风门",
+      "longitude": 116.366033,
+      "latitude": 39.862631,
+      "line_name": "14号线",
+      "sequence": 21,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "19号线"
+      ]
+    },
+    {
+      "station_name": "西铁营",
+      "original_name": "西铁营",
+      "longitude": 116.355953,
+      "latitude": 39.861358,
+      "line_name": "14号线",
+      "sequence": 22,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "菜户营",
+      "original_name": "菜户营",
+      "longitude": 116.342444,
+      "latitude": 39.867627,
+      "line_name": "14号线",
+      "sequence": 23,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "丽泽商务区",
+      "original_name": "丽泽商务区",
+      "longitude": 116.331268,
+      "latitude": 39.867718,
+      "line_name": "14号线",
+      "sequence": 24,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "16号线"
+      ]
+    },
+    {
+      "station_name": "东管头",
+      "original_name": "东管头",
+      "longitude": 116.321197,
+      "latitude": 39.86757,
+      "line_name": "14号线",
+      "sequence": 25,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "西局",
+      "original_name": "西局",
+      "longitude": 116.304106,
+      "latitude": 39.866676,
+      "line_name": "14号线",
+      "sequence": 26,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "14号线"
+      ]
+    },
+    {
+      "station_name": "七里庄",
+      "original_name": "七里庄",
+      "longitude": 116.294293,
+      "latitude": 39.866981,
+      "line_name": "14号线",
+      "sequence": 27,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "9号线"
+      ]
+    },
+    {
+      "station_name": "大井",
+      "original_name": "大井",
+      "longitude": 116.276061,
+      "latitude": 39.865226,
+      "line_name": "14号线",
+      "sequence": 28,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "郭庄子",
+      "original_name": "郭庄子",
+      "longitude": 116.253068,
+      "latitude": 39.864841,
+      "line_name": "14号线",
+      "sequence": 29,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "大瓦窑",
+      "original_name": "大瓦窑",
+      "longitude": 116.24048,
+      "latitude": 39.85947,
+      "line_name": "14号线",
+      "sequence": 30,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "园博园",
+      "original_name": "园博园",
+      "longitude": 116.201643,
+      "latitude": 39.861328,
+      "line_name": "14号线",
+      "sequence": 31,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "张郭庄",
+      "original_name": "张郭庄",
+      "longitude": 116.187193,
+      "latitude": 39.8581,
+      "line_name": "14号线",
+      "sequence": 32,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "俸伯",
+      "original_name": "俸伯",
+      "longitude": 116.684732,
+      "latitude": 40.132573,
+      "line_name": "15号线",
+      "sequence": 0,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "顺义",
+      "original_name": "顺义",
+      "longitude": 116.657023,
+      "latitude": 40.129994,
+      "line_name": "15号线",
+      "sequence": 1,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "石门",
+      "original_name": "石门",
+      "longitude": 116.641117,
+      "latitude": 40.129802,
+      "line_name": "15号线",
+      "sequence": 2,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "南法信",
+      "original_name": "南法信",
+      "longitude": 116.609535,
+      "latitude": 40.128478,
+      "line_name": "15号线",
+      "sequence": 3,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "后沙峪",
+      "original_name": "后沙峪",
+      "longitude": 116.564211,
+      "latitude": 40.114127,
+      "line_name": "15号线",
+      "sequence": 4,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "花梨坎",
+      "original_name": "花梨坎",
+      "longitude": 116.557593,
+      "latitude": 40.084436,
+      "line_name": "15号线",
+      "sequence": 5,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "国展",
+      "original_name": "国展",
+      "longitude": 116.555127,
+      "latitude": 40.07003,
+      "line_name": "15号线",
+      "sequence": 6,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "孙河",
+      "original_name": "孙河",
+      "longitude": 116.5347,
+      "latitude": 40.045113,
+      "line_name": "15号线",
+      "sequence": 7,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "马泉营",
+      "original_name": "马泉营",
+      "longitude": 116.50348,
+      "latitude": 40.033721,
+      "line_name": "15号线",
+      "sequence": 8,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "崔各庄",
+      "original_name": "崔各庄",
+      "longitude": 116.492968,
+      "latitude": 40.022201,
+      "line_name": "15号线",
+      "sequence": 9,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "望京东",
+      "original_name": "望京东",
+      "longitude": 116.487105,
+      "latitude": 40.0032,
+      "line_name": "15号线",
+      "sequence": 10,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "望京",
+      "original_name": "望京",
+      "longitude": 116.469409,
+      "latitude": 39.998521,
+      "line_name": "15号线",
+      "sequence": 11,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "15号线"
+      ]
+    },
+    {
+      "station_name": "望京西",
+      "original_name": "望京西",
+      "longitude": 116.447987,
+      "latitude": 39.99416,
+      "line_name": "15号线",
+      "sequence": 12,
+      "is_transfer": true,
+      "transfer_lines": [
+        "13号线",
+        "15号线",
+        "17号线"
+      ]
+    },
+    {
+      "station_name": "关庄",
+      "original_name": "关庄",
+      "longitude": 116.430947,
+      "latitude": 40.001134,
+      "line_name": "15号线",
+      "sequence": 13,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "大屯路东",
+      "original_name": "大屯路东",
+      "longitude": 116.417377,
+      "latitude": 40.003841,
+      "line_name": "15号线",
+      "sequence": 14,
+      "is_transfer": true,
+      "transfer_lines": [
+        "15号线",
+        "5号线"
+      ]
+    },
+    {
+      "station_name": "安立路",
+      "original_name": "安立路",
+      "longitude": 116.407845,
+      "latitude": 40.002619,
+      "line_name": "15号线",
+      "sequence": 15,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "奥林匹克公园",
+      "original_name": "奥林匹克公园",
+      "longitude": 116.391758,
+      "latitude": 40.002207,
+      "line_name": "15号线",
+      "sequence": 16,
+      "is_transfer": true,
+      "transfer_lines": [
+        "15号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "北沙滩",
+      "original_name": "北沙滩",
+      "longitude": 116.368143,
+      "latitude": 40.001492,
+      "line_name": "15号线",
+      "sequence": 17,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "六道口",
+      "original_name": "六道口",
+      "longitude": 116.35275,
+      "latitude": 40.000044,
+      "line_name": "15号线",
+      "sequence": 18,
+      "is_transfer": true,
+      "transfer_lines": [
+        "15号线",
+        "昌平线"
+      ]
+    },
+    {
+      "station_name": "清华东路西口",
+      "original_name": "清华东路西口",
+      "longitude": 116.33953,
+      "latitude": 40.000673,
+      "line_name": "15号线",
+      "sequence": 19,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "北安河",
+      "original_name": "北安河",
+      "longitude": 116.130428,
+      "latitude": 40.068128,
+      "line_name": "16号线",
+      "sequence": 0,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "温阳路",
+      "original_name": "温阳路",
+      "longitude": 116.161361,
+      "latitude": 40.068516,
+      "line_name": "16号线",
+      "sequence": 1,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "稻香湖路",
+      "original_name": "稻香湖路",
+      "longitude": 116.188145,
+      "latitude": 40.068936,
+      "line_name": "16号线",
+      "sequence": 2,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "屯佃",
+      "original_name": "屯佃",
+      "longitude": 116.21585,
+      "latitude": 40.068454,
+      "line_name": "16号线",
+      "sequence": 3,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "永丰",
+      "original_name": "永丰",
+      "longitude": 116.238481,
+      "latitude": 40.071868,
+      "line_name": "16号线",
+      "sequence": 4,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "永丰南",
+      "original_name": "永丰南",
+      "longitude": 116.248154,
+      "latitude": 40.065575,
+      "line_name": "16号线",
+      "sequence": 5,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "西北旺",
+      "original_name": "西北旺",
+      "longitude": 116.257923,
+      "latitude": 40.048703,
+      "line_name": "16号线",
+      "sequence": 6,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "马连洼",
+      "original_name": "马连洼",
+      "longitude": 116.27428,
+      "latitude": 40.032713,
+      "line_name": "16号线",
+      "sequence": 7,
+      "is_transfer": true,
+      "transfer_lines": [
+        "16号线",
+        "18号线"
+      ]
+    },
+    {
+      "station_name": "农大南路",
+      "original_name": "农大南路",
+      "longitude": 116.282272,
+      "latitude": 40.021398,
+      "line_name": "16号线",
+      "sequence": 8,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "西苑",
+      "original_name": "西苑",
+      "longitude": 116.290908,
+      "latitude": 39.998258,
+      "line_name": "16号线",
+      "sequence": 9,
+      "is_transfer": true,
+      "transfer_lines": [
+        "16号线",
+        "4号线大兴线"
+      ]
+    },
+    {
+      "station_name": "万泉河桥",
+      "original_name": "万泉河桥",
+      "longitude": 116.300157,
+      "latitude": 39.985067,
+      "line_name": "16号线",
+      "sequence": 10,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "苏州街",
+      "original_name": "苏州街",
+      "longitude": 116.306332,
+      "latitude": 39.975642,
+      "line_name": "16号线",
+      "sequence": 11,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "16号线"
+      ]
+    },
+    {
+      "station_name": "苏州桥",
+      "original_name": "苏州桥",
+      "longitude": 116.307831,
+      "latitude": 39.962314,
+      "line_name": "16号线",
+      "sequence": 12,
+      "is_transfer": true,
+      "transfer_lines": [
+        "12号线",
+        "16号线"
+      ]
+    },
+    {
+      "station_name": "万寿寺",
+      "original_name": "万寿寺",
+      "longitude": 116.309904,
+      "latitude": 39.947773,
+      "line_name": "16号线",
+      "sequence": 13,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "国家图书馆",
+      "original_name": "国家图书馆",
+      "longitude": 116.32519,
+      "latitude": 39.943114,
+      "line_name": "16号线",
+      "sequence": 14,
+      "is_transfer": true,
+      "transfer_lines": [
+        "16号线",
+        "4号线大兴线",
+        "9号线"
+      ]
+    },
+    {
+      "station_name": "二里沟",
+      "original_name": "二里沟",
+      "longitude": 116.333701,
+      "latitude": 39.93241,
+      "line_name": "16号线",
+      "sequence": 15,
+      "is_transfer": true,
+      "transfer_lines": [
+        "16号线",
+        "6号线"
+      ]
+    },
+    {
+      "station_name": "甘家口",
+      "original_name": "甘家口",
+      "longitude": 116.334534,
+      "latitude": 39.923392,
+      "line_name": "16号线",
+      "sequence": 16,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "玉渊潭东门",
+      "original_name": "玉渊潭东门",
+      "longitude": 116.334546,
+      "latitude": 39.914042,
+      "line_name": "16号线",
+      "sequence": 17,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "木樨地",
+      "original_name": "木樨地",
+      "longitude": 116.337583,
+      "latitude": 39.907379,
+      "line_name": "16号线",
+      "sequence": 18,
+      "is_transfer": true,
+      "transfer_lines": [
+        "16号线",
+        "1号线八通线"
+      ]
+    },
+    {
+      "station_name": "达官营",
+      "original_name": "达官营",
+      "longitude": 116.335608,
+      "latitude": 39.889898,
+      "line_name": "16号线",
+      "sequence": 19,
+      "is_transfer": true,
+      "transfer_lines": [
+        "16号线",
+        "7号线"
+      ]
+    },
+    {
+      "station_name": "红莲南路",
+      "original_name": "红莲南路",
+      "longitude": 116.336668,
+      "latitude": 39.877533,
+      "line_name": "16号线",
+      "sequence": 20,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "丽泽商务区",
+      "original_name": "丽泽商务区",
+      "longitude": 116.331268,
+      "latitude": 39.867718,
+      "line_name": "16号线",
+      "sequence": 21,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "16号线"
+      ]
+    },
+    {
+      "station_name": "东管头南",
+      "original_name": "东管头南",
+      "longitude": 116.323133,
+      "latitude": 39.855638,
+      "line_name": "16号线",
+      "sequence": 22,
+      "is_transfer": true,
+      "transfer_lines": [
+        "16号线",
+        "房山线"
+      ]
+    },
+    {
+      "station_name": "丰台站",
+      "original_name": "丰台站",
+      "longitude": 116.304501,
+      "latitude": 39.850249,
+      "line_name": "16号线",
+      "sequence": 23,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "16号线"
+      ]
+    },
+    {
+      "station_name": "丰台南路",
+      "original_name": "丰台南路",
+      "longitude": 116.296552,
+      "latitude": 39.841106,
+      "line_name": "16号线",
+      "sequence": 24,
+      "is_transfer": true,
+      "transfer_lines": [
+        "16号线",
+        "9号线"
+      ]
+    },
+    {
+      "station_name": "富丰桥",
+      "original_name": "富丰桥",
+      "longitude": 116.287023,
+      "latitude": 39.836228,
+      "line_name": "16号线",
+      "sequence": 25,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "看丹",
+      "original_name": "看丹",
+      "longitude": 116.272519,
+      "latitude": 39.83491,
+      "line_name": "16号线",
+      "sequence": 26,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "榆树庄",
+      "original_name": "榆树庄",
+      "longitude": 116.258964,
+      "latitude": 39.838742,
+      "line_name": "16号线",
+      "sequence": 27,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "洪泰庄",
+      "original_name": "洪泰庄",
+      "longitude": 116.249321,
+      "latitude": 39.848538,
+      "line_name": "16号线",
+      "sequence": 28,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "宛平城",
+      "original_name": "宛平城",
+      "longitude": 116.229571,
+      "latitude": 39.849056,
+      "line_name": "16号线",
+      "sequence": 29,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "嘉会湖",
+      "original_name": "嘉会湖",
+      "longitude": 116.610369,
+      "latitude": 39.792902,
+      "line_name": "17号线",
+      "sequence": 0,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "次渠",
+      "original_name": "次渠",
+      "longitude": 116.591563,
+      "latitude": 39.80355,
+      "line_name": "17号线",
+      "sequence": 1,
+      "is_transfer": true,
+      "transfer_lines": [
+        "17号线",
+        "亦庄线"
+      ]
+    },
+    {
+      "station_name": "次渠北",
+      "original_name": "次渠北",
+      "longitude": 116.57667,
+      "latitude": 39.80939,
+      "line_name": "17号线",
+      "sequence": 2,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "北神树",
+      "original_name": "北神树",
+      "longitude": 116.552736,
+      "latitude": 39.818596,
+      "line_name": "17号线",
+      "sequence": 3,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "十八里店",
+      "original_name": "十八里店",
+      "longitude": 116.495847,
+      "latitude": 39.8443,
+      "line_name": "17号线",
+      "sequence": 4,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "周家庄",
+      "original_name": "周家庄",
+      "longitude": 116.476361,
+      "latitude": 39.856706,
+      "line_name": "17号线",
+      "sequence": 5,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "十里河",
+      "original_name": "十里河",
+      "longitude": 116.458103,
+      "latitude": 39.866135,
+      "line_name": "17号线",
+      "sequence": 6,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "14号线",
+        "17号线"
+      ]
+    },
+    {
+      "station_name": "潘家园西",
+      "original_name": "潘家园西",
+      "longitude": 116.450869,
+      "latitude": 39.875272,
+      "line_name": "17号线",
+      "sequence": 7,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "永安里",
+      "original_name": "永安里",
+      "longitude": 116.450305,
+      "latitude": 39.909823,
+      "line_name": "17号线",
+      "sequence": 8,
+      "is_transfer": true,
+      "transfer_lines": [
+        "17号线",
+        "1号线八通线"
+      ]
+    },
+    {
+      "station_name": "东大桥",
+      "original_name": "东大桥",
+      "longitude": 116.450379,
+      "latitude": 39.922852,
+      "line_name": "17号线",
+      "sequence": 9,
+      "is_transfer": true,
+      "transfer_lines": [
+        "17号线",
+        "6号线"
+      ]
+    },
+    {
+      "station_name": "工人体育场",
+      "original_name": "工人体育场",
+      "longitude": 116.450448,
+      "latitude": 39.934058,
+      "line_name": "17号线",
+      "sequence": 10,
+      "is_transfer": true,
+      "transfer_lines": [
+        "17号线",
+        "3号线"
+      ]
+    },
+    {
+      "station_name": "左家庄",
+      "original_name": "左家庄",
+      "longitude": 116.44272,
+      "latitude": 39.949968,
+      "line_name": "17号线",
+      "sequence": 11,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "西坝河",
+      "original_name": "西坝河",
+      "longitude": 116.442254,
+      "latitude": 39.96571,
+      "line_name": "17号线",
+      "sequence": 12,
+      "is_transfer": true,
+      "transfer_lines": [
+        "12号线",
+        "17号线"
+      ]
+    },
+    {
+      "station_name": "太阳宫",
+      "original_name": "太阳宫",
+      "longitude": 116.448213,
+      "latitude": 39.973816,
+      "line_name": "17号线",
+      "sequence": 13,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "17号线"
+      ]
+    },
+    {
+      "station_name": "望京西",
+      "original_name": "望京西",
+      "longitude": 116.447987,
+      "latitude": 39.99416,
+      "line_name": "17号线",
+      "sequence": 14,
+      "is_transfer": true,
+      "transfer_lines": [
+        "13号线",
+        "15号线",
+        "17号线"
+      ]
+    },
+    {
+      "station_name": "红军营",
+      "original_name": "红军营",
+      "longitude": 116.441797,
+      "latitude": 40.033722,
+      "line_name": "17号线",
+      "sequence": 15,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "清河营",
+      "original_name": "清河营",
+      "longitude": 116.442102,
+      "latitude": 40.050784,
+      "line_name": "17号线",
+      "sequence": 16,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "天通苑东",
+      "original_name": "天通苑东",
+      "longitude": 116.44234,
+      "latitude": 40.068348,
+      "line_name": "17号线",
+      "sequence": 17,
+      "is_transfer": true,
+      "transfer_lines": [
+        "17号线",
+        "18号线"
+      ]
+    },
+    {
+      "station_name": "未来科学城",
+      "original_name": "未来科学城",
+      "longitude": 116.466838,
+      "latitude": 40.115628,
+      "line_name": "17号线",
+      "sequence": 18,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "未来科学城北",
+      "original_name": "未来科学城北",
+      "longitude": 116.468858,
+      "latitude": 40.130075,
+      "line_name": "17号线",
+      "sequence": 19,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "马连洼",
+      "original_name": "马连洼",
+      "longitude": 116.27428,
+      "latitude": 40.032713,
+      "line_name": "18号线",
+      "sequence": 0,
+      "is_transfer": true,
+      "transfer_lines": [
+        "16号线",
+        "18号线"
+      ]
+    },
+    {
+      "station_name": "上地软件园",
+      "original_name": "上地软件园",
+      "longitude": 116.286834,
+      "latitude": 40.043954,
+      "line_name": "18号线",
+      "sequence": 1,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "东北旺",
+      "original_name": "东北旺",
+      "longitude": 116.295038,
+      "latitude": 40.053069,
+      "line_name": "18号线",
+      "sequence": 2,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "龙泽西",
+      "original_name": "龙泽西",
+      "longitude": 116.309473,
+      "latitude": 40.07271,
+      "line_name": "18号线",
+      "sequence": 3,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "回龙观西大街",
+      "original_name": "回龙观西大街",
+      "longitude": 116.330669,
+      "latitude": 40.078414,
+      "line_name": "18号线",
+      "sequence": 4,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "文华路",
+      "original_name": "文华路",
+      "longitude": 116.342685,
+      "latitude": 40.080137,
+      "line_name": "18号线",
+      "sequence": 5,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "回龙观东大街",
+      "original_name": "回龙观东大街",
+      "longitude": 116.363027,
+      "latitude": 40.081194,
+      "line_name": "18号线",
+      "sequence": 6,
+      "is_transfer": true,
+      "transfer_lines": [
+        "18号线",
+        "8号线"
+      ]
+    },
+    {
+      "station_name": "霍营东",
+      "original_name": "霍营东",
+      "longitude": 116.376549,
+      "latitude": 40.082034,
+      "line_name": "18号线",
+      "sequence": 7,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "天通苑",
+      "original_name": "天通苑",
+      "longitude": 116.41289,
+      "latitude": 40.075248,
+      "line_name": "18号线",
+      "sequence": 8,
+      "is_transfer": true,
+      "transfer_lines": [
+        "18号线",
+        "5号线"
+      ]
+    },
+    {
+      "station_name": "太平庄",
+      "original_name": "太平庄",
+      "longitude": 116.426731,
+      "latitude": 40.074126,
+      "line_name": "18号线",
+      "sequence": 9,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "天通苑东",
+      "original_name": "天通苑东",
+      "longitude": 116.44234,
+      "latitude": 40.068348,
+      "line_name": "18号线",
+      "sequence": 10,
+      "is_transfer": true,
+      "transfer_lines": [
+        "17号线",
+        "18号线"
+      ]
+    },
+    {
+      "station_name": "新宫",
+      "original_name": "新宫",
+      "longitude": 116.365549,
+      "latitude": 39.812592,
+      "line_name": "19号线",
+      "sequence": 0,
+      "is_transfer": true,
+      "transfer_lines": [
+        "19号线",
+        "4号线大兴线"
+      ]
+    },
+    {
+      "station_name": "新发地",
+      "original_name": "新发地",
+      "longitude": 116.346333,
+      "latitude": 39.823455,
+      "line_name": "19号线",
+      "sequence": 1,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "草桥",
+      "original_name": "草桥",
+      "longitude": 116.351387,
+      "latitude": 39.845869,
+      "line_name": "19号线",
+      "sequence": 2,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "19号线",
+        "大兴机场线"
+      ]
+    },
+    {
+      "station_name": "景风门",
+      "original_name": "景风门",
+      "longitude": 116.366033,
+      "latitude": 39.862631,
+      "line_name": "19号线",
+      "sequence": 3,
+      "is_transfer": true,
+      "transfer_lines": [
+        "14号线",
+        "19号线"
+      ]
+    },
+    {
+      "station_name": "牛街",
+      "original_name": "牛街",
+      "longitude": 116.363481,
+      "latitude": 39.889605,
+      "line_name": "19号线",
+      "sequence": 4,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "太平桥",
+      "original_name": "太平桥",
+      "longitude": 116.363245,
+      "latitude": 39.909755,
+      "line_name": "19号线",
+      "sequence": 5,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "平安里",
+      "original_name": "平安里",
+      "longitude": 116.372883,
+      "latitude": 39.933949,
+      "line_name": "19号线",
+      "sequence": 6,
+      "is_transfer": true,
+      "transfer_lines": [
+        "19号线",
+        "4号线大兴线",
+        "6号线"
+      ]
+    },
+    {
+      "station_name": "积水潭",
+      "original_name": "积水潭",
+      "longitude": 116.373126,
+      "latitude": 39.948653,
+      "line_name": "19号线",
+      "sequence": 7,
+      "is_transfer": true,
+      "transfer_lines": [
+        "19号线",
+        "2号线"
+      ]
+    },
+    {
+      "station_name": "北太平庄",
+      "original_name": "北太平庄",
+      "longitude": 116.370037,
+      "latitude": 39.967882,
+      "line_name": "19号线",
+      "sequence": 8,
+      "is_transfer": true,
+      "transfer_lines": [
+        "12号线",
+        "19号线"
+      ]
+    },
+    {
+      "station_name": "牡丹园",
+      "original_name": "牡丹园",
+      "longitude": 116.369844,
+      "latitude": 39.976603,
+      "line_name": "19号线",
+      "sequence": 9,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "19号线"
+      ]
+    },
+    {
+      "station_name": "昌平西山口",
+      "original_name": "昌平西山口",
+      "longitude": 116.195371,
+      "latitude": 40.244624,
+      "line_name": "昌平线",
+      "sequence": 0,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "十三陵景区",
+      "original_name": "十三陵景区",
+      "longitude": 116.207729,
+      "latitude": 40.240255,
+      "line_name": "昌平线",
+      "sequence": 1,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "昌平",
+      "original_name": "昌平",
+      "longitude": 116.23359,
+      "latitude": 40.22055,
+      "line_name": "昌平线",
+      "sequence": 2,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "昌平东关",
+      "original_name": "昌平东关",
+      "longitude": 116.262059,
+      "latitude": 40.221726,
+      "line_name": "昌平线",
+      "sequence": 3,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "北邵洼",
+      "original_name": "北邵洼",
+      "longitude": 116.281949,
+      "latitude": 40.222001,
+      "line_name": "昌平线",
+      "sequence": 4,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "南邵",
+      "original_name": "南邵",
+      "longitude": 116.287534,
+      "latitude": 40.207492,
+      "line_name": "昌平线",
+      "sequence": 5,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "沙河高教园",
+      "original_name": "沙河高教园",
+      "longitude": 116.280465,
+      "latitude": 40.164666,
+      "line_name": "昌平线",
+      "sequence": 6,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "沙河",
+      "original_name": "沙河",
+      "longitude": 116.288865,
+      "latitude": 40.148278,
+      "line_name": "昌平线",
+      "sequence": 7,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "巩华城",
+      "original_name": "巩华城",
+      "longitude": 116.293979,
+      "latitude": 40.1309,
+      "line_name": "昌平线",
+      "sequence": 8,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "朱辛庄",
+      "original_name": "朱辛庄",
+      "longitude": 116.313698,
+      "latitude": 40.104297,
+      "line_name": "昌平线",
+      "sequence": 9,
+      "is_transfer": true,
+      "transfer_lines": [
+        "8号线",
+        "昌平线"
+      ]
+    },
+    {
+      "station_name": "生命科学园",
+      "original_name": "生命科学园",
+      "longitude": 116.29423,
+      "latitude": 40.09479,
+      "line_name": "昌平线",
+      "sequence": 10,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "西二旗",
+      "original_name": "西二旗",
+      "longitude": 116.306295,
+      "latitude": 40.053034,
+      "line_name": "昌平线",
+      "sequence": 11,
+      "is_transfer": true,
+      "transfer_lines": [
+        "13号线",
+        "昌平线"
+      ]
+    },
+    {
+      "station_name": "清河站",
+      "original_name": "清河站",
+      "longitude": 116.314961,
+      "latitude": 40.041164,
+      "line_name": "昌平线",
+      "sequence": 12,
+      "is_transfer": true,
+      "transfer_lines": [
+        "13号线",
+        "昌平线"
+      ]
+    },
+    {
+      "station_name": "朱房北",
+      "original_name": "朱房北",
+      "longitude": 116.331711,
+      "latitude": 40.035954,
+      "line_name": "昌平线",
+      "sequence": 13,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "清河小营桥",
+      "original_name": "清河小营桥",
+      "longitude": 116.343739,
+      "latitude": 40.034723,
+      "line_name": "昌平线",
+      "sequence": 14,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "学知园",
+      "original_name": "学知园",
+      "longitude": 116.352195,
+      "latitude": 40.015011,
+      "line_name": "昌平线",
+      "sequence": 15,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "六道口",
+      "original_name": "六道口",
+      "longitude": 116.35275,
+      "latitude": 40.000044,
+      "line_name": "昌平线",
+      "sequence": 16,
+      "is_transfer": true,
+      "transfer_lines": [
+        "15号线",
+        "昌平线"
+      ]
+    },
+    {
+      "station_name": "学院桥",
+      "original_name": "学院桥",
+      "longitude": 116.353438,
+      "latitude": 39.988206,
+      "line_name": "昌平线",
+      "sequence": 17,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "西土城",
+      "original_name": "西土城",
+      "longitude": 116.354314,
+      "latitude": 39.976372,
+      "line_name": "昌平线",
+      "sequence": 18,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "昌平线"
+      ]
+    },
+    {
+      "station_name": "蓟门桥",
+      "original_name": "蓟门桥",
+      "longitude": 116.35597,
+      "latitude": 39.967747,
+      "line_name": "昌平线",
+      "sequence": 19,
+      "is_transfer": true,
+      "transfer_lines": [
+        "12号线",
+        "昌平线"
+      ]
+    },
+    {
+      "station_name": "草桥",
+      "original_name": "草桥",
+      "longitude": 116.351387,
+      "latitude": 39.845869,
+      "line_name": "大兴机场线",
+      "sequence": 0,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "19号线",
+        "大兴机场线"
+      ]
+    },
+    {
+      "station_name": "大兴新城",
+      "original_name": "大兴新城",
+      "longitude": 116.365522,
+      "latitude": 39.735583,
+      "line_name": "大兴机场线",
+      "sequence": 1,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "大兴机场",
+      "original_name": "大兴机场",
+      "longitude": 116.416608,
+      "latitude": 39.513289,
+      "line_name": "大兴机场线",
+      "sequence": 2,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "阎村东",
+      "original_name": "阎村东",
+      "longitude": 116.100817,
+      "latitude": 39.729028,
+      "line_name": "房山线",
+      "sequence": 0,
+      "is_transfer": true,
+      "transfer_lines": [
+        "房山线",
+        "燕房线"
+      ]
+    },
+    {
+      "station_name": "苏庄",
+      "original_name": "苏庄",
+      "longitude": 116.125306,
+      "latitude": 39.723188,
+      "line_name": "房山线",
+      "sequence": 1,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "良乡南关",
+      "original_name": "良乡南关",
+      "longitude": 116.140804,
+      "latitude": 39.723202,
+      "line_name": "房山线",
+      "sequence": 2,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "良乡大学城西",
+      "original_name": "良乡大学城西",
+      "longitude": 116.156282,
+      "latitude": 39.723157,
+      "line_name": "房山线",
+      "sequence": 3,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "良乡大学城",
+      "original_name": "良乡大学城",
+      "longitude": 116.176541,
+      "latitude": 39.723159,
+      "line_name": "房山线",
+      "sequence": 4,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "良乡大学城北",
+      "original_name": "良乡大学城北",
+      "longitude": 116.18348,
+      "latitude": 39.729906,
+      "line_name": "房山线",
+      "sequence": 5,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "广阳城",
+      "original_name": "广阳城",
+      "longitude": 116.184985,
+      "latitude": 39.74793,
+      "line_name": "房山线",
+      "sequence": 6,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "篱笆房",
+      "original_name": "篱笆房",
+      "longitude": 116.189486,
+      "latitude": 39.760636,
+      "line_name": "房山线",
+      "sequence": 7,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "长阳",
+      "original_name": "长阳",
+      "longitude": 116.212692,
+      "latitude": 39.763871,
+      "line_name": "房山线",
+      "sequence": 8,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "稻田",
+      "original_name": "稻田",
+      "longitude": 116.21884,
+      "latitude": 39.794885,
+      "line_name": "房山线",
+      "sequence": 9,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "大葆台",
+      "original_name": "大葆台",
+      "longitude": 116.291681,
+      "latitude": 39.80781,
+      "line_name": "房山线",
+      "sequence": 10,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "郭公庄",
+      "original_name": "郭公庄",
+      "longitude": 116.301889,
+      "latitude": 39.814322,
+      "line_name": "房山线",
+      "sequence": 11,
+      "is_transfer": true,
+      "transfer_lines": [
+        "9号线",
+        "房山线"
+      ]
+    },
+    {
+      "station_name": "白盆窑",
+      "original_name": "白盆窑",
+      "longitude": 116.313391,
+      "latitude": 39.81959,
+      "line_name": "房山线",
+      "sequence": 12,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "花乡东桥",
+      "original_name": "花乡东桥",
+      "longitude": 116.320064,
+      "latitude": 39.829211,
+      "line_name": "房山线",
+      "sequence": 13,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "首经贸",
+      "original_name": "首经贸",
+      "longitude": 116.320202,
+      "latitude": 39.844463,
+      "line_name": "房山线",
+      "sequence": 14,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "房山线"
+      ]
+    },
+    {
+      "station_name": "东管头南",
+      "original_name": "东管头南",
+      "longitude": 116.323133,
+      "latitude": 39.855638,
+      "line_name": "房山线",
+      "sequence": 15,
+      "is_transfer": true,
+      "transfer_lines": [
+        "16号线",
+        "房山线"
+      ]
+    },
+    {
+      "station_name": "3号航站楼",
+      "original_name": "3号航站楼",
+      "longitude": 116.615583,
+      "latitude": 40.052657,
+      "line_name": "首都机场线",
+      "sequence": 0,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "2号航站楼",
+      "original_name": "2号航站楼",
+      "longitude": 116.592808,
+      "latitude": 40.079311,
+      "line_name": "首都机场线",
+      "sequence": 1,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "三元桥",
+      "original_name": "三元桥",
+      "longitude": 116.456997,
+      "latitude": 39.961508,
+      "line_name": "首都机场线",
+      "sequence": 2,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "12号线",
+        "首都机场线"
+      ]
+    },
+    {
+      "station_name": "东直门",
+      "original_name": "东直门",
+      "longitude": 116.435842,
+      "latitude": 39.941626,
+      "line_name": "首都机场线",
+      "sequence": 3,
+      "is_transfer": true,
+      "transfer_lines": [
+        "13号线",
+        "2号线",
+        "首都机场线"
+      ]
+    },
+    {
+      "station_name": "北新桥",
+      "original_name": "北新桥",
+      "longitude": 116.416884,
+      "latitude": 39.940782,
+      "line_name": "首都机场线",
+      "sequence": 4,
+      "is_transfer": true,
+      "transfer_lines": [
+        "5号线",
+        "首都机场线"
+      ]
+    },
+    {
+      "station_name": "巴沟",
+      "original_name": "巴沟",
+      "longitude": 116.293357,
+      "latitude": 39.974414,
+      "line_name": "西郊线",
+      "sequence": 0,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "西郊线"
+      ]
+    },
+    {
+      "station_name": "颐和园西门",
+      "original_name": "颐和园西门",
+      "longitude": 116.263248,
+      "latitude": 39.985697,
+      "line_name": "西郊线",
+      "sequence": 1,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "茶棚",
+      "original_name": "茶棚",
+      "longitude": 116.2481,
+      "latitude": 39.982113,
+      "line_name": "西郊线",
+      "sequence": 2,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "万安",
+      "original_name": "万安",
+      "longitude": 116.231977,
+      "latitude": 39.984001,
+      "line_name": "西郊线",
+      "sequence": 3,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "国家植物园",
+      "original_name": "国家植物园",
+      "longitude": 116.215722,
+      "latitude": 39.993537,
+      "line_name": "西郊线",
+      "sequence": 4,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "香山",
+      "original_name": "香山",
+      "longitude": 116.204491,
+      "latitude": 39.994056,
+      "line_name": "西郊线",
+      "sequence": 5,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "阎村东",
+      "original_name": "阎村东",
+      "longitude": 116.100817,
+      "latitude": 39.729028,
+      "line_name": "燕房线",
+      "sequence": 0,
+      "is_transfer": true,
+      "transfer_lines": [
+        "房山线",
+        "燕房线"
+      ]
+    },
+    {
+      "station_name": "紫草坞",
+      "original_name": "紫草坞",
+      "longitude": 116.08672,
+      "latitude": 39.724606,
+      "line_name": "燕房线",
+      "sequence": 1,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "阎村",
+      "original_name": "阎村",
+      "longitude": 116.080165,
+      "latitude": 39.716731,
+      "line_name": "燕房线",
+      "sequence": 2,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "星城",
+      "original_name": "星城",
+      "longitude": 116.06137,
+      "latitude": 39.713681,
+      "line_name": "燕房线",
+      "sequence": 3,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "大石河东",
+      "original_name": "大石河东",
+      "longitude": 116.039906,
+      "latitude": 39.709893,
+      "line_name": "燕房线",
+      "sequence": 4,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "马各庄",
+      "original_name": "马各庄",
+      "longitude": 116.016606,
+      "latitude": 39.705103,
+      "line_name": "燕房线",
+      "sequence": 5,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "饶乐府",
+      "original_name": "饶乐府",
+      "longitude": 116.006103,
+      "latitude": 39.701471,
+      "line_name": "燕房线",
+      "sequence": 6,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "房山城关",
+      "original_name": "房山城关",
+      "longitude": 115.989599,
+      "latitude": 39.706061,
+      "line_name": "燕房线",
+      "sequence": 7,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "燕山",
+      "original_name": "燕山",
+      "longitude": 115.973395,
+      "latitude": 39.719615,
+      "line_name": "燕房线",
+      "sequence": 8,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "宋家庄",
+      "original_name": "宋家庄",
+      "longitude": 116.428368,
+      "latitude": 39.845849,
+      "line_name": "亦庄线",
+      "sequence": 0,
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "5号线",
+        "亦庄线"
+      ]
+    },
+    {
+      "station_name": "肖村",
+      "original_name": "肖村",
+      "longitude": 116.448364,
+      "latitude": 39.834217,
+      "line_name": "亦庄线",
+      "sequence": 1,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "小红门",
+      "original_name": "小红门",
+      "longitude": 116.459226,
+      "latitude": 39.827951,
+      "line_name": "亦庄线",
+      "sequence": 2,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "旧宫",
+      "original_name": "旧宫",
+      "longitude": 116.460789,
+      "latitude": 39.80691,
+      "line_name": "亦庄线",
+      "sequence": 3,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "亦庄桥",
+      "original_name": "亦庄桥",
+      "longitude": 116.480307,
+      "latitude": 39.803011,
+      "line_name": "亦庄线",
+      "sequence": 4,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "亦庄文化园",
+      "original_name": "亦庄文化园",
+      "longitude": 116.490632,
+      "latitude": 39.80689,
+      "line_name": "亦庄线",
+      "sequence": 5,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "万源街",
+      "original_name": "万源街",
+      "longitude": 116.505403,
+      "latitude": 39.802971,
+      "line_name": "亦庄线",
+      "sequence": 6,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "荣京东街",
+      "original_name": "荣京东街",
+      "longitude": 116.513321,
+      "latitude": 39.793189,
+      "line_name": "亦庄线",
+      "sequence": 7,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "荣昌东街",
+      "original_name": "荣昌东街",
+      "longitude": 116.521688,
+      "latitude": 39.782832,
+      "line_name": "亦庄线",
+      "sequence": 8,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "同济南路",
+      "original_name": "同济南路",
+      "longitude": 116.539901,
+      "latitude": 39.772962,
+      "line_name": "亦庄线",
+      "sequence": 9,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "经海路",
+      "original_name": "经海路",
+      "longitude": 116.562321,
+      "latitude": 39.783673,
+      "line_name": "亦庄线",
+      "sequence": 10,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "次渠南",
+      "original_name": "次渠南",
+      "longitude": 116.581357,
+      "latitude": 39.795118,
+      "line_name": "亦庄线",
+      "sequence": 11,
+      "is_transfer": false,
+      "transfer_lines": []
+    },
+    {
+      "station_name": "次渠",
+      "original_name": "次渠",
+      "longitude": 116.591563,
+      "latitude": 39.80355,
+      "line_name": "亦庄线",
+      "sequence": 12,
+      "is_transfer": true,
+      "transfer_lines": [
+        "17号线",
+        "亦庄线"
+      ]
+    },
+    {
+      "station_name": "亦庄火车站",
+      "original_name": "亦庄火车站",
+      "longitude": 116.601913,
+      "latitude": 39.812607,
+      "line_name": "亦庄线",
+      "sequence": 13,
+      "is_transfer": false,
+      "transfer_lines": []
+    }
+  ]
+}

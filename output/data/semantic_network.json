@@ -1,0 +1,3852 @@
+[
+  {
+    "city": "上海",
+    "station_count": 418,
+    "nodes": [
+      {
+        "id": "路",
+        "frequency": 88
+      },
+      {
+        "id": "新村",
+        "frequency": 12
+      },
+      {
+        "id": "南路",
+        "frequency": 11
+      },
+      {
+        "id": "上海",
+        "frequency": 11
+      },
+      {
+        "id": "中路",
+        "frequency": 9
+      },
+      {
+        "id": "西路",
+        "frequency": 9
+      },
+      {
+        "id": "大道",
+        "frequency": 8
+      },
+      {
+        "id": "公园",
+        "frequency": 6
+      },
+      {
+        "id": "公路",
+        "frequency": 5
+      },
+      {
+        "id": "东路",
+        "frequency": 5
+      },
+      {
+        "id": "北路",
+        "frequency": 5
+      },
+      {
+        "id": "新城",
+        "frequency": 4
+      },
+      {
+        "id": "浦东",
+        "frequency": 4
+      },
+      {
+        "id": "松江",
+        "frequency": 4
+      },
+      {
+        "id": "号",
+        "frequency": 4
+      },
+      {
+        "id": "浦",
+        "frequency": 3
+      },
+      {
+        "id": "三路",
+        "frequency": 3
+      },
+      {
+        "id": "体育中心",
+        "frequency": 3
+      },
+      {
+        "id": "淞",
+        "frequency": 3
+      },
+      {
+        "id": "嘉定",
+        "frequency": 3
+      },
+      {
+        "id": "新",
+        "frequency": 3
+      },
+      {
+        "id": "华夏",
+        "frequency": 3
+      },
+      {
+        "id": "国家",
+        "frequency": 3
+      },
+      {
+        "id": "(",
+        "frequency": 3
+      },
+      {
+        "id": "2",
+        "frequency": 3
+      },
+      {
+        "id": ")",
+        "frequency": 3
+      },
+      {
+        "id": "虹桥",
+        "frequency": 3
+      },
+      {
+        "id": "东",
+        "frequency": 3
+      },
+      {
+        "id": "泾",
+        "frequency": 3
+      },
+      {
+        "id": "南",
+        "frequency": 3
+      }
+    ],
+    "edges": [
+      {
+        "source": "号",
+        "target": "航站楼",
+        "weight": 4
+      },
+      {
+        "source": "(",
+        "target": ")",
+        "weight": 3
+      },
+      {
+        "source": "1",
+        "target": "号",
+        "weight": 3
+      },
+      {
+        "source": "2",
+        "target": "号",
+        "weight": 3
+      },
+      {
+        "source": "会展中心",
+        "target": "国家",
+        "weight": 2
+      },
+      {
+        "source": "(",
+        "target": "国家",
+        "weight": 2
+      },
+      {
+        "source": "号线",
+        "target": "国家",
+        "weight": 2
+      },
+      {
+        "source": ")",
+        "target": "国家",
+        "weight": 2
+      },
+      {
+        "source": "(",
+        "target": "会展中心",
+        "weight": 2
+      },
+      {
+        "source": "会展中心",
+        "target": "号线",
+        "weight": 2
+      },
+      {
+        "source": ")",
+        "target": "会展中心",
+        "weight": 2
+      },
+      {
+        "source": "(",
+        "target": "号线",
+        "weight": 2
+      },
+      {
+        "source": ")",
+        "target": "号线",
+        "weight": 2
+      },
+      {
+        "source": "浜",
+        "target": "路",
+        "weight": 2
+      },
+      {
+        "source": "号",
+        "target": "虹桥",
+        "weight": 2
+      },
+      {
+        "source": "航站楼",
+        "target": "虹桥",
+        "weight": 2
+      },
+      {
+        "source": "1",
+        "target": "航站楼",
+        "weight": 2
+      },
+      {
+        "source": "号",
+        "target": "浦东",
+        "weight": 2
+      },
+      {
+        "source": "2",
+        "target": "航站楼",
+        "weight": 2
+      },
+      {
+        "source": "一大",
+        "target": "会址",
+        "weight": 2
+      },
+      {
+        "source": "·",
+        "target": "一大",
+        "weight": 2
+      },
+      {
+        "source": "·",
+        "target": "会址",
+        "weight": 2
+      },
+      {
+        "source": "保税区",
+        "target": "外高桥",
+        "weight": 2
+      },
+      {
+        "source": "桥西",
+        "target": "高",
+        "weight": 1
+      },
+      {
+        "source": "山路",
+        "target": "成",
+        "weight": 1
+      },
+      {
+        "source": "三路",
+        "target": "浦",
+        "weight": 1
+      },
+      {
+        "source": "世纪",
+        "target": "大道",
+        "weight": 1
+      },
+      {
+        "source": "光明",
+        "target": "路",
+        "weight": 1
+      },
+      {
+        "source": "国权",
+        "target": "路",
+        "weight": 1
+      },
+      {
+        "source": "路",
+        "target": "隆德",
+        "weight": 1
+      }
+    ],
+    "top_cooccurrence": [
+      {
+        "pair": [
+          "号",
+          "航站楼"
+        ],
+        "count": 4
+      },
+      {
+        "pair": [
+          "(",
+          ")"
+        ],
+        "count": 3
+      },
+      {
+        "pair": [
+          "1",
+          "号"
+        ],
+        "count": 3
+      },
+      {
+        "pair": [
+          "2",
+          "号"
+        ],
+        "count": 3
+      },
+      {
+        "pair": [
+          "会展中心",
+          "国家"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "(",
+          "国家"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "号线",
+          "国家"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          ")",
+          "国家"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "(",
+          "会展中心"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "会展中心",
+          "号线"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          ")",
+          "会展中心"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "(",
+          "号线"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          ")",
+          "号线"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "浜",
+          "路"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "号",
+          "虹桥"
+        ],
+        "count": 2
+      }
+    ]
+  },
+  {
+    "city": "北京",
+    "station_count": 410,
+    "nodes": [
+      {
+        "id": "桥",
+        "frequency": 13
+      },
+      {
+        "id": "西",
+        "frequency": 10
+      },
+      {
+        "id": "北",
+        "frequency": 10
+      },
+      {
+        "id": "南",
+        "frequency": 10
+      },
+      {
+        "id": "东",
+        "frequency": 8
+      },
+      {
+        "id": "营",
+        "frequency": 5
+      },
+      {
+        "id": "路",
+        "frequency": 5
+      },
+      {
+        "id": "东坝",
+        "frequency": 4
+      },
+      {
+        "id": "庄",
+        "frequency": 4
+      },
+      {
+        "id": "良乡",
+        "frequency": 4
+      },
+      {
+        "id": "天通苑",
+        "frequency": 4
+      },
+      {
+        "id": "南路",
+        "frequency": 4
+      },
+      {
+        "id": "园",
+        "frequency": 3
+      },
+      {
+        "id": "回龙观",
+        "frequency": 3
+      },
+      {
+        "id": "东门",
+        "frequency": 3
+      },
+      {
+        "id": "清河",
+        "frequency": 3
+      },
+      {
+        "id": "高",
+        "frequency": 3
+      },
+      {
+        "id": "亦庄",
+        "frequency": 3
+      },
+      {
+        "id": "里",
+        "frequency": 3
+      },
+      {
+        "id": "口",
+        "frequency": 3
+      },
+      {
+        "id": "丰台",
+        "frequency": 3
+      },
+      {
+        "id": "昌平",
+        "frequency": 3
+      },
+      {
+        "id": "各庄",
+        "frequency": 2
+      },
+      {
+        "id": "万盛",
+        "frequency": 2
+      },
+      {
+        "id": "沙河",
+        "frequency": 2
+      },
+      {
+        "id": "东街",
+        "frequency": 2
+      },
+      {
+        "id": "黄村",
+        "frequency": 2
+      },
+      {
+        "id": "火车站",
+        "frequency": 2
+      },
+      {
+        "id": "西大街",
+        "frequency": 2
+      },
+      {
+        "id": "站",
+        "frequency": 2
+      }
+    ],
+    "edges": [
+      {
+        "source": "上",
+        "target": "地",
+        "weight": 2
+      },
+      {
+        "source": "米店",
+        "target": "高",
+        "weight": 2
+      },
+      {
+        "source": "惠新",
+        "target": "西街",
+        "weight": 2
+      },
+      {
+        "source": "大学",
+        "target": "良乡",
+        "weight": 2
+      },
+      {
+        "source": "号",
+        "target": "航站楼",
+        "weight": 2
+      },
+      {
+        "source": "乐园",
+        "target": "平",
+        "weight": 1
+      },
+      {
+        "source": "四道",
+        "target": "桥",
+        "weight": 1
+      },
+      {
+        "source": "各庄",
+        "target": "马",
+        "weight": 1
+      },
+      {
+        "source": "西",
+        "target": "钓鱼台",
+        "weight": 1
+      },
+      {
+        "source": "万盛",
+        "target": "西",
+        "weight": 1
+      },
+      {
+        "source": "沙河",
+        "target": "高教",
+        "weight": 1
+      },
+      {
+        "source": "园",
+        "target": "沙河",
+        "weight": 1
+      },
+      {
+        "source": "园",
+        "target": "高教",
+        "weight": 1
+      },
+      {
+        "source": "东街",
+        "target": "荣昌",
+        "weight": 1
+      },
+      {
+        "source": "北京",
+        "target": "南站",
+        "weight": 1
+      },
+      {
+        "source": "火车站",
+        "target": "黄村",
+        "weight": 1
+      },
+      {
+        "source": "八角",
+        "target": "游乐园",
+        "weight": 1
+      },
+      {
+        "source": "村东",
+        "target": "阎",
+        "weight": 1
+      },
+      {
+        "source": "东坝",
+        "target": "北",
+        "weight": 1
+      },
+      {
+        "source": "回龙观",
+        "target": "西大街",
+        "weight": 1
+      },
+      {
+        "source": "东门",
+        "target": "天坛",
+        "weight": 1
+      },
+      {
+        "source": "丰桥",
+        "target": "富",
+        "weight": 1
+      },
+      {
+        "source": "清河",
+        "target": "站",
+        "weight": 1
+      },
+      {
+        "source": "沟",
+        "target": "车道",
+        "weight": 1
+      },
+      {
+        "source": "内",
+        "target": "广安门",
+        "weight": 1
+      },
+      {
+        "source": "城关",
+        "target": "房山",
+        "weight": 1
+      },
+      {
+        "source": "厂",
+        "target": "蓝靛",
+        "weight": 1
+      },
+      {
+        "source": "景区",
+        "target": "欢乐谷",
+        "weight": 1
+      },
+      {
+        "source": "湾",
+        "target": "百子",
+        "weight": 1
+      },
+      {
+        "source": "白盆",
+        "target": "窑",
+        "weight": 1
+      }
+    ],
+    "top_cooccurrence": [
+      {
+        "pair": [
+          "上",
+          "地"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "米店",
+          "高"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "惠新",
+          "西街"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "大学",
+          "良乡"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "号",
+          "航站楼"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "乐园",
+          "平"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "四道",
+          "桥"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "各庄",
+          "马"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "西",
+          "钓鱼台"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "万盛",
+          "西"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "沙河",
+          "高教"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "园",
+          "沙河"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "园",
+          "高教"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "东街",
+          "荣昌"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "北京",
+          "南站"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  {
+    "city": "广州",
+    "station_count": 333,
+    "nodes": [
+      {
+        "id": "公园",
+        "frequency": 8
+      },
+      {
+        "id": "大道",
+        "frequency": 6
+      },
+      {
+        "id": "路",
+        "frequency": 6
+      },
+      {
+        "id": "大",
+        "frequency": 6
+      },
+      {
+        "id": "广场",
+        "frequency": 6
+      },
+      {
+        "id": "滘",
+        "frequency": 5
+      },
+      {
+        "id": "广州",
+        "frequency": 5
+      },
+      {
+        "id": "白云",
+        "frequency": 5
+      },
+      {
+        "id": "南",
+        "frequency": 5
+      },
+      {
+        "id": "东",
+        "frequency": 5
+      },
+      {
+        "id": "岗",
+        "frequency": 4
+      },
+      {
+        "id": "天河",
+        "frequency": 4
+      },
+      {
+        "id": "西",
+        "frequency": 4
+      },
+      {
+        "id": "北",
+        "frequency": 3
+      },
+      {
+        "id": "(",
+        "frequency": 3
+      },
+      {
+        "id": ")",
+        "frequency": 3
+      },
+      {
+        "id": "新",
+        "frequency": 3
+      },
+      {
+        "id": "和",
+        "frequency": 3
+      },
+      {
+        "id": "湖",
+        "frequency": 3
+      },
+      {
+        "id": "棠",
+        "frequency": 3
+      },
+      {
+        "id": "中",
+        "frequency": 3
+      },
+      {
+        "id": "美的",
+        "frequency": 2
+      },
+      {
+        "id": "飞",
+        "frequency": 2
+      },
+      {
+        "id": "花园",
+        "frequency": 2
+      },
+      {
+        "id": "石",
+        "frequency": 2
+      },
+      {
+        "id": "碁",
+        "frequency": 2
+      },
+      {
+        "id": "体育中心",
+        "frequency": 2
+      },
+      {
+        "id": "赤岗",
+        "frequency": 2
+      },
+      {
+        "id": "塔",
+        "frequency": 2
+      },
+      {
+        "id": "下",
+        "frequency": 2
+      }
+    ],
+    "edges": [
+      {
+        "source": "(",
+        "target": ")",
+        "weight": 3
+      },
+      {
+        "source": "石",
+        "target": "碁",
+        "weight": 2
+      },
+      {
+        "source": "(",
+        "target": "机场",
+        "weight": 2
+      },
+      {
+        "source": ")",
+        "target": "机场",
+        "weight": 2
+      },
+      {
+        "source": "岳西",
+        "target": "林",
+        "weight": 1
+      },
+      {
+        "source": "大道",
+        "target": "美的",
+        "weight": 1
+      },
+      {
+        "source": "湴",
+        "target": "长",
+        "weight": 1
+      },
+      {
+        "source": "北",
+        "target": "滘",
+        "weight": 1
+      },
+      {
+        "source": "公园",
+        "target": "北",
+        "weight": 1
+      },
+      {
+        "source": "公园",
+        "target": "滘",
+        "weight": 1
+      },
+      {
+        "source": "飞",
+        "target": "鹅岭",
+        "weight": 1
+      },
+      {
+        "source": "广州",
+        "target": "白云",
+        "weight": 1
+      },
+      {
+        "source": "广州",
+        "target": "站",
+        "weight": 1
+      },
+      {
+        "source": "白云",
+        "target": "站",
+        "weight": 1
+      },
+      {
+        "source": "保盈",
+        "target": "大道",
+        "weight": 1
+      },
+      {
+        "source": "梅",
+        "target": "花园",
+        "weight": 1
+      },
+      {
+        "source": "亭",
+        "target": "岗",
+        "weight": 1
+      },
+      {
+        "source": "南",
+        "target": "石",
+        "weight": 1
+      },
+      {
+        "source": "南",
+        "target": "碁",
+        "weight": 1
+      },
+      {
+        "source": "大道",
+        "target": "工业",
+        "weight": 1
+      },
+      {
+        "source": "南",
+        "target": "工业",
+        "weight": 1
+      },
+      {
+        "source": "南",
+        "target": "大道",
+        "weight": 1
+      },
+      {
+        "source": "公园",
+        "target": "飞翔",
+        "weight": 1
+      },
+      {
+        "source": "体育中心",
+        "target": "南",
+        "weight": 1
+      },
+      {
+        "source": "体育",
+        "target": "西路",
+        "weight": 1
+      },
+      {
+        "source": "塔",
+        "target": "赤岗",
+        "weight": 1
+      },
+      {
+        "source": "中心",
+        "target": "妇儿",
+        "weight": 1
+      },
+      {
+        "source": "下",
+        "target": "何棠",
+        "weight": 1
+      },
+      {
+        "source": "岗",
+        "target": "浔峰",
+        "weight": 1
+      },
+      {
+        "source": "花城",
+        "target": "路",
+        "weight": 1
+      }
+    ],
+    "top_cooccurrence": [
+      {
+        "pair": [
+          "(",
+          ")"
+        ],
+        "count": 3
+      },
+      {
+        "pair": [
+          "石",
+          "碁"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "(",
+          "机场"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          ")",
+          "机场"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "岳西",
+          "林"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "大道",
+          "美的"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "湴",
+          "长"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "北",
+          "滘"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "公园",
+          "北"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "公园",
+          "滘"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "飞",
+          "鹅岭"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "广州",
+          "白云"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "广州",
+          "站"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "白云",
+          "站"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "保盈",
+          "大道"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  {
+    "city": "深圳",
+    "station_count": 354,
+    "nodes": [
+      {
+        "id": "公园",
+        "frequency": 10
+      },
+      {
+        "id": "南",
+        "frequency": 8
+      },
+      {
+        "id": "坪",
+        "frequency": 8
+      },
+      {
+        "id": "山",
+        "frequency": 8
+      },
+      {
+        "id": "西",
+        "frequency": 7
+      },
+      {
+        "id": "东",
+        "frequency": 5
+      },
+      {
+        "id": "中心",
+        "frequency": 5
+      },
+      {
+        "id": "北",
+        "frequency": 5
+      },
+      {
+        "id": "路",
+        "frequency": 4
+      },
+      {
+        "id": "口岸",
+        "frequency": 4
+      },
+      {
+        "id": "高新",
+        "frequency": 4
+      },
+      {
+        "id": "城",
+        "frequency": 3
+      },
+      {
+        "id": "湾",
+        "frequency": 3
+      },
+      {
+        "id": "机场",
+        "frequency": 3
+      },
+      {
+        "id": "宝安",
+        "frequency": 3
+      },
+      {
+        "id": "岭",
+        "frequency": 3
+      },
+      {
+        "id": "莲花",
+        "frequency": 3
+      },
+      {
+        "id": "光明",
+        "frequency": 3
+      },
+      {
+        "id": "和",
+        "frequency": 3
+      },
+      {
+        "id": "梅林",
+        "frequency": 3
+      },
+      {
+        "id": "海上",
+        "frequency": 3
+      },
+      {
+        "id": "国展",
+        "frequency": 3
+      },
+      {
+        "id": "坑",
+        "frequency": 3
+      },
+      {
+        "id": "上",
+        "frequency": 3
+      },
+      {
+        "id": "广场",
+        "frequency": 3
+      },
+      {
+        "id": "莲塘",
+        "frequency": 2
+      },
+      {
+        "id": "松岗",
+        "frequency": 2
+      },
+      {
+        "id": "红树湾",
+        "frequency": 2
+      },
+      {
+        "id": "盐田",
+        "frequency": 2
+      },
+      {
+        "id": "清",
+        "frequency": 2
+      }
+    ],
+    "edges": [
+      {
+        "source": "坪",
+        "target": "山",
+        "weight": 5
+      },
+      {
+        "source": "中心",
+        "target": "坪",
+        "weight": 2
+      },
+      {
+        "source": "中心",
+        "target": "山",
+        "weight": 2
+      },
+      {
+        "source": "海上",
+        "target": "田园",
+        "weight": 2
+      },
+      {
+        "source": "南",
+        "target": "红树湾",
+        "weight": 1
+      },
+      {
+        "source": "保税区",
+        "target": "综合",
+        "weight": 1
+      },
+      {
+        "source": "盐田",
+        "target": "路",
+        "weight": 1
+      },
+      {
+        "source": "清",
+        "target": "湖",
+        "weight": 1
+      },
+      {
+        "source": "公园",
+        "target": "前湾",
+        "weight": 1
+      },
+      {
+        "source": "口岸",
+        "target": "深圳湾",
+        "weight": 1
+      },
+      {
+        "source": "村",
+        "target": "皇岗",
+        "weight": 1
+      },
+      {
+        "source": "公园",
+        "target": "新安",
+        "weight": 1
+      },
+      {
+        "source": "凤凰",
+        "target": "城",
+        "weight": 1
+      },
+      {
+        "source": "厦",
+        "target": "湾",
+        "weight": 1
+      },
+      {
+        "source": "口岸",
+        "target": "皇岗",
+        "weight": 1
+      },
+      {
+        "source": "东",
+        "target": "机场",
+        "weight": 1
+      },
+      {
+        "source": "公园",
+        "target": "深圳湾",
+        "weight": 1
+      },
+      {
+        "source": "深",
+        "target": "理工",
+        "weight": 1
+      },
+      {
+        "source": "中心",
+        "target": "宝安",
+        "weight": 1
+      },
+      {
+        "source": "桥头",
+        "target": "西",
+        "weight": 1
+      },
+      {
+        "source": "坪",
+        "target": "高铁",
+        "weight": 1
+      },
+      {
+        "source": "坪",
+        "target": "站",
+        "weight": 1
+      },
+      {
+        "source": "山",
+        "target": "高铁",
+        "weight": 1
+      },
+      {
+        "source": "山",
+        "target": "站",
+        "weight": 1
+      },
+      {
+        "source": "站",
+        "target": "高铁",
+        "weight": 1
+      },
+      {
+        "source": "岭",
+        "target": "燕子",
+        "weight": 1
+      },
+      {
+        "source": "人才",
+        "target": "公园",
+        "weight": 1
+      },
+      {
+        "source": "后",
+        "target": "海",
+        "weight": 1
+      },
+      {
+        "source": "北",
+        "target": "莲花",
+        "weight": 1
+      },
+      {
+        "source": "光明",
+        "target": "大街",
+        "weight": 1
+      }
+    ],
+    "top_cooccurrence": [
+      {
+        "pair": [
+          "坪",
+          "山"
+        ],
+        "count": 5
+      },
+      {
+        "pair": [
+          "中心",
+          "坪"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "中心",
+          "山"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "海上",
+          "田园"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "南",
+          "红树湾"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "保税区",
+          "综合"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "盐田",
+          "路"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "清",
+          "湖"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "公园",
+          "前湾"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "口岸",
+          "深圳湾"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "村",
+          "皇岗"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "公园",
+          "新安"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "凤凰",
+          "城"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "厦",
+          "湾"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "口岸",
+          "皇岗"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  {
+    "city": "成都",
+    "station_count": 364,
+    "nodes": [
+      {
+        "id": "路",
+        "frequency": 18
+      },
+      {
+        "id": "大道",
+        "frequency": 18
+      },
+      {
+        "id": "公园",
+        "frequency": 11
+      },
+      {
+        "id": "桥",
+        "frequency": 10
+      },
+      {
+        "id": "立交",
+        "frequency": 9
+      },
+      {
+        "id": "(",
+        "frequency": 9
+      },
+      {
+        "id": ")",
+        "frequency": 9
+      },
+      {
+        "id": "天府",
+        "frequency": 8
+      },
+      {
+        "id": "寺",
+        "frequency": 8
+      },
+      {
+        "id": "东",
+        "frequency": 6
+      },
+      {
+        "id": "医院",
+        "frequency": 6
+      },
+      {
+        "id": "成都",
+        "frequency": 5
+      },
+      {
+        "id": "双流",
+        "frequency": 5
+      },
+      {
+        "id": "机场",
+        "frequency": 5
+      },
+      {
+        "id": "北路",
+        "frequency": 4
+      },
+      {
+        "id": "坝",
+        "frequency": 4
+      },
+      {
+        "id": "锦城",
+        "frequency": 4
+      },
+      {
+        "id": "广场",
+        "frequency": 4
+      },
+      {
+        "id": "省",
+        "frequency": 4
+      },
+      {
+        "id": "西",
+        "frequency": 4
+      },
+      {
+        "id": "湖",
+        "frequency": 4
+      },
+      {
+        "id": "航站楼",
+        "frequency": 4
+      },
+      {
+        "id": "草堂",
+        "frequency": 3
+      },
+      {
+        "id": "幸福",
+        "frequency": 3
+      },
+      {
+        "id": "南路",
+        "frequency": 3
+      },
+      {
+        "id": "北站",
+        "frequency": 3
+      },
+      {
+        "id": "湾",
+        "frequency": 3
+      },
+      {
+        "id": "场",
+        "frequency": 3
+      },
+      {
+        "id": "碾",
+        "frequency": 3
+      },
+      {
+        "id": "熊猫",
+        "frequency": 3
+      }
+    ],
+    "edges": [
+      {
+        "source": "(",
+        "target": ")",
+        "weight": 9
+      },
+      {
+        "source": "机场",
+        "target": "航站楼",
+        "weight": 4
+      },
+      {
+        "source": "(",
+        "target": "熊猫",
+        "weight": 3
+      },
+      {
+        "source": "基地",
+        "target": "熊猫",
+        "weight": 3
+      },
+      {
+        "source": ")",
+        "target": "熊猫",
+        "weight": 3
+      },
+      {
+        "source": "2",
+        "target": "机场",
+        "weight": 3
+      },
+      {
+        "source": "2",
+        "target": "航站楼",
+        "weight": 3
+      },
+      {
+        "source": "医院",
+        "target": "省",
+        "weight": 3
+      },
+      {
+        "source": "双流",
+        "target": "机场",
+        "weight": 3
+      },
+      {
+        "source": "双流",
+        "target": "航站楼",
+        "weight": 3
+      },
+      {
+        "source": "店子",
+        "target": "茶",
+        "weight": 2
+      },
+      {
+        "source": "广场",
+        "target": "锦城",
+        "weight": 2
+      },
+      {
+        "source": "(",
+        "target": "凤凰山",
+        "weight": 2
+      },
+      {
+        "source": "(",
+        "target": "体育",
+        "weight": 2
+      },
+      {
+        "source": "(",
+        "target": "公园",
+        "weight": 2
+      },
+      {
+        "source": "(",
+        "target": "西",
+        "weight": 2
+      },
+      {
+        "source": "体育",
+        "target": "凤凰山",
+        "weight": 2
+      },
+      {
+        "source": "公园",
+        "target": "凤凰山",
+        "weight": 2
+      },
+      {
+        "source": ")",
+        "target": "凤凰山",
+        "weight": 2
+      },
+      {
+        "source": "体育",
+        "target": "公园",
+        "weight": 2
+      },
+      {
+        "source": ")",
+        "target": "体育",
+        "weight": 2
+      },
+      {
+        "source": ")",
+        "target": "公园",
+        "weight": 2
+      },
+      {
+        "source": ")",
+        "target": "西",
+        "weight": 2
+      },
+      {
+        "source": "大道",
+        "target": "熊猫",
+        "weight": 2
+      },
+      {
+        "source": "南大门",
+        "target": "熊猫",
+        "weight": 2
+      },
+      {
+        "source": "(",
+        "target": "基地",
+        "weight": 2
+      },
+      {
+        "source": ")",
+        "target": "基地",
+        "weight": 2
+      },
+      {
+        "source": "川大",
+        "target": "校区",
+        "weight": 2
+      },
+      {
+        "source": "照壁",
+        "target": "花",
+        "weight": 2
+      },
+      {
+        "source": "天府",
+        "target": "机场",
+        "weight": 2
+      }
+    ],
+    "top_cooccurrence": [
+      {
+        "pair": [
+          "(",
+          ")"
+        ],
+        "count": 9
+      },
+      {
+        "pair": [
+          "机场",
+          "航站楼"
+        ],
+        "count": 4
+      },
+      {
+        "pair": [
+          "(",
+          "熊猫"
+        ],
+        "count": 3
+      },
+      {
+        "pair": [
+          "基地",
+          "熊猫"
+        ],
+        "count": 3
+      },
+      {
+        "pair": [
+          ")",
+          "熊猫"
+        ],
+        "count": 3
+      },
+      {
+        "pair": [
+          "2",
+          "机场"
+        ],
+        "count": 3
+      },
+      {
+        "pair": [
+          "2",
+          "航站楼"
+        ],
+        "count": 3
+      },
+      {
+        "pair": [
+          "医院",
+          "省"
+        ],
+        "count": 3
+      },
+      {
+        "pair": [
+          "双流",
+          "机场"
+        ],
+        "count": 3
+      },
+      {
+        "pair": [
+          "双流",
+          "航站楼"
+        ],
+        "count": 3
+      },
+      {
+        "pair": [
+          "店子",
+          "茶"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "广场",
+          "锦城"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "(",
+          "凤凰山"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "(",
+          "体育"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "(",
+          "公园"
+        ],
+        "count": 2
+      }
+    ]
+  },
+  {
+    "city": "武汉",
+    "station_count": 289,
+    "nodes": [
+      {
+        "id": "路",
+        "frequency": 23
+      },
+      {
+        "id": "大道",
+        "frequency": 15
+      },
+      {
+        "id": "湖",
+        "frequency": 12
+      },
+      {
+        "id": "光谷",
+        "frequency": 8
+      },
+      {
+        "id": "村",
+        "frequency": 8
+      },
+      {
+        "id": "广场",
+        "frequency": 7
+      },
+      {
+        "id": "公园",
+        "frequency": 7
+      },
+      {
+        "id": "街",
+        "frequency": 7
+      },
+      {
+        "id": "湾",
+        "frequency": 4
+      },
+      {
+        "id": "火车站",
+        "frequency": 4
+      },
+      {
+        "id": "古田",
+        "frequency": 4
+      },
+      {
+        "id": "武汉",
+        "frequency": 4
+      },
+      {
+        "id": "新城",
+        "frequency": 4
+      },
+      {
+        "id": "二路",
+        "frequency": 3
+      },
+      {
+        "id": "墩",
+        "frequency": 3
+      },
+      {
+        "id": "金银",
+        "frequency": 3
+      },
+      {
+        "id": "国博",
+        "frequency": 3
+      },
+      {
+        "id": "北",
+        "frequency": 3
+      },
+      {
+        "id": "南",
+        "frequency": 3
+      },
+      {
+        "id": "河",
+        "frequency": 3
+      },
+      {
+        "id": "四路",
+        "frequency": 3
+      },
+      {
+        "id": "东",
+        "frequency": 3
+      },
+      {
+        "id": "三路",
+        "frequency": 3
+      },
+      {
+        "id": "口",
+        "frequency": 3
+      },
+      {
+        "id": "四新",
+        "frequency": 3
+      },
+      {
+        "id": "园",
+        "frequency": 3
+      },
+      {
+        "id": "中",
+        "frequency": 3
+      },
+      {
+        "id": "一路",
+        "frequency": 3
+      },
+      {
+        "id": "汉阳",
+        "frequency": 2
+      },
+      {
+        "id": "中心",
+        "frequency": 2
+      }
+    ],
+    "edges": [
+      {
+        "source": "湖",
+        "target": "金银",
+        "weight": 2
+      },
+      {
+        "source": "中心",
+        "target": "国博",
+        "weight": 2
+      },
+      {
+        "source": "(",
+        "target": ")",
+        "weight": 2
+      },
+      {
+        "source": "广场",
+        "target": "武汉站",
+        "weight": 2
+      },
+      {
+        "source": "公园",
+        "target": "湖",
+        "weight": 2
+      },
+      {
+        "source": "东",
+        "target": "广场",
+        "weight": 2
+      },
+      {
+        "source": "地铁",
+        "target": "小镇",
+        "weight": 2
+      },
+      {
+        "source": "博园",
+        "target": "园",
+        "weight": 2
+      },
+      {
+        "source": "湖",
+        "target": "湾",
+        "weight": 1
+      },
+      {
+        "source": "总部",
+        "target": "航空",
+        "weight": 1
+      },
+      {
+        "source": "之",
+        "target": "市民",
+        "weight": 1
+      },
+      {
+        "source": "家",
+        "target": "市民",
+        "weight": 1
+      },
+      {
+        "source": "之",
+        "target": "家",
+        "weight": 1
+      },
+      {
+        "source": "小区",
+        "target": "梅苑",
+        "weight": 1
+      },
+      {
+        "source": "孟家",
+        "target": "铺",
+        "weight": 1
+      },
+      {
+        "source": "二路",
+        "target": "建设",
+        "weight": 1
+      },
+      {
+        "source": "宜居",
+        "target": "青",
+        "weight": 1
+      },
+      {
+        "source": "关山",
+        "target": "大道",
+        "weight": 1
+      },
+      {
+        "source": "汉阳",
+        "target": "火车站",
+        "weight": 1
+      },
+      {
+        "source": "唐家",
+        "target": "墩",
+        "weight": 1
+      },
+      {
+        "source": "北",
+        "target": "国博",
+        "weight": 1
+      },
+      {
+        "source": "中心",
+        "target": "北",
+        "weight": 1
+      },
+      {
+        "source": "广场",
+        "target": "洪山",
+        "weight": 1
+      },
+      {
+        "source": "七路",
+        "target": "光谷",
+        "weight": 1
+      },
+      {
+        "source": "机场",
+        "target": "通航",
+        "weight": 1
+      },
+      {
+        "source": "五路",
+        "target": "光谷",
+        "weight": 1
+      },
+      {
+        "source": "徐家",
+        "target": "棚",
+        "weight": 1
+      },
+      {
+        "source": "湖北日报",
+        "target": "省博",
+        "weight": 1
+      },
+      {
+        "source": "丹",
+        "target": "水池",
+        "weight": 1
+      },
+      {
+        "source": "大道",
+        "target": "宏图",
+        "weight": 1
+      }
+    ],
+    "top_cooccurrence": [
+      {
+        "pair": [
+          "湖",
+          "金银"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "中心",
+          "国博"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "(",
+          ")"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "广场",
+          "武汉站"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "公园",
+          "湖"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "东",
+          "广场"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "地铁",
+          "小镇"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "博园",
+          "园"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "湖",
+          "湾"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "总部",
+          "航空"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "之",
+          "市民"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "家",
+          "市民"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "之",
+          "家"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "小区",
+          "梅苑"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "孟家",
+          "铺"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  {
+    "city": "南京",
+    "station_count": 249,
+    "nodes": [
+      {
+        "id": "路",
+        "frequency": 17
+      },
+      {
+        "id": "·",
+        "frequency": 16
+      },
+      {
+        "id": "大道",
+        "frequency": 8
+      },
+      {
+        "id": "大街",
+        "frequency": 8
+      },
+      {
+        "id": "南京",
+        "frequency": 6
+      },
+      {
+        "id": "门",
+        "frequency": 6
+      },
+      {
+        "id": "南",
+        "frequency": 5
+      },
+      {
+        "id": "桥",
+        "frequency": 5
+      },
+      {
+        "id": "湖",
+        "frequency": 4
+      },
+      {
+        "id": "新城",
+        "frequency": 4
+      },
+      {
+        "id": "开发区",
+        "frequency": 4
+      },
+      {
+        "id": "广场",
+        "frequency": 4
+      },
+      {
+        "id": "街",
+        "frequency": 4
+      },
+      {
+        "id": "江宁",
+        "frequency": 3
+      },
+      {
+        "id": "公园",
+        "frequency": 3
+      },
+      {
+        "id": "都",
+        "frequency": 3
+      },
+      {
+        "id": "园",
+        "frequency": 3
+      },
+      {
+        "id": "大学",
+        "frequency": 3
+      },
+      {
+        "id": "东",
+        "frequency": 3
+      },
+      {
+        "id": "西路",
+        "frequency": 3
+      },
+      {
+        "id": "圩",
+        "frequency": 2
+      },
+      {
+        "id": "东路",
+        "frequency": 2
+      },
+      {
+        "id": "中心",
+        "frequency": 2
+      },
+      {
+        "id": "幕府",
+        "frequency": 2
+      },
+      {
+        "id": "山",
+        "frequency": 2
+      },
+      {
+        "id": "第二",
+        "frequency": 2
+      },
+      {
+        "id": "梦",
+        "frequency": 2
+      },
+      {
+        "id": "马路",
+        "frequency": 2
+      },
+      {
+        "id": "东山",
+        "frequency": 2
+      },
+      {
+        "id": "新村",
+        "frequency": 2
+      }
+    ],
+    "edges": [
+      {
+        "source": "大街",
+        "target": "都",
+        "weight": 3
+      },
+      {
+        "source": "·",
+        "target": "第二",
+        "weight": 2
+      },
+      {
+        "source": "·",
+        "target": "路",
+        "weight": 2
+      },
+      {
+        "source": "梦",
+        "target": "都",
+        "weight": 2
+      },
+      {
+        "source": "大街",
+        "target": "梦",
+        "weight": 2
+      },
+      {
+        "source": "·",
+        "target": "公园",
+        "weight": 2
+      },
+      {
+        "source": "新城",
+        "target": "空港",
+        "weight": 2
+      },
+      {
+        "source": "·",
+        "target": "医院",
+        "weight": 2
+      },
+      {
+        "source": "·",
+        "target": "中山陵",
+        "weight": 2
+      },
+      {
+        "source": "丁",
+        "target": "家庄",
+        "weight": 2
+      },
+      {
+        "source": "卧龙",
+        "target": "湖",
+        "weight": 1
+      },
+      {
+        "source": "南京",
+        "target": "林业大学",
+        "weight": 1
+      },
+      {
+        "source": "·",
+        "target": "南京",
+        "weight": 1
+      },
+      {
+        "source": "南京",
+        "target": "新庄",
+        "weight": 1
+      },
+      {
+        "source": "·",
+        "target": "林业大学",
+        "weight": 1
+      },
+      {
+        "source": "新庄",
+        "target": "林业大学",
+        "weight": 1
+      },
+      {
+        "source": "·",
+        "target": "新庄",
+        "weight": 1
+      },
+      {
+        "source": "圩",
+        "target": "马骡",
+        "weight": 1
+      },
+      {
+        "source": "卡子",
+        "target": "门",
+        "weight": 1
+      },
+      {
+        "source": "东路",
+        "target": "柳洲",
+        "weight": 1
+      },
+      {
+        "source": "中心",
+        "target": "仙林",
+        "weight": 1
+      },
+      {
+        "source": "江宁",
+        "target": "镇",
+        "weight": 1
+      },
+      {
+        "source": "学则",
+        "target": "路",
+        "weight": 1
+      },
+      {
+        "source": "大道",
+        "target": "天印",
+        "weight": 1
+      },
+      {
+        "source": "山",
+        "target": "幕府",
+        "weight": 1
+      },
+      {
+        "source": "·",
+        "target": "南湖",
+        "weight": 1
+      },
+      {
+        "source": "南湖",
+        "target": "省",
+        "weight": 1
+      },
+      {
+        "source": "南湖",
+        "target": "第二",
+        "weight": 1
+      },
+      {
+        "source": "中医院",
+        "target": "南湖",
+        "weight": 1
+      },
+      {
+        "source": "·",
+        "target": "省",
+        "weight": 1
+      }
+    ],
+    "top_cooccurrence": [
+      {
+        "pair": [
+          "大街",
+          "都"
+        ],
+        "count": 3
+      },
+      {
+        "pair": [
+          "·",
+          "第二"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "·",
+          "路"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "梦",
+          "都"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "大街",
+          "梦"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "·",
+          "公园"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "新城",
+          "空港"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "·",
+          "医院"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "·",
+          "中山陵"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "丁",
+          "家庄"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "卧龙",
+          "湖"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "南京",
+          "林业大学"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "·",
+          "南京"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "南京",
+          "新庄"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "·",
+          "林业大学"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  {
+    "city": "杭州",
+    "station_count": 297,
+    "nodes": [
+      {
+        "id": "路",
+        "frequency": 24
+      },
+      {
+        "id": "广场",
+        "frequency": 10
+      },
+      {
+        "id": "街",
+        "frequency": 7
+      },
+      {
+        "id": "桥",
+        "frequency": 5
+      },
+      {
+        "id": "中心",
+        "frequency": 5
+      },
+      {
+        "id": "东",
+        "frequency": 5
+      },
+      {
+        "id": "大道",
+        "frequency": 4
+      },
+      {
+        "id": "火车",
+        "frequency": 4
+      },
+      {
+        "id": "塘",
+        "frequency": 4
+      },
+      {
+        "id": "中",
+        "frequency": 3
+      },
+      {
+        "id": "南路",
+        "frequency": 3
+      },
+      {
+        "id": "城",
+        "frequency": 3
+      },
+      {
+        "id": "村",
+        "frequency": 3
+      },
+      {
+        "id": "西路",
+        "frequency": 3
+      },
+      {
+        "id": "西",
+        "frequency": 2
+      },
+      {
+        "id": "下沙",
+        "frequency": 2
+      },
+      {
+        "id": "西站",
+        "frequency": 2
+      },
+      {
+        "id": "浙大",
+        "frequency": 2
+      },
+      {
+        "id": "高铁",
+        "frequency": 2
+      },
+      {
+        "id": "中路",
+        "frequency": 2
+      },
+      {
+        "id": "文化",
+        "frequency": 2
+      },
+      {
+        "id": "西溪",
+        "frequency": 2
+      },
+      {
+        "id": "湿地",
+        "frequency": 2
+      },
+      {
+        "id": "北",
+        "frequency": 2
+      },
+      {
+        "id": "武林",
+        "frequency": 2
+      },
+      {
+        "id": "公园",
+        "frequency": 2
+      },
+      {
+        "id": "长安",
+        "frequency": 2
+      },
+      {
+        "id": "杭",
+        "frequency": 2
+      },
+      {
+        "id": "行路",
+        "frequency": 2
+      },
+      {
+        "id": "客运",
+        "frequency": 2
+      }
+    ],
+    "edges": [
+      {
+        "source": "湿地",
+        "target": "西溪",
+        "weight": 2
+      },
+      {
+        "source": "中心",
+        "target": "客运",
+        "weight": 2
+      },
+      {
+        "source": "东站",
+        "target": "火车",
+        "weight": 2
+      },
+      {
+        "source": "(",
+        "target": ")",
+        "weight": 2
+      },
+      {
+        "source": "康路",
+        "target": "滨",
+        "weight": 1
+      },
+      {
+        "source": "关",
+        "target": "打铁",
+        "weight": 1
+      },
+      {
+        "source": "浦路",
+        "target": "西",
+        "weight": 1
+      },
+      {
+        "source": "公望",
+        "target": "街",
+        "weight": 1
+      },
+      {
+        "source": "吴山",
+        "target": "广场",
+        "weight": 1
+      },
+      {
+        "source": "城南",
+        "target": "大道",
+        "weight": 1
+      },
+      {
+        "source": "下沙",
+        "target": "西",
+        "weight": 1
+      },
+      {
+        "source": "火车",
+        "target": "西站",
+        "weight": 1
+      },
+      {
+        "source": "圩",
+        "target": "虾龙",
+        "weight": 1
+      },
+      {
+        "source": "明石",
+        "target": "路",
+        "weight": 1
+      },
+      {
+        "source": "浙大",
+        "target": "紫金港",
+        "weight": 1
+      },
+      {
+        "source": "海宁",
+        "target": "高铁",
+        "weight": 1
+      },
+      {
+        "source": "海宁",
+        "target": "西站",
+        "weight": 1
+      },
+      {
+        "source": "西站",
+        "target": "高铁",
+        "weight": 1
+      },
+      {
+        "source": "明星",
+        "target": "路",
+        "weight": 1
+      },
+      {
+        "source": "南站",
+        "target": "火车",
+        "weight": 1
+      },
+      {
+        "source": "盛路",
+        "target": "逸",
+        "weight": 1
+      },
+      {
+        "source": "九州",
+        "target": "街",
+        "weight": 1
+      },
+      {
+        "source": "好运",
+        "target": "街",
+        "weight": 1
+      },
+      {
+        "source": "中",
+        "target": "泰",
+        "weight": 1
+      },
+      {
+        "source": "中国",
+        "target": "轻纺城",
+        "weight": 1
+      },
+      {
+        "source": "万安",
+        "target": "桥",
+        "weight": 1
+      },
+      {
+        "source": "乔",
+        "target": "司南",
+        "weight": 1
+      },
+      {
+        "source": "中路",
+        "target": "青六",
+        "weight": 1
+      },
+      {
+        "source": "古墩",
+        "target": "路",
+        "weight": 1
+      },
+      {
+        "source": "街",
+        "target": "霞鸣",
+        "weight": 1
+      }
+    ],
+    "top_cooccurrence": [
+      {
+        "pair": [
+          "湿地",
+          "西溪"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "中心",
+          "客运"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "东站",
+          "火车"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "(",
+          ")"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "康路",
+          "滨"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "关",
+          "打铁"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "浦路",
+          "西"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "公望",
+          "街"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "吴山",
+          "广场"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "城南",
+          "大道"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "下沙",
+          "西"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "火车",
+          "西站"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "圩",
+          "虾龙"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "明石",
+          "路"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "浙大",
+          "紫金港"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  {
+    "city": "重庆",
+    "station_count": 271,
+    "nodes": [
+      {
+        "id": "路",
+        "frequency": 8
+      },
+      {
+        "id": "重庆",
+        "frequency": 8
+      },
+      {
+        "id": "大道",
+        "frequency": 7
+      },
+      {
+        "id": "坪",
+        "frequency": 6
+      },
+      {
+        "id": "公园",
+        "frequency": 5
+      },
+      {
+        "id": "溪",
+        "frequency": 5
+      },
+      {
+        "id": "坝",
+        "frequency": 5
+      },
+      {
+        "id": "寺",
+        "frequency": 5
+      },
+      {
+        "id": "广场",
+        "frequency": 4
+      },
+      {
+        "id": "刘家",
+        "frequency": 4
+      },
+      {
+        "id": "院子",
+        "frequency": 4
+      },
+      {
+        "id": "大",
+        "frequency": 4
+      },
+      {
+        "id": "园",
+        "frequency": 4
+      },
+      {
+        "id": "沱",
+        "frequency": 4
+      },
+      {
+        "id": "江北",
+        "frequency": 3
+      },
+      {
+        "id": "城",
+        "frequency": 3
+      },
+      {
+        "id": "村",
+        "frequency": 3
+      },
+      {
+        "id": "岗",
+        "frequency": 3
+      },
+      {
+        "id": "石",
+        "frequency": 3
+      },
+      {
+        "id": "桥",
+        "frequency": 3
+      },
+      {
+        "id": "中心",
+        "frequency": 3
+      },
+      {
+        "id": "中央公园",
+        "frequency": 3
+      },
+      {
+        "id": "河",
+        "frequency": 3
+      },
+      {
+        "id": "湾",
+        "frequency": 2
+      },
+      {
+        "id": "山村",
+        "frequency": 2
+      },
+      {
+        "id": "机场",
+        "frequency": 2
+      },
+      {
+        "id": "航站楼",
+        "frequency": 2
+      },
+      {
+        "id": "口",
+        "frequency": 2
+      },
+      {
+        "id": "大学",
+        "frequency": 2
+      },
+      {
+        "id": "岩寺",
+        "frequency": 2
+      }
+    ],
+    "edges": [
+      {
+        "source": "机场",
+        "target": "江北",
+        "weight": 2
+      },
+      {
+        "source": "江北",
+        "target": "航站楼",
+        "weight": 2
+      },
+      {
+        "source": "机场",
+        "target": "航站楼",
+        "weight": 2
+      },
+      {
+        "source": "北站",
+        "target": "重庆",
+        "weight": 2
+      },
+      {
+        "source": "磴",
+        "target": "跳",
+        "weight": 2
+      },
+      {
+        "source": "寺",
+        "target": "龙头",
+        "weight": 2
+      },
+      {
+        "source": "坪",
+        "target": "红岩",
+        "weight": 1
+      },
+      {
+        "source": "城",
+        "target": "江北",
+        "weight": 1
+      },
+      {
+        "source": "路",
+        "target": "金童",
+        "weight": 1
+      },
+      {
+        "source": "坪",
+        "target": "黄桷",
+        "weight": 1
+      },
+      {
+        "source": "创新",
+        "target": "科",
+        "weight": 1
+      },
+      {
+        "source": "城",
+        "target": "科",
+        "weight": 1
+      },
+      {
+        "source": "创新",
+        "target": "城",
+        "weight": 1
+      },
+      {
+        "source": "湾",
+        "target": "谢家",
+        "weight": 1
+      },
+      {
+        "source": "公园",
+        "target": "环山",
+        "weight": 1
+      },
+      {
+        "source": "山村",
+        "target": "新",
+        "weight": 1
+      },
+      {
+        "source": "广场",
+        "target": "空港",
+        "weight": 1
+      },
+      {
+        "source": "果园",
+        "target": "物流",
+        "weight": 1
+      },
+      {
+        "source": "果园",
+        "target": "枢纽",
+        "weight": 1
+      },
+      {
+        "source": "枢纽",
+        "target": "物流",
+        "weight": 1
+      },
+      {
+        "source": "图书馆",
+        "target": "重庆",
+        "weight": 1
+      },
+      {
+        "source": "溪",
+        "target": "龙凤",
+        "weight": 1
+      },
+      {
+        "source": "坝",
+        "target": "沙河",
+        "weight": 1
+      },
+      {
+        "source": "石油",
+        "target": "路",
+        "weight": 1
+      },
+      {
+        "source": "伏牛",
+        "target": "溪",
+        "weight": 1
+      },
+      {
+        "source": "巴滨路",
+        "target": "湿地",
+        "weight": 1
+      },
+      {
+        "source": "公园",
+        "target": "巴滨路",
+        "weight": 1
+      },
+      {
+        "source": "公园",
+        "target": "湿地",
+        "weight": 1
+      },
+      {
+        "source": "T3",
+        "target": "江北",
+        "weight": 1
+      },
+      {
+        "source": "T3",
+        "target": "机场",
+        "weight": 1
+      }
+    ],
+    "top_cooccurrence": [
+      {
+        "pair": [
+          "机场",
+          "江北"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "江北",
+          "航站楼"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "机场",
+          "航站楼"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "北站",
+          "重庆"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "磴",
+          "跳"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "寺",
+          "龙头"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "坪",
+          "红岩"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "城",
+          "江北"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "路",
+          "金童"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "坪",
+          "黄桷"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "创新",
+          "科"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "城",
+          "科"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "创新",
+          "城"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "湾",
+          "谢家"
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          "公园",
+          "环山"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  {
+    "city": "西安",
+    "station_count": 246,
+    "nodes": [
+      {
+        "id": "路",
+        "frequency": 10
+      },
+      {
+        "id": "西",
+        "frequency": 9
+      },
+      {
+        "id": "门",
+        "frequency": 9
+      },
+      {
+        "id": "中心",
+        "frequency": 7
+      },
+      {
+        "id": "大道",
+        "frequency": 7
+      },
+      {
+        "id": "·",
+        "frequency": 6
+      },
+      {
+        "id": "寨",
+        "frequency": 6
+      },
+      {
+        "id": "西安",
+        "frequency": 6
+      },
+      {
+        "id": "广场",
+        "frequency": 5
+      },
+      {
+        "id": "(",
+        "frequency": 5
+      },
+      {
+        "id": ")",
+        "frequency": 5
+      },
+      {
+        "id": "丈八",
+        "frequency": 4
+      },
+      {
+        "id": "村",
+        "frequency": 4
+      },
+      {
+        "id": "南路",
+        "frequency": 4
+      },
+      {
+        "id": "科技",
+        "frequency": 4
+      },
+      {
+        "id": "凤城",
+        "frequency": 4
+      },
+      {
+        "id": "公园",
+        "frequency": 4
+      },
+      {
+        "id": "南",
+        "frequency": 4
+      },
+      {
+        "id": "航天",
+        "frequency": 3
+      },
+      {
+        "id": "长乐",
+        "frequency": 3
+      },
+      {
+        "id": "坡",
+        "frequency": 3
+      },
+      {
+        "id": "大明宫",
+        "frequency": 3
+      },
+      {
+        "id": "大学",
+        "frequency": 3
+      },
+      {
+        "id": "东",
+        "frequency": 3
+      },
+      {
+        "id": "二路",
+        "frequency": 3
+      },
+      {
+        "id": "沣",
+        "frequency": 3
+      },
+      {
+        "id": "新城",
+        "frequency": 3
+      },
+      {
+        "id": "医院",
+        "frequency": 3
+      },
+      {
+        "id": "大唐",
+        "frequency": 3
+      },
+      {
+        "id": "浐",
+        "frequency": 2
+      }
+    ],
+    "edges": [
+      {
+        "source": "(",
+        "target": ")",
+        "weight": 5
+      },
+      {
+        "source": "(",
+        "target": "西",
+        "weight": 3
+      },
+      {
+        "source": ")",
+        "target": "西",
+        "weight": 3
+      },
+      {
+        "source": "·",
+        "target": "科大",
+        "weight": 2
+      },
+      {
+        "source": "大学",
+        "target": "科技",
+        "weight": 2
+      },
+      {
+        "source": "·",
+        "target": "大学",
+        "weight": 2
+      },
+      {
+        "source": "工程",
+        "target": "西",
+        "weight": 2
+      },
+      {
+        "source": "大",
+        "target": "西",
+        "weight": 2
+      },
+      {
+        "source": "·",
+        "target": "西",
+        "weight": 2
+      },
+      {
+        "source": "科大",
+        "target": "西",
+        "weight": 2
+      },
+      {
+        "source": "临潼",
+        "target": "西",
+        "weight": 2
+      },
+      {
+        "source": "校区",
+        "target": "西",
+        "weight": 2
+      },
+      {
+        "source": "(",
+        "target": "机场",
+        "weight": 2
+      },
+      {
+        "source": "/",
+        "target": "机场",
+        "weight": 2
+      },
+      {
+        "source": ")",
+        "target": "机场",
+        "weight": 2
+      },
+      {
+        "source": "/",
+        "target": "西",
+        "weight": 2
+      },
+      {
+        "source": "(",
+        "target": "/",
+        "weight": 2
+      },
+      {
+        "source": "/",
+        "target": "T1",
+        "weight": 2
+      },
+      {
+        "source": "/",
+        "target": "T2",
+        "weight": 2
+      },
+      {
+        "source": "/",
+        "target": "T3",
+        "weight": 2
+      },
+      {
+        "source": ")",
+        "target": "/",
+        "weight": 2
+      },
+      {
+        "source": "浐",
+        "target": "灞",
+        "weight": 1
+      },
+      {
+        "source": "中心",
+        "target": "浐",
+        "weight": 1
+      },
+      {
+        "source": "中心",
+        "target": "灞",
+        "weight": 1
+      },
+      {
+        "source": "东路",
+        "target": "航天",
+        "weight": 1
+      },
+      {
+        "source": "创新",
+        "target": "港",
+        "weight": 1
+      },
+      {
+        "source": "口",
+        "target": "白家",
+        "weight": 1
+      },
+      {
+        "source": "坡",
+        "target": "长乐",
+        "weight": 1
+      },
+      {
+        "source": "大明宫",
+        "target": "西",
+        "weight": 1
+      },
+      {
+        "source": "曲江",
+        "target": "理工大",
+        "weight": 1
+      }
+    ],
+    "top_cooccurrence": [
+      {
+        "pair": [
+          "(",
+          ")"
+        ],
+        "count": 5
+      },
+      {
+        "pair": [
+          "(",
+          "西"
+        ],
+        "count": 3
+      },
+      {
+        "pair": [
+          ")",
+          "西"
+        ],
+        "count": 3
+      },
+      {
+        "pair": [
+          "·",
+          "科大"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "大学",
+          "科技"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "·",
+          "大学"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "工程",
+          "西"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "大",
+          "西"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "·",
+          "西"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "科大",
+          "西"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "临潼",
+          "西"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "校区",
+          "西"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "(",
+          "机场"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          "/",
+          "机场"
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          ")",
+          "机场"
+        ],
+        "count": 2
+      }
+    ]
+  }
+]

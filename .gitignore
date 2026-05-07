@@ -8,3 +8,20 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Data backups
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.log

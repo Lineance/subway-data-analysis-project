@@ -1,0 +1,1244 @@
+[
+  {
+    "city_code": "shanghai",
+    "city_name": "上海",
+    "line_count": 24,
+    "station_count": 416,
+    "transfer_count": 135,
+    "total_distance_km": 949.57,
+    "station_density": 0.44,
+    "transfer_ratio": 32.5,
+    "line_types": {
+      "普通线": 19,
+      "支线": 3,
+      "机场线": 2
+    },
+    "lines": [
+      {
+        "line_name": "10号线",
+        "station_count": 33,
+        "distance_km": 37.21,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "10号线(2号线)",
+        "station_count": 34,
+        "distance_km": 39.0,
+        "line_type": "支线"
+      },
+      {
+        "line_name": "11号线",
+        "station_count": 33,
+        "distance_km": 58.88,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "11号线(2号线)",
+        "station_count": 37,
+        "distance_km": 68.33,
+        "line_type": "支线"
+      },
+      {
+        "line_name": "12号线",
+        "station_count": 32,
+        "distance_km": 38.21,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "13号线",
+        "station_count": 31,
+        "distance_km": 37.22,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "14号线",
+        "station_count": 30,
+        "distance_km": 36.49,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "15号线",
+        "station_count": 30,
+        "distance_km": 40.31,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "16号线",
+        "station_count": 13,
+        "distance_km": 54.84,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "17号线",
+        "station_count": 14,
+        "distance_km": 38.97,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "18号线",
+        "station_count": 31,
+        "distance_km": 43.02,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "1号线",
+        "station_count": 28,
+        "distance_km": 36.13,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "2号线",
+        "station_count": 31,
+        "distance_km": 57.52,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "3号线",
+        "station_count": 29,
+        "distance_km": 38.96,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "4号线",
+        "station_count": 26,
+        "distance_km": 31.27,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "5号线",
+        "station_count": 11,
+        "distance_km": 16.16,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "5号线(2号线)",
+        "station_count": 15,
+        "distance_km": 26.24,
+        "line_type": "支线"
+      },
+      {
+        "line_name": "6号线",
+        "station_count": 28,
+        "distance_km": 31.23,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "7号线",
+        "station_count": 33,
+        "distance_km": 41.2,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "8号线",
+        "station_count": 30,
+        "distance_km": 35.5,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "9号线",
+        "station_count": 35,
+        "distance_km": 61.74,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "市域机场线",
+        "station_count": 7,
+        "distance_km": 51.45,
+        "line_type": "机场线"
+      },
+      {
+        "line_name": "浦江线",
+        "station_count": 6,
+        "distance_km": 5.39,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "磁浮线",
+        "station_count": 2,
+        "distance_km": 24.3,
+        "line_type": "机场线"
+      }
+    ]
+  },
+  {
+    "city_code": "beijing",
+    "city_name": "北京",
+    "line_count": 27,
+    "station_count": 410,
+    "transfer_count": 105,
+    "total_distance_km": 821.03,
+    "station_density": 0.5,
+    "transfer_ratio": 25.6,
+    "line_types": {
+      "普通线": 24,
+      "市域线": 1,
+      "机场线": 2
+    },
+    "lines": [
+      {
+        "line_name": "10号线",
+        "station_count": 45,
+        "distance_km": 53.79,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "11号线",
+        "station_count": 4,
+        "distance_km": 2.79,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "12号线",
+        "station_count": 20,
+        "distance_km": 26.3,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "13号线",
+        "station_count": 17,
+        "distance_km": 37.87,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "14号线",
+        "station_count": 33,
+        "distance_km": 43.88,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "15号线",
+        "station_count": 20,
+        "distance_km": 38.48,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "16号线",
+        "station_count": 30,
+        "distance_km": 45.77,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "17号线",
+        "station_count": 20,
+        "distance_km": 45.6,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "18号线",
+        "station_count": 11,
+        "distance_km": 17.06,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "19号线",
+        "station_count": 10,
+        "distance_km": 19.63,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "1号线八通线",
+        "station_count": 35,
+        "distance_km": 47.32,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "2号线",
+        "station_count": 18,
+        "distance_km": 20.39,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "3号线",
+        "station_count": 10,
+        "distance_km": 13.2,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "4号线大兴线",
+        "station_count": 35,
+        "distance_km": 46.83,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "5号线",
+        "station_count": 23,
+        "distance_km": 26.67,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "6号线",
+        "station_count": 35,
+        "distance_km": 53.0,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "7号线",
+        "station_count": 30,
+        "distance_km": 37.73,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "8号线",
+        "station_count": 35,
+        "distance_km": 45.78,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "9号线",
+        "station_count": 13,
+        "distance_km": 15.3,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "S1线",
+        "station_count": 8,
+        "distance_km": 8.87,
+        "line_type": "市域线"
+      },
+      {
+        "line_name": "亦庄线",
+        "station_count": 14,
+        "distance_km": 21.17,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "大兴机场线",
+        "station_count": 3,
+        "distance_km": 37.42,
+        "line_type": "机场线"
+      },
+      {
+        "line_name": "房山线",
+        "station_count": 16,
+        "distance_km": 29.35,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "昌平线",
+        "station_count": 20,
+        "distance_km": 40.57,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "燕房线",
+        "station_count": 9,
+        "distance_km": 12.47,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "西郊线",
+        "station_count": 6,
+        "distance_km": 8.3,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "首都机场线",
+        "station_count": 5,
+        "distance_km": 25.49,
+        "line_type": "机场线"
+      }
+    ]
+  },
+  {
+    "city_code": "nanjing",
+    "city_name": "南京",
+    "line_count": 14,
+    "station_count": 249,
+    "transfer_count": 32,
+    "total_distance_km": 534.63,
+    "station_density": 0.47,
+    "transfer_ratio": 12.9,
+    "line_types": {
+      "普通线": 7,
+      "机场线": 1,
+      "市域线": 6
+    },
+    "lines": [
+      {
+        "line_name": "10号线",
+        "station_count": 24,
+        "distance_km": 32.69,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "1号线",
+        "station_count": 32,
+        "distance_km": 42.09,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "2号线",
+        "station_count": 30,
+        "distance_km": 39.82,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "3号线",
+        "station_count": 31,
+        "distance_km": 45.07,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "4号线",
+        "station_count": 18,
+        "distance_km": 30.87,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "5号线",
+        "station_count": 30,
+        "distance_km": 33.71,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "7号线",
+        "station_count": 27,
+        "distance_km": 33.42,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "S1号线(机场线)",
+        "station_count": 9,
+        "distance_km": 31.25,
+        "line_type": "机场线"
+      },
+      {
+        "line_name": "S2号线(宁马线)",
+        "station_count": 16,
+        "distance_km": 52.47,
+        "line_type": "市域线"
+      },
+      {
+        "line_name": "S3号线(宁和线)",
+        "station_count": 19,
+        "distance_km": 33.02,
+        "line_type": "市域线"
+      },
+      {
+        "line_name": "S6号线(宁句线)",
+        "station_count": 13,
+        "distance_km": 39.26,
+        "line_type": "市域线"
+      },
+      {
+        "line_name": "S7号线(宁溧线)",
+        "station_count": 9,
+        "distance_km": 26.51,
+        "line_type": "市域线"
+      },
+      {
+        "line_name": "S8号线(宁天线)",
+        "station_count": 19,
+        "distance_km": 46.14,
+        "line_type": "市域线"
+      },
+      {
+        "line_name": "S9号线(宁高线)",
+        "station_count": 6,
+        "distance_km": 48.31,
+        "line_type": "市域线"
+      }
+    ]
+  },
+  {
+    "city_code": "guangzhou",
+    "city_name": "广州",
+    "line_count": 23,
+    "station_count": 333,
+    "transfer_count": 74,
+    "total_distance_km": 751.1,
+    "station_density": 0.44,
+    "transfer_ratio": 22.2,
+    "line_types": {
+      "普通线": 20,
+      "支线": 3
+    },
+    "lines": [
+      {
+        "line_name": "10号线",
+        "station_count": 12,
+        "distance_km": 15.32,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "11号线",
+        "station_count": 30,
+        "distance_km": 38.53,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "12号线",
+        "station_count": 9,
+        "distance_km": 10.48,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "12号线(2号线)",
+        "station_count": 9,
+        "distance_km": 13.5,
+        "line_type": "支线"
+      },
+      {
+        "line_name": "13号线",
+        "station_count": 15,
+        "distance_km": 32.33,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "14号线",
+        "station_count": 20,
+        "distance_km": 59.41,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "14号线支线(知识城线)",
+        "station_count": 10,
+        "distance_km": 19.79,
+        "line_type": "支线"
+      },
+      {
+        "line_name": "18号线",
+        "station_count": 8,
+        "distance_km": 54.22,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "1号线",
+        "station_count": 16,
+        "distance_km": 17.48,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "21号线",
+        "station_count": 20,
+        "distance_km": 56.12,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "22号线",
+        "station_count": 8,
+        "distance_km": 27.08,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "2号线",
+        "station_count": 24,
+        "distance_km": 30.43,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "3号线",
+        "station_count": 20,
+        "distance_km": 40.04,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "3号线(2号线)",
+        "station_count": 15,
+        "distance_km": 31.59,
+        "line_type": "支线"
+      },
+      {
+        "line_name": "4号线",
+        "station_count": 23,
+        "distance_km": 55.32,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "5号线",
+        "station_count": 30,
+        "distance_km": 40.04,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "6号线",
+        "station_count": 32,
+        "distance_km": 39.49,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "7号线",
+        "station_count": 27,
+        "distance_km": 49.34,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "8号线",
+        "station_count": 28,
+        "distance_km": 31.2,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "9号线",
+        "station_count": 11,
+        "distance_km": 18.15,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "APM线",
+        "station_count": 9,
+        "distance_km": 3.89,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "佛山2号线",
+        "station_count": 17,
+        "distance_km": 30.59,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "广佛线",
+        "station_count": 25,
+        "distance_km": 36.76,
+        "line_type": "普通线"
+      }
+    ]
+  },
+  {
+    "city_code": "chengdu",
+    "city_name": "成都",
+    "line_count": 18,
+    "station_count": 364,
+    "transfer_count": 93,
+    "total_distance_km": 728.18,
+    "station_density": 0.5,
+    "transfer_ratio": 25.5,
+    "line_types": {
+      "普通线": 16,
+      "支线": 1,
+      "市域线": 1
+    },
+    "lines": [
+      {
+        "line_name": "10号线",
+        "station_count": 19,
+        "distance_km": 39.15,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "13号线",
+        "station_count": 21,
+        "distance_km": 27.66,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "17号线",
+        "station_count": 21,
+        "distance_km": 29.21,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "18号线",
+        "station_count": 12,
+        "distance_km": 63.83,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "19号线",
+        "station_count": 22,
+        "distance_km": 90.59,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "1号线",
+        "station_count": 24,
+        "distance_km": 24.92,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "1号线(2号线)",
+        "station_count": 33,
+        "distance_km": 37.22,
+        "line_type": "支线"
+      },
+      {
+        "line_name": "27号线",
+        "station_count": 22,
+        "distance_km": 23.54,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "2号线",
+        "station_count": 32,
+        "distance_km": 39.42,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "30号线",
+        "station_count": 22,
+        "distance_km": 25.8,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "3号线",
+        "station_count": 37,
+        "distance_km": 46.94,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "4号线",
+        "station_count": 31,
+        "distance_km": 40.8,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "5号线",
+        "station_count": 41,
+        "distance_km": 46.87,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "6号线",
+        "station_count": 56,
+        "distance_km": 65.64,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "7号线",
+        "station_count": 31,
+        "distance_km": 36.07,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "8号线",
+        "station_count": 32,
+        "distance_km": 34.08,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "9号线",
+        "station_count": 13,
+        "distance_km": 20.58,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "S3(资阳)线",
+        "station_count": 7,
+        "distance_km": 35.86,
+        "line_type": "市域线"
+      }
+    ]
+  },
+  {
+    "city_code": "hangzhou",
+    "city_name": "杭州",
+    "line_count": 16,
+    "station_count": 296,
+    "transfer_count": 78,
+    "total_distance_km": 839.66,
+    "station_density": 0.35,
+    "transfer_ratio": 26.4,
+    "line_types": {
+      "普通线": 13,
+      "支线": 2,
+      "市域线": 1
+    },
+    "lines": [
+      {
+        "line_name": "10号线",
+        "station_count": 12,
+        "distance_km": 13.15,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "16号线",
+        "station_count": 12,
+        "distance_km": 32.22,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "19号线",
+        "station_count": 17,
+        "distance_km": 51.27,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "1号线",
+        "station_count": 33,
+        "distance_km": 49.32,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "2号线",
+        "station_count": 33,
+        "distance_km": 41.14,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "3号线",
+        "station_count": 34,
+        "distance_km": 43.98,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "3号线(2号线)",
+        "station_count": 28,
+        "distance_km": 37.43,
+        "line_type": "支线"
+      },
+      {
+        "line_name": "4号线",
+        "station_count": 33,
+        "distance_km": 41.51,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "5号线",
+        "station_count": 40,
+        "distance_km": 53.51,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "6号线",
+        "station_count": 33,
+        "distance_km": 122.58,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "6号线(2号线)",
+        "station_count": 25,
+        "distance_km": 105.14,
+        "line_type": "支线"
+      },
+      {
+        "line_name": "7号线",
+        "station_count": 24,
+        "distance_km": 116.42,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "8号线",
+        "station_count": 9,
+        "distance_km": 16.12,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "9号线",
+        "station_count": 21,
+        "distance_km": 28.09,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "杭海城际",
+        "station_count": 12,
+        "distance_km": 43.97,
+        "line_type": "市域线"
+      },
+      {
+        "line_name": "绍兴1号线",
+        "station_count": 28,
+        "distance_km": 43.81,
+        "line_type": "普通线"
+      }
+    ]
+  },
+  {
+    "city_code": "wuhan",
+    "city_name": "武汉",
+    "line_count": 13,
+    "station_count": 289,
+    "transfer_count": 42,
+    "total_distance_km": 516.15,
+    "station_density": 0.56,
+    "transfer_ratio": 14.5,
+    "line_types": {
+      "普通线": 13
+    },
+    "lines": [
+      {
+        "line_name": "11号线",
+        "station_count": 23,
+        "distance_km": 37.71,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "12号线",
+        "station_count": 23,
+        "distance_km": 32.7,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "16号线",
+        "station_count": 14,
+        "distance_km": 34.79,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "19号线",
+        "station_count": 7,
+        "distance_km": 19.91,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "1号线",
+        "station_count": 32,
+        "distance_km": 37.02,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "2号线",
+        "station_count": 38,
+        "distance_km": 54.1,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "3号线",
+        "station_count": 24,
+        "distance_km": 28.48,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "4号线",
+        "station_count": 37,
+        "distance_km": 47.86,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "5号线",
+        "station_count": 27,
+        "distance_km": 35.25,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "6号线",
+        "station_count": 32,
+        "distance_km": 40.39,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "7号线",
+        "station_count": 36,
+        "distance_km": 78.95,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "8号线",
+        "station_count": 26,
+        "distance_km": 35.66,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "阳逻线",
+        "station_count": 16,
+        "distance_km": 33.33,
+        "line_type": "普通线"
+      }
+    ]
+  },
+  {
+    "city_code": "shenzhen",
+    "city_name": "深圳",
+    "line_count": 17,
+    "station_count": 353,
+    "transfer_count": 66,
+    "total_distance_km": 588.37,
+    "station_density": 0.6,
+    "transfer_ratio": 18.7,
+    "line_types": {
+      "普通线": 13,
+      "机场线": 1,
+      "快线": 1,
+      "环线": 1,
+      "支线": 1
+    },
+    "lines": [
+      {
+        "line_name": "10号线/坂田线",
+        "station_count": 24,
+        "distance_km": 27.69,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "11号线/机场线",
+        "station_count": 22,
+        "distance_km": 54.26,
+        "line_type": "机场线"
+      },
+      {
+        "line_name": "12号线/南宝线",
+        "station_count": 39,
+        "distance_km": 44.66,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "13号线/石岩线",
+        "station_count": 15,
+        "distance_km": 21.52,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "14号线/东部快线",
+        "station_count": 18,
+        "distance_km": 46.72,
+        "line_type": "快线"
+      },
+      {
+        "line_name": "16号线/龙坪线",
+        "station_count": 32,
+        "distance_km": 35.93,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "1号线/罗宝线",
+        "station_count": 30,
+        "distance_km": 39.44,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "20号线",
+        "station_count": 5,
+        "distance_km": 7.56,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "2号线/8号线",
+        "station_count": 43,
+        "distance_km": 58.85,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "3号线/龙岗线",
+        "station_count": 38,
+        "distance_km": 49.58,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "4号线/龙华线",
+        "station_count": 23,
+        "distance_km": 29.41,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "5号线/环中线",
+        "station_count": 37,
+        "distance_km": 47.34,
+        "line_type": "环线"
+      },
+      {
+        "line_name": "6号线/光明线",
+        "station_count": 27,
+        "distance_km": 46.61,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "6号线支线",
+        "station_count": 7,
+        "distance_km": 9.26,
+        "line_type": "支线"
+      },
+      {
+        "line_name": "7号线/西丽线",
+        "station_count": 29,
+        "distance_km": 29.25,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "9号线/梅林线",
+        "station_count": 32,
+        "distance_km": 32.88,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "坪山云巴1号线",
+        "station_count": 11,
+        "distance_km": 7.41,
+        "line_type": "普通线"
+      }
+    ]
+  },
+  {
+    "city_code": "xian",
+    "city_name": "西安",
+    "line_count": 12,
+    "station_count": 246,
+    "transfer_count": 36,
+    "total_distance_km": 392.39,
+    "station_density": 0.63,
+    "transfer_ratio": 14.6,
+    "line_types": {
+      "普通线": 11,
+      "环线": 1
+    },
+    "lines": [
+      {
+        "line_name": "10号线",
+        "station_count": 17,
+        "distance_km": 31.75,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "14号线",
+        "station_count": 18,
+        "distance_km": 37.43,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "15号线",
+        "station_count": 13,
+        "distance_km": 18.85,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "16号线",
+        "station_count": 9,
+        "distance_km": 13.37,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "1号线",
+        "station_count": 30,
+        "distance_km": 40.81,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "2号线",
+        "station_count": 25,
+        "distance_km": 33.04,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "3号线",
+        "station_count": 26,
+        "distance_km": 36.19,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "4号线",
+        "station_count": 29,
+        "distance_km": 32.91,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "5号线",
+        "station_count": 33,
+        "distance_km": 41.26,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "6号线",
+        "station_count": 32,
+        "distance_km": 36.63,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "8号(环)线",
+        "station_count": 37,
+        "distance_km": 46.66,
+        "line_type": "环线"
+      },
+      {
+        "line_name": "9号线",
+        "station_count": 15,
+        "distance_km": 23.49,
+        "line_type": "普通线"
+      }
+    ]
+  },
+  {
+    "city_code": "chongqing",
+    "city_name": "重庆",
+    "line_count": 15,
+    "station_count": 271,
+    "transfer_count": 50,
+    "total_distance_km": 529.09,
+    "station_density": 0.51,
+    "transfer_ratio": 18.5,
+    "line_types": {
+      "普通线": 13,
+      "环线": 1,
+      "支线": 1
+    },
+    "lines": [
+      {
+        "line_name": "10号线",
+        "station_count": 26,
+        "distance_km": 40.84,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "18号线",
+        "station_count": 19,
+        "distance_km": 26.06,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "1号线",
+        "station_count": 25,
+        "distance_km": 42.18,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "2号线",
+        "station_count": 25,
+        "distance_km": 28.89,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "3号线",
+        "station_count": 39,
+        "distance_km": 51.4,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "4号线",
+        "station_count": 32,
+        "distance_km": 54.15,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "5号线",
+        "station_count": 32,
+        "distance_km": 45.27,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "6号线",
+        "station_count": 28,
+        "distance_km": 56.89,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "6号线东站段",
+        "station_count": 4,
+        "distance_km": 5.18,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "9号线",
+        "station_count": 29,
+        "distance_km": 37.56,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "江跳线",
+        "station_count": 7,
+        "distance_km": 25.8,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "环线",
+        "station_count": 33,
+        "distance_km": 46.31,
+        "line_type": "环线"
+      },
+      {
+        "line_name": "璧铜线",
+        "station_count": 8,
+        "distance_km": 34.4,
+        "line_type": "普通线"
+      },
+      {
+        "line_name": "轨道交通3号线(空港线)",
+        "station_count": 7,
+        "distance_km": 9.99,
+        "line_type": "支线"
+      },
+      {
+        "line_name": "轨道交通国博线",
+        "station_count": 13,
+        "distance_km": 24.17,
+        "line_type": "普通线"
+      }
+    ]
+  }
+]

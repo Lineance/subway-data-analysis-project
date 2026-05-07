@@ -1,10 +1,20 @@
 [project]
 name = "subway-project"
 version = "0.1.0"
-description = "Add your description here"
+description = "中国城市地铁命名密码与网络拓扑诊断"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "pytest",
     "requests",
+    "jieba",
+    "networkx",
+    "matplotlib",
+    "seaborn",
+    "wordcloud",
+    "streamlit",
+    "folium",
+    "streamlit-folium",
+    "pandas",
+    "numpy",
 ]

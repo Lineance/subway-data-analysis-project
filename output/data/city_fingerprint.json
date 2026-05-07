@@ -20,11 +20,11 @@
         27
       ],
       [
-        "江",
+        "南",
         26
       ],
       [
-        "南",
+        "江",
         26
       ],
       [
@@ -60,11 +60,7 @@
         15
       ],
       [
-        "高",
-        14
-      ],
-      [
-        "山",
+        "村",
         14
       ],
       [
@@ -72,11 +68,15 @@
         14
       ],
       [
-        "园",
+        "山",
         14
       ],
       [
-        "村",
+        "高",
+        14
+      ],
+      [
+        "园",
         14
       ],
       [
@@ -86,15 +86,11 @@
     ],
     "fingerprint": [
       {
-        "char": "鹏",
+        "char": "尼",
         "specificity": 7.15
       },
       {
-        "char": "申",
-        "specificity": 7.15
-      },
-      {
-        "char": "权",
+        "char": "奉",
         "specificity": 7.15
       },
       {
@@ -102,7 +98,7 @@
         "specificity": 7.15
       },
       {
-        "char": "淞",
+        "char": "权",
         "specificity": 7.15
       },
       {
@@ -110,7 +106,7 @@
         "specificity": 7.15
       },
       {
-        "char": "凌",
+        "char": "当",
         "specificity": 7.15
       },
       {
@@ -118,31 +114,35 @@
         "specificity": 7.15
       },
       {
-        "char": "沂",
+        "char": "莘",
         "specificity": 7.15
       },
       {
-        "char": "班",
+        "char": "醉",
         "specificity": 7.15
       },
       {
-        "char": "佘",
+        "char": "凌",
         "specificity": 7.15
       },
       {
-        "char": "伦",
+        "char": "封",
+        "specificity": 7.15
+      },
+      {
+        "char": "浜",
+        "specificity": 7.15
+      },
+      {
+        "char": "邑",
+        "specificity": 7.15
+      },
+      {
+        "char": "剑",
         "specificity": 7.15
       },
       {
         "char": "漕",
-        "specificity": 7.15
-      },
-      {
-        "char": "繁",
-        "specificity": 7.15
-      },
-      {
-        "char": "恒",
         "specificity": 7.15
       }
     ]
@@ -192,15 +192,15 @@
         23
       ],
       [
+        "营",
+        16
+      ],
+      [
         "安",
         16
       ],
       [
         "街",
-        16
-      ],
-      [
-        "营",
         16
       ],
       [
@@ -234,27 +234,35 @@
     ],
     "fingerprint": [
       {
+        "char": "邵",
+        "specificity": 7.93
+      },
+      {
+        "char": "稻",
+        "specificity": 7.93
+      },
+      {
+        "char": "佃",
+        "specificity": 7.93
+      },
+      {
+        "char": "堆",
+        "specificity": 7.93
+      },
+      {
+        "char": "菜",
+        "specificity": 7.93
+      },
+      {
+        "char": "匹",
+        "specificity": 7.93
+      },
+      {
+        "char": "克",
+        "specificity": 7.93
+      },
+      {
         "char": "各",
-        "specificity": 7.93
-      },
-      {
-        "char": "直",
-        "specificity": 7.93
-      },
-      {
-        "char": "洼",
-        "specificity": 7.93
-      },
-      {
-        "char": "宛",
-        "specificity": 7.93
-      },
-      {
-        "char": "阎",
-        "specificity": 7.93
-      },
-      {
-        "char": "坛",
         "specificity": 7.93
       },
       {
@@ -262,35 +270,27 @@
         "specificity": 7.93
       },
       {
-        "char": "孙",
+        "char": "亮",
         "specificity": 7.93
       },
       {
-        "char": "内",
+        "char": "户",
         "specificity": 7.93
       },
       {
-        "char": "靛",
+        "char": "宛",
         "specificity": 7.93
       },
       {
-        "char": "盆",
+        "char": "夕",
         "specificity": 7.93
       },
       {
-        "char": "雍",
+        "char": "分",
         "specificity": 7.93
       },
       {
-        "char": "芍",
-        "specificity": 7.93
-      },
-      {
-        "char": "郝",
-        "specificity": 7.93
-      },
-      {
-        "char": "事",
+        "char": "境",
         "specificity": 7.93
       }
     ]
@@ -304,7 +304,7 @@
         26
       ],
       [
-        "大",
+        "沙",
         24
       ],
       [
@@ -312,7 +312,7 @@
         24
       ],
       [
-        "沙",
+        "大",
         24
       ],
       [
@@ -320,7 +320,7 @@
         22
       ],
       [
-        "园",
+        "东",
         18
       ],
       [
@@ -328,7 +328,7 @@
         18
       ],
       [
-        "东",
+        "园",
         18
       ],
       [
@@ -336,11 +336,11 @@
         15
       ],
       [
-        "西",
+        "新",
         14
       ],
       [
-        "石",
+        "西",
         14
       ],
       [
@@ -348,7 +348,7 @@
         14
       ],
       [
-        "新",
+        "石",
         14
       ],
       [
@@ -368,61 +368,21 @@
         10
       ],
       [
-        "公",
-        9
-      ],
-      [
-        "洲",
+        "场",
         9
       ],
       [
         "黄",
         9
+      ],
+      [
+        "公",
+        9
       ]
     ],
     "fingerprint": [
       {
-        "char": "的",
-        "specificity": 11.39
-      },
-      {
-        "char": "湴",
-        "specificity": 11.39
-      },
-      {
-        "char": "滘",
-        "specificity": 11.39
-      },
-      {
-        "char": "料",
-        "specificity": 11.39
-      },
-      {
-        "char": "碁",
-        "specificity": 11.39
-      },
-      {
-        "char": "魁",
-        "specificity": 11.39
-      },
-      {
-        "char": "奇",
-        "specificity": 11.39
-      },
-      {
-        "char": "妇",
-        "specificity": 11.39
-      },
-      {
         "char": "韵",
-        "specificity": 11.39
-      },
-      {
-        "char": "浔",
-        "specificity": 11.39
-      },
-      {
-        "char": "菊",
         "specificity": 11.39
       },
       {
@@ -430,15 +390,55 @@
         "specificity": 11.39
       },
       {
-        "char": "员",
+        "char": "增",
         "specificity": 11.39
       },
       {
-        "char": "圃",
+        "char": "鹭",
         "specificity": 11.39
       },
       {
-        "char": "姬",
+        "char": "傍",
+        "specificity": 11.39
+      },
+      {
+        "char": "萝",
+        "specificity": 11.39
+      },
+      {
+        "char": "讲",
+        "specificity": 11.39
+      },
+      {
+        "char": "所",
+        "specificity": 11.39
+      },
+      {
+        "char": "坦",
+        "specificity": 11.39
+      },
+      {
+        "char": "湴",
+        "specificity": 11.39
+      },
+      {
+        "char": "礌",
+        "specificity": 11.39
+      },
+      {
+        "char": "浔",
+        "specificity": 11.39
+      },
+      {
+        "char": "滘",
+        "specificity": 11.39
+      },
+      {
+        "char": "掌",
+        "specificity": 11.39
+      },
+      {
+        "char": "番",
         "specificity": 11.39
       }
     ]
@@ -464,11 +464,11 @@
         18
       ],
       [
-        "湾",
+        "湖",
         17
       ],
       [
-        "湖",
+        "湾",
         17
       ],
       [
@@ -492,11 +492,11 @@
         14
       ],
       [
-        "公",
+        "新",
         13
       ],
       [
-        "新",
+        "公",
         13
       ],
       [
@@ -512,15 +512,15 @@
         12
       ],
       [
-        "岗",
-        11
-      ],
-      [
-        "深",
+        "坪",
         11
       ],
       [
         "安",
+        11
+      ],
+      [
+        "深",
         11
       ],
       [
@@ -530,23 +530,23 @@
     ],
     "fingerprint": [
       {
-        "char": "综",
-        "specificity": 11.03
-      },
-      {
-        "char": "芝",
-        "specificity": 11.03
-      },
-      {
         "char": "坳",
         "specificity": 11.03
       },
       {
-        "char": "荔",
+        "char": "梧",
+        "specificity": 11.03
+      },
+      {
+        "char": "侨",
         "specificity": 11.03
       },
       {
         "char": "为",
+        "specificity": 11.03
+      },
+      {
+        "char": "坂",
         "specificity": 11.03
       },
       {
@@ -558,7 +558,23 @@
         "specificity": 11.03
       },
       {
-        "char": "笋",
+        "char": "孖",
+        "specificity": 11.03
+      },
+      {
+        "char": "愉",
+        "specificity": 11.03
+      },
+      {
+        "char": "综",
+        "specificity": 11.03
+      },
+      {
+        "char": "炮",
+        "specificity": 11.03
+      },
+      {
+        "char": "尔",
         "specificity": 11.03
       },
       {
@@ -566,27 +582,11 @@
         "specificity": 11.03
       },
       {
-        "char": "蛇",
-        "specificity": 11.03
-      },
-      {
-        "char": "冬",
-        "specificity": 11.03
-      },
-      {
         "char": "棉",
         "specificity": 11.03
       },
       {
-        "char": "蜜",
-        "specificity": 11.03
-      },
-      {
-        "char": "蚝",
-        "specificity": 11.03
-      },
-      {
-        "char": "梧",
+        "char": "妈",
         "specificity": 11.03
       }
     ]
@@ -612,15 +612,15 @@
         20
       ],
       [
-        "家",
-        19
-      ],
-      [
         "道",
         19
       ],
       [
-        "东",
+        "家",
+        19
+      ],
+      [
+        "西",
         16
       ],
       [
@@ -628,27 +628,19 @@
         16
       ],
       [
-        "西",
+        "东",
         16
-      ],
-      [
-        "站",
-        15
       ],
       [
         "天",
         15
       ],
       [
-        "公",
-        14
+        "站",
+        15
       ],
       [
         "北",
-        14
-      ],
-      [
-        "城",
         14
       ],
       [
@@ -656,7 +648,15 @@
         14
       ],
       [
-        "金",
+        "城",
+        14
+      ],
+      [
+        "公",
+        14
+      ],
+      [
+        "寺",
         13
       ],
       [
@@ -664,61 +664,29 @@
         13
       ],
       [
-        "寺",
+        "府",
+        13
+      ],
+      [
+        "院",
         13
       ],
       [
         "石",
         13
-      ],
-      [
-        "府",
-        13
       ]
     ],
     "fingerprint": [
-      {
-        "char": "郫",
-        "specificity": 8.36
-      },
-      {
-        "char": "筒",
-        "specificity": 8.36
-      },
-      {
-        "char": "非",
-        "specificity": 8.36
-      },
-      {
-        "char": "遗",
-        "specificity": 8.36
-      },
-      {
-        "char": "骑",
-        "specificity": 8.36
-      },
-      {
-        "char": "簇",
-        "specificity": 8.36
-      },
       {
         "char": "娇",
         "specificity": 8.36
       },
       {
-        "char": "升",
+        "char": "麓",
         "specificity": 8.36
       },
       {
-        "char": "琉",
-        "specificity": 8.36
-      },
-      {
-        "char": "璃",
-        "specificity": 8.36
-      },
-      {
-        "char": "宾",
+        "char": "檬",
         "specificity": 8.36
       },
       {
@@ -726,15 +694,47 @@
         "specificity": 8.36
       },
       {
-        "char": "熊",
+        "char": "朋",
         "specificity": 8.36
       },
       {
-        "char": "猫",
+        "char": "净",
         "specificity": 8.36
       },
       {
-        "char": "踏",
+        "char": "记",
+        "specificity": 8.36
+      },
+      {
+        "char": "忆",
+        "specificity": 8.36
+      },
+      {
+        "char": "倪",
+        "specificity": 8.36
+      },
+      {
+        "char": "熏",
+        "specificity": 8.36
+      },
+      {
+        "char": "衣",
+        "specificity": 8.36
+      },
+      {
+        "char": "冠",
+        "specificity": 8.36
+      },
+      {
+        "char": "根",
+        "specificity": 8.36
+      },
+      {
+        "char": "面",
+        "specificity": 8.36
+      },
+      {
+        "char": "非",
         "specificity": 8.36
       }
     ]
@@ -748,11 +748,11 @@
         65
       ],
       [
-        "湖",
+        "大",
         25
       ],
       [
-        "大",
+        "湖",
         25
       ],
       [
@@ -788,11 +788,7 @@
         14
       ],
       [
-        "口",
-        13
-      ],
-      [
-        "中",
+        "东",
         13
       ],
       [
@@ -800,7 +796,11 @@
         13
       ],
       [
-        "东",
+        "中",
+        13
+      ],
+      [
+        "口",
         13
       ],
       [
@@ -808,11 +808,11 @@
         10
       ],
       [
-        "站",
+        "公",
         10
       ],
       [
-        "公",
+        "站",
         10
       ],
       [
@@ -826,23 +826,7 @@
     ],
     "fingerprint": [
       {
-        "char": "谌",
-        "specificity": 10.52
-      },
-      {
         "char": "影",
-        "specificity": 10.52
-      },
-      {
-        "char": "珞",
-        "specificity": 10.52
-      },
-      {
-        "char": "日",
-        "specificity": 10.52
-      },
-      {
-        "char": "报",
         "specificity": 10.52
       },
       {
@@ -850,7 +834,7 @@
         "specificity": 10.52
       },
       {
-        "char": "叶",
+        "char": "码",
         "specificity": 10.52
       },
       {
@@ -858,15 +842,23 @@
         "specificity": 10.52
       },
       {
-        "char": "仔",
+        "char": "叶",
         "specificity": 10.52
       },
       {
-        "char": "轨",
+        "char": "汊",
         "specificity": 10.52
       },
       {
-        "char": "纱",
+        "char": "层",
+        "specificity": 10.52
+      },
+      {
+        "char": "夹",
+        "specificity": 10.52
+      },
+      {
+        "char": "套",
         "specificity": 10.52
       },
       {
@@ -874,15 +866,23 @@
         "specificity": 10.52
       },
       {
-        "char": "沌",
+        "char": "进",
         "specificity": 10.52
       },
       {
-        "char": "取",
+        "char": "螃",
         "specificity": 10.52
       },
       {
-        "char": "码",
+        "char": "蟹",
+        "specificity": 10.52
+      },
+      {
+        "char": "岬",
+        "specificity": 10.52
+      },
+      {
+        "char": "纸",
         "specificity": 10.52
       }
     ]
@@ -916,19 +916,19 @@
         18
       ],
       [
-        "·",
-        16
-      ],
-      [
         "街",
         16
       ],
       [
-        "湖",
-        14
+        "·",
+        16
       ],
       [
         "中",
+        14
+      ],
+      [
+        "湖",
         14
       ],
       [
@@ -960,15 +960,15 @@
         10
       ],
       [
-        "学",
-        9
-      ],
-      [
-        "道",
+        "场",
         9
       ],
       [
         "区",
+        9
+      ],
+      [
+        "学",
         9
       ]
     ],
@@ -978,7 +978,11 @@
         "specificity": 11.54
       },
       {
-        "char": "卧",
+        "char": "初",
+        "specificity": 11.54
+      },
+      {
+        "char": "尧",
         "specificity": 11.54
       },
       {
@@ -986,23 +990,31 @@
         "specificity": 11.54
       },
       {
-        "char": "则",
+        "char": "碛",
         "specificity": 11.54
       },
       {
-        "char": "印",
+        "char": "柘",
         "specificity": 11.54
       },
       {
-        "char": "句",
+        "char": "禄",
         "specificity": 11.54
       },
       {
-        "char": "容",
+        "char": "孰",
         "specificity": 11.54
       },
       {
-        "char": "幕",
+        "char": "无",
+        "specificity": 11.54
+      },
+      {
+        "char": "想",
+        "specificity": 11.54
+      },
+      {
+        "char": "螺",
         "specificity": 11.54
       },
       {
@@ -1010,11 +1022,7 @@
         "specificity": 11.54
       },
       {
-        "char": "麟",
-        "specificity": 11.54
-      },
-      {
-        "char": "樟",
+        "char": "秣",
         "specificity": 11.54
       },
       {
@@ -1022,15 +1030,7 @@
         "specificity": 11.54
       },
       {
-        "char": "夫",
-        "specificity": 11.54
-      },
-      {
-        "char": "玄",
-        "specificity": 11.54
-      },
-      {
-        "char": "初",
+        "char": "樟",
         "specificity": 11.54
       }
     ]
@@ -1056,15 +1056,15 @@
         16
       ],
       [
-        "南",
-        15
-      ],
-      [
         "新",
         15
       ],
       [
-        "西",
+        "南",
+        15
+      ],
+      [
+        "江",
         14
       ],
       [
@@ -1072,11 +1072,11 @@
         14
       ],
       [
-        "江",
+        "西",
         14
       ],
       [
-        "山",
+        "湖",
         12
       ],
       [
@@ -1088,15 +1088,15 @@
         12
       ],
       [
-        "湖",
+        "山",
         12
       ],
       [
-        "广",
+        "东",
         11
       ],
       [
-        "东",
+        "广",
         11
       ],
       [
@@ -1108,7 +1108,7 @@
         9
       ],
       [
-        "站",
+        "园",
         8
       ],
       [
@@ -1116,33 +1116,21 @@
         8
       ],
       [
-        "心",
+        "站",
         8
       ]
     ],
     "fingerprint": [
       {
-        "char": "虾",
+        "char": "钱",
         "specificity": 11.23
       },
       {
-        "char": "浙",
+        "char": "黎",
         "specificity": 11.23
       },
       {
-        "char": "许",
-        "specificity": 11.23
-      },
-      {
-        "char": "好",
-        "specificity": 11.23
-      },
-      {
-        "char": "乔",
-        "specificity": 11.23
-      },
-      {
-        "char": "议",
+        "char": "禹",
         "specificity": 11.23
       },
       {
@@ -1150,23 +1138,39 @@
         "specificity": 11.23
       },
       {
-        "char": "斜",
+        "char": "啸",
         "specificity": 11.23
       },
       {
-        "char": "萍",
+        "char": "娘",
         "specificity": 11.23
       },
       {
-        "char": "氧",
+        "char": "邪",
         "specificity": 11.23
       },
       {
-        "char": "独",
+        "char": "荆",
         "specificity": 11.23
       },
       {
-        "char": "态",
+        "char": "婺",
+        "specificity": 11.23
+      },
+      {
+        "char": "议",
+        "specificity": 11.23
+      },
+      {
+        "char": "轮",
+        "specificity": 11.23
+      },
+      {
+        "char": "浙",
+        "specificity": 11.23
+      },
+      {
+        "char": "虾",
         "specificity": 11.23
       },
       {
@@ -1174,11 +1178,7 @@
         "specificity": 11.23
       },
       {
-        "char": "迅",
-        "specificity": 11.23
-      },
-      {
-        "char": "甬",
+        "char": "枸",
         "specificity": 11.23
       }
     ]
@@ -1204,7 +1204,7 @@
         22
       ],
       [
-        "坪",
+        "桥",
         15
       ],
       [
@@ -1216,7 +1216,7 @@
         15
       ],
       [
-        "桥",
+        "坪",
         15
       ],
       [
@@ -1232,19 +1232,19 @@
         12
       ],
       [
-        "庆",
-        11
-      ],
-      [
         "子",
         11
       ],
       [
-        "重",
-        10
+        "庆",
+        11
       ],
       [
         "河",
+        10
+      ],
+      [
+        "重",
         10
       ],
       [
@@ -1274,27 +1274,15 @@
         "specificity": 12.47
       },
       {
-        "char": "桷",
+        "char": "跳",
         "specificity": 12.47
       },
       {
-        "char": "枢",
+        "char": "磴",
         "specificity": 12.47
       },
       {
-        "char": "纽",
-        "specificity": 12.47
-      },
-      {
-        "char": "伏",
-        "specificity": 12.47
-      },
-      {
-        "char": "较",
-        "specificity": 12.47
-      },
-      {
-        "char": "悦",
+        "char": "鳌",
         "specificity": 12.47
       },
       {
@@ -1302,23 +1290,19 @@
         "specificity": 12.47
       },
       {
-        "char": "曾",
+        "char": "蚂",
         "specificity": 12.47
       },
       {
-        "char": "状",
+        "char": "蝗",
         "specificity": 12.47
       },
       {
-        "char": "寸",
+        "char": "峡",
         "specificity": 12.47
       },
       {
-        "char": "茅",
-        "specificity": 12.47
-      },
-      {
-        "char": "袁",
+        "char": "璧",
         "specificity": 12.47
       },
       {
@@ -1326,7 +1310,23 @@
         "specificity": 12.47
       },
       {
-        "char": "茄",
+        "char": "桷",
+        "specificity": 12.47
+      },
+      {
+        "char": "悦",
+        "specificity": 12.47
+      },
+      {
+        "char": "郑",
+        "specificity": 12.47
+      },
+      {
+        "char": "伏",
+        "specificity": 12.47
+      },
+      {
+        "char": "状",
         "specificity": 12.47
       }
     ]
@@ -1360,15 +1360,15 @@
         14
       ],
       [
+        "安",
+        13
+      ],
+      [
         "家",
         13
       ],
       [
         "园",
-        13
-      ],
-      [
-        "安",
         13
       ],
       [
@@ -1380,15 +1380,15 @@
         11
       ],
       [
+        "村",
+        11
+      ],
+      [
         "寨",
         11
       ],
       [
         "南",
-        11
-      ],
-      [
-        "村",
         11
       ],
       [
@@ -1412,11 +1412,59 @@
         7
       ],
       [
-        "广",
+        "医",
         7
       ]
     ],
     "fingerprint": [
+      {
+        "char": "辰",
+        "specificity": 11.74
+      },
+      {
+        "char": "崖",
+        "specificity": 11.74
+      },
+      {
+        "char": "乙",
+        "specificity": 11.74
+      },
+      {
+        "char": "等",
+        "specificity": 11.74
+      },
+      {
+        "char": "洒",
+        "specificity": 11.74
+      },
+      {
+        "char": "含",
+        "specificity": 11.74
+      },
+      {
+        "char": "殿",
+        "specificity": 11.74
+      },
+      {
+        "char": "沣",
+        "specificity": 11.74
+      },
+      {
+        "char": "细",
+        "specificity": 11.74
+      },
+      {
+        "char": "丈",
+        "specificity": 11.74
+      },
+      {
+        "char": "织",
+        "specificity": 11.74
+      },
+      {
+        "char": "渭",
+        "specificity": 11.74
+      },
       {
         "char": "浐",
         "specificity": 11.74
@@ -1426,55 +1474,7 @@
         "specificity": 11.74
       },
       {
-        "char": "差",
-        "specificity": 11.74
-      },
-      {
-        "char": "丈",
-        "specificity": 11.74
-      },
-      {
-        "char": "贺",
-        "specificity": 11.74
-      },
-      {
-        "char": "韶",
-        "specificity": 11.74
-      },
-      {
-        "char": "沣",
-        "specificity": 11.74
-      },
-      {
-        "char": "樱",
-        "specificity": 11.74
-      },
-      {
-        "char": "细",
-        "specificity": 11.74
-      },
-      {
-        "char": "咸",
-        "specificity": 11.74
-      },
-      {
-        "char": "瞳",
-        "specificity": 11.74
-      },
-      {
-        "char": "皂",
-        "specificity": 11.74
-      },
-      {
-        "char": "缪",
-        "specificity": 11.74
-      },
-      {
-        "char": "等",
-        "specificity": 11.74
-      },
-      {
-        "char": "翱",
+        "char": "筑",
         "specificity": 11.74
       }
     ]

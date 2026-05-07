@@ -21,7 +21,7 @@
       "station_count": 20
     },
     {
-      "line_name": "3号线",
+      "line_name": "3号线(2号线)",
       "line_color": "FFA500",
       "station_count": 15
     },
@@ -71,7 +71,7 @@
       "station_count": 9
     },
     {
-      "line_name": "12号线",
+      "line_name": "12号线(2号线)",
       "line_color": "0F4524",
       "station_count": 9
     },
@@ -281,7 +281,8 @@
       "is_transfer": true,
       "transfer_lines": [
         "1号线",
-        "3号线"
+        "3号线",
+        "3号线(2号线)"
       ]
     },
     {
@@ -305,7 +306,7 @@
       "transfer_lines": [
         "11号线",
         "1号线",
-        "3号线"
+        "3号线(2号线)"
       ]
     },
     {
@@ -759,7 +760,7 @@
       "transfer_lines": [
         "14号线",
         "2号线",
-        "3号线"
+        "3号线(2号线)"
       ]
     },
     {
@@ -937,7 +938,8 @@
       "is_transfer": true,
       "transfer_lines": [
         "1号线",
-        "3号线"
+        "3号线",
+        "3号线(2号线)"
       ]
     },
     {
@@ -1001,7 +1003,7 @@
       "original_name": "机场北(T2)",
       "longitude": 113.30514,
       "latitude": 23.395529,
-      "line_name": "3号线",
+      "line_name": "3号线(2号线)",
       "sequence": 0,
       "is_transfer": false,
       "transfer_lines": []
@@ -1011,7 +1013,7 @@
       "original_name": "机场南(1号航站楼)",
       "longitude": 113.303021,
       "latitude": 23.386415,
-      "line_name": "3号线",
+      "line_name": "3号线(2号线)",
       "sequence": 1,
       "is_transfer": false,
       "transfer_lines": []
@@ -1021,11 +1023,11 @@
       "original_name": "高增",
       "longitude": 113.295504,
       "latitude": 23.355162,
-      "line_name": "3号线",
+      "line_name": "3号线(2号线)",
       "sequence": 2,
       "is_transfer": true,
       "transfer_lines": [
-        "3号线",
+        "3号线(2号线)",
         "9号线"
       ]
     },
@@ -1034,7 +1036,7 @@
       "original_name": "人和",
       "longitude": 113.295995,
       "latitude": 23.335224,
-      "line_name": "3号线",
+      "line_name": "3号线(2号线)",
       "sequence": 3,
       "is_transfer": false,
       "transfer_lines": []
@@ -1044,7 +1046,7 @@
       "original_name": "龙归",
       "longitude": 113.300834,
       "latitude": 23.288736,
-      "line_name": "3号线",
+      "line_name": "3号线(2号线)",
       "sequence": 4,
       "is_transfer": false,
       "transfer_lines": []
@@ -1054,13 +1056,13 @@
       "original_name": "嘉禾望岗",
       "longitude": 113.289243,
       "latitude": 23.23746,
-      "line_name": "3号线",
+      "line_name": "3号线(2号线)",
       "sequence": 5,
       "is_transfer": true,
       "transfer_lines": [
         "14号线",
         "2号线",
-        "3号线"
+        "3号线(2号线)"
       ]
     },
     {
@@ -1068,7 +1070,7 @@
       "original_name": "白云大道北",
       "longitude": 113.29748,
       "latitude": 23.222149,
-      "line_name": "3号线",
+      "line_name": "3号线(2号线)",
       "sequence": 6,
       "is_transfer": false,
       "transfer_lines": []
@@ -1078,7 +1080,7 @@
       "original_name": "永泰",
       "longitude": 113.306235,
       "latitude": 23.219881,
-      "line_name": "3号线",
+      "line_name": "3号线(2号线)",
       "sequence": 7,
       "is_transfer": false,
       "transfer_lines": []
@@ -1088,7 +1090,7 @@
       "original_name": "同和",
       "longitude": 113.326264,
       "latitude": 23.19706,
-      "line_name": "3号线",
+      "line_name": "3号线(2号线)",
       "sequence": 8,
       "is_transfer": false,
       "transfer_lines": []
@@ -1098,7 +1100,7 @@
       "original_name": "京溪南方医院",
       "longitude": 113.326126,
       "latitude": 23.185225,
-      "line_name": "3号线",
+      "line_name": "3号线(2号线)",
       "sequence": 9,
       "is_transfer": false,
       "transfer_lines": []
@@ -1108,7 +1110,7 @@
       "original_name": "梅花园",
       "longitude": 113.320408,
       "latitude": 23.175098,
-      "line_name": "3号线",
+      "line_name": "3号线(2号线)",
       "sequence": 10,
       "is_transfer": false,
       "transfer_lines": []
@@ -1118,11 +1120,11 @@
       "original_name": "燕塘",
       "longitude": 113.327058,
       "latitude": 23.160257,
-      "line_name": "3号线",
+      "line_name": "3号线(2号线)",
       "sequence": 11,
       "is_transfer": true,
       "transfer_lines": [
-        "3号线",
+        "3号线(2号线)",
         "6号线"
       ]
     },
@@ -1131,13 +1133,13 @@
       "original_name": "广州东站",
       "longitude": 113.324493,
       "latitude": 23.151077,
-      "line_name": "3号线",
+      "line_name": "3号线(2号线)",
       "sequence": 12,
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
         "1号线",
-        "3号线"
+        "3号线(2号线)"
       ]
     },
     {
@@ -1145,11 +1147,11 @@
       "original_name": "林和西",
       "longitude": 113.323902,
       "latitude": 23.141363,
-      "line_name": "3号线",
+      "line_name": "3号线(2号线)",
       "sequence": 13,
       "is_transfer": true,
       "transfer_lines": [
-        "3号线",
+        "3号线(2号线)",
         "APM线"
       ]
     },
@@ -1158,12 +1160,13 @@
       "original_name": "体育西路",
       "longitude": 113.321503,
       "latitude": 23.131138,
-      "line_name": "3号线",
+      "line_name": "3号线(2号线)",
       "sequence": 14,
       "is_transfer": true,
       "transfer_lines": [
         "1号线",
-        "3号线"
+        "3号线",
+        "3号线(2号线)"
       ]
     },
     {
@@ -1227,7 +1230,7 @@
       "sequence": 4,
       "is_transfer": true,
       "transfer_lines": [
-        "12号线",
+        "12号线(2号线)",
         "4号线"
       ]
     },
@@ -1240,7 +1243,7 @@
       "sequence": 5,
       "is_transfer": true,
       "transfer_lines": [
-        "12号线",
+        "12号线(2号线)",
         "4号线"
       ]
     },
@@ -1253,7 +1256,7 @@
       "sequence": 6,
       "is_transfer": true,
       "transfer_lines": [
-        "12号线",
+        "12号线(2号线)",
         "4号线",
         "7号线"
       ]
@@ -1898,7 +1901,7 @@
       "sequence": 12,
       "is_transfer": true,
       "transfer_lines": [
-        "3号线",
+        "3号线(2号线)",
         "6号线"
       ]
     },
@@ -2243,7 +2246,7 @@
       "sequence": 10,
       "is_transfer": true,
       "transfer_lines": [
-        "12号线",
+        "12号线(2号线)",
         "4号线",
         "7号线"
       ]
@@ -2685,7 +2688,7 @@
       "sequence": 23,
       "is_transfer": true,
       "transfer_lines": [
-        "12号线",
+        "12号线(2号线)",
         "8号线"
       ]
     },
@@ -2747,7 +2750,7 @@
       "sequence": 0,
       "is_transfer": true,
       "transfer_lines": [
-        "3号线",
+        "3号线(2号线)",
         "9号线"
       ]
     },
@@ -3011,7 +3014,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
-        "12号线"
+        "12号线(2号线)"
       ]
     },
     {
@@ -3098,7 +3101,7 @@
       "transfer_lines": [
         "11号线",
         "1号线",
-        "3号线"
+        "3号线(2号线)"
       ]
     },
     {
@@ -3449,7 +3452,7 @@
       "original_name": "二沙岛",
       "longitude": 113.303966,
       "latitude": 23.109858,
-      "line_name": "12号线",
+      "line_name": "12号线(2号线)",
       "sequence": 0,
       "is_transfer": false,
       "transfer_lines": []
@@ -3459,7 +3462,7 @@
       "original_name": "赤岗塔",
       "longitude": 113.324659,
       "latitude": 23.102133,
-      "line_name": "12号线",
+      "line_name": "12号线(2号线)",
       "sequence": 1,
       "is_transfer": false,
       "transfer_lines": []
@@ -3469,11 +3472,11 @@
       "original_name": "赤岗",
       "longitude": 113.334582,
       "latitude": 23.096448,
-      "line_name": "12号线",
+      "line_name": "12号线(2号线)",
       "sequence": 2,
       "is_transfer": true,
       "transfer_lines": [
-        "12号线",
+        "12号线(2号线)",
         "8号线"
       ]
     },
@@ -3482,7 +3485,7 @@
       "original_name": "赤沙北",
       "longitude": 113.346854,
       "latitude": 23.090174,
-      "line_name": "12号线",
+      "line_name": "12号线(2号线)",
       "sequence": 3,
       "is_transfer": false,
       "transfer_lines": []
@@ -3492,12 +3495,12 @@
       "original_name": "赤沙",
       "longitude": 113.363512,
       "latitude": 23.084747,
-      "line_name": "12号线",
+      "line_name": "12号线(2号线)",
       "sequence": 4,
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
-        "12号线"
+        "12号线(2号线)"
       ]
     },
     {
@@ -3505,7 +3508,7 @@
       "original_name": "北山",
       "longitude": 113.37529,
       "latitude": 23.085225,
-      "line_name": "12号线",
+      "line_name": "12号线(2号线)",
       "sequence": 5,
       "is_transfer": false,
       "transfer_lines": []
@@ -3515,11 +3518,11 @@
       "original_name": "官洲",
       "longitude": 113.37696,
       "latitude": 23.067763,
-      "line_name": "12号线",
+      "line_name": "12号线(2号线)",
       "sequence": 6,
       "is_transfer": true,
       "transfer_lines": [
-        "12号线",
+        "12号线(2号线)",
         "4号线"
       ]
     },
@@ -3528,11 +3531,11 @@
       "original_name": "大学城北",
       "longitude": 113.385795,
       "latitude": 23.057937,
-      "line_name": "12号线",
+      "line_name": "12号线(2号线)",
       "sequence": 7,
       "is_transfer": true,
       "transfer_lines": [
-        "12号线",
+        "12号线(2号线)",
         "4号线"
       ]
     },
@@ -3541,11 +3544,11 @@
       "original_name": "大学城南",
       "longitude": 113.400478,
       "latitude": 23.043408,
-      "line_name": "12号线",
+      "line_name": "12号线(2号线)",
       "sequence": 8,
       "is_transfer": true,
       "transfer_lines": [
-        "12号线",
+        "12号线(2号线)",
         "4号线",
         "7号线"
       ]
@@ -3800,7 +3803,7 @@
       "transfer_lines": [
         "14号线",
         "2号线",
-        "3号线"
+        "3号线(2号线)"
       ]
     },
     {
@@ -4531,7 +4534,7 @@
       "sequence": 8,
       "is_transfer": true,
       "transfer_lines": [
-        "3号线",
+        "3号线(2号线)",
         "APM线"
       ]
     },

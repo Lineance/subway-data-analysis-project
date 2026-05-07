@@ -2,7 +2,7 @@
   {
     "city": "上海",
     "city_code": "shanghai",
-    "line_count": 21,
+    "line_count": 24,
     "lines": [
       {
         "line_name": "磁浮线",
@@ -16,711 +16,6 @@
             "from": "浦东1号2号航站楼",
             "to": "龙阳路",
             "geo_dist_km": 24.304
-          }
-        ]
-      },
-      {
-        "line_name": "11号线",
-        "station_count": 140,
-        "total_geo_dist_km": 2933.65,
-        "topo_dist": 139,
-        "avg_segment_km": 21.105,
-        "distortion_rate": 21.105,
-        "segments": [
-          {
-            "from": "嘉定北",
-            "to": "迪士尼",
-            "geo_dist_km": 49.493
-          },
-          {
-            "from": "迪士尼",
-            "to": "嘉定北",
-            "geo_dist_km": 49.493
-          },
-          {
-            "from": "嘉定北",
-            "to": "迪士尼",
-            "geo_dist_km": 49.493
-          },
-          {
-            "from": "迪士尼",
-            "to": "嘉定西",
-            "geo_dist_km": 49.373
-          },
-          {
-            "from": "嘉定西",
-            "to": "康新公路",
-            "geo_dist_km": 46.066
-          },
-          {
-            "from": "康新公路",
-            "to": "嘉定西",
-            "geo_dist_km": 46.066
-          },
-          {
-            "from": "嘉定西",
-            "to": "康新公路",
-            "geo_dist_km": 46.066
-          },
-          {
-            "from": "康新公路",
-            "to": "白银路",
-            "geo_dist_km": 42.673
-          },
-          {
-            "from": "白银路",
-            "to": "秀沿路",
-            "geo_dist_km": 40.712
-          },
-          {
-            "from": "秀沿路",
-            "to": "白银路",
-            "geo_dist_km": 40.712
-          },
-          {
-            "from": "白银路",
-            "to": "秀沿路",
-            "geo_dist_km": 40.712
-          },
-          {
-            "from": "秀沿路",
-            "to": "嘉定新城",
-            "geo_dist_km": 39.062
-          },
-          {
-            "from": "嘉定新城",
-            "to": "罗山路",
-            "geo_dist_km": 37.74
-          },
-          {
-            "from": "罗山路",
-            "to": "嘉定新城",
-            "geo_dist_km": 37.74
-          },
-          {
-            "from": "嘉定新城",
-            "to": "罗山路",
-            "geo_dist_km": 37.74
-          },
-          {
-            "from": "罗山路",
-            "to": "马陆",
-            "geo_dist_km": 35.305
-          },
-          {
-            "from": "马陆",
-            "to": "御桥",
-            "geo_dist_km": 33.226
-          },
-          {
-            "from": "御桥",
-            "to": "马陆",
-            "geo_dist_km": 33.226
-          },
-          {
-            "from": "马陆",
-            "to": "御桥",
-            "geo_dist_km": 33.226
-          },
-          {
-            "from": "御桥",
-            "to": "陈翔公路",
-            "geo_dist_km": 30.046
-          },
-          {
-            "from": "陈翔公路",
-            "to": "康恒路",
-            "geo_dist_km": 28.944
-          },
-          {
-            "from": "康恒路",
-            "to": "陈翔公路",
-            "geo_dist_km": 28.944
-          },
-          {
-            "from": "陈翔公路",
-            "to": "康恒路",
-            "geo_dist_km": 28.944
-          },
-          {
-            "from": "康恒路",
-            "to": "南翔",
-            "geo_dist_km": 27.064
-          },
-          {
-            "from": "南翔",
-            "to": "浦三路",
-            "geo_dist_km": 26.176
-          },
-          {
-            "from": "浦三路",
-            "to": "南翔",
-            "geo_dist_km": 26.176
-          },
-          {
-            "from": "南翔",
-            "to": "浦三路",
-            "geo_dist_km": 26.176
-          },
-          {
-            "from": "浦三路",
-            "to": "桃浦新村",
-            "geo_dist_km": 23.145
-          },
-          {
-            "from": "桃浦新村",
-            "to": "三林东",
-            "geo_dist_km": 22.308
-          },
-          {
-            "from": "三林东",
-            "to": "桃浦新村",
-            "geo_dist_km": 22.308
-          },
-          {
-            "from": "桃浦新村",
-            "to": "三林东",
-            "geo_dist_km": 22.308
-          },
-          {
-            "from": "三林东",
-            "to": "武威路",
-            "geo_dist_km": 20.887
-          },
-          {
-            "from": "武威路",
-            "to": "三林",
-            "geo_dist_km": 20.393
-          },
-          {
-            "from": "三林",
-            "to": "武威路",
-            "geo_dist_km": 20.393
-          },
-          {
-            "from": "武威路",
-            "to": "三林",
-            "geo_dist_km": 20.393
-          },
-          {
-            "from": "三林",
-            "to": "祁连山路",
-            "geo_dist_km": 19.252
-          },
-          {
-            "from": "祁连山路",
-            "to": "东方体育中心",
-            "geo_dist_km": 16.472
-          },
-          {
-            "from": "东方体育中心",
-            "to": "祁连山路",
-            "geo_dist_km": 16.472
-          },
-          {
-            "from": "祁连山路",
-            "to": "东方体育中心",
-            "geo_dist_km": 16.472
-          },
-          {
-            "from": "东方体育中心",
-            "to": "李子园",
-            "geo_dist_km": 15.466
-          },
-          {
-            "from": "李子园",
-            "to": "龙耀路",
-            "geo_dist_km": 13.845
-          },
-          {
-            "from": "龙耀路",
-            "to": "李子园",
-            "geo_dist_km": 13.845
-          },
-          {
-            "from": "李子园",
-            "to": "龙耀路",
-            "geo_dist_km": 13.845
-          },
-          {
-            "from": "龙耀路",
-            "to": "上海西站",
-            "geo_dist_km": 12.742
-          },
-          {
-            "from": "上海西站",
-            "to": "云锦路",
-            "geo_dist_km": 12.018
-          },
-          {
-            "from": "云锦路",
-            "to": "上海西站",
-            "geo_dist_km": 12.018
-          },
-          {
-            "from": "上海西站",
-            "to": "云锦路",
-            "geo_dist_km": 12.018
-          },
-          {
-            "from": "云锦路",
-            "to": "真如",
-            "geo_dist_km": 10.565
-          },
-          {
-            "from": "真如",
-            "to": "龙华",
-            "geo_dist_km": 9.712
-          },
-          {
-            "from": "龙华",
-            "to": "真如",
-            "geo_dist_km": 9.712
-          },
-          {
-            "from": "真如",
-            "to": "龙华",
-            "geo_dist_km": 9.712
-          },
-          {
-            "from": "龙华",
-            "to": "枫桥路",
-            "geo_dist_km": 8.648
-          },
-          {
-            "from": "枫桥路",
-            "to": "上海游泳馆",
-            "geo_dist_km": 7.537
-          },
-          {
-            "from": "上海游泳馆",
-            "to": "枫桥路",
-            "geo_dist_km": 7.537
-          },
-          {
-            "from": "枫桥路",
-            "to": "上海游泳馆",
-            "geo_dist_km": 7.537
-          },
-          {
-            "from": "上海游泳馆",
-            "to": "曹杨路",
-            "geo_dist_km": 7.062
-          },
-          {
-            "from": "曹杨路",
-            "to": "徐家汇",
-            "geo_dist_km": 5.19
-          },
-          {
-            "from": "徐家汇",
-            "to": "曹杨路",
-            "geo_dist_km": 5.19
-          },
-          {
-            "from": "曹杨路",
-            "to": "徐家汇",
-            "geo_dist_km": 5.19
-          },
-          {
-            "from": "徐家汇",
-            "to": "隆德路",
-            "geo_dist_km": 4.084
-          },
-          {
-            "from": "隆德路",
-            "to": "交通大学",
-            "geo_dist_km": 3.337
-          },
-          {
-            "from": "交通大学",
-            "to": "隆德路",
-            "geo_dist_km": 3.337
-          },
-          {
-            "from": "隆德路",
-            "to": "交通大学",
-            "geo_dist_km": 3.337
-          },
-          {
-            "from": "交通大学",
-            "to": "江苏路",
-            "geo_dist_km": 2.07
-          },
-          {
-            "from": "江苏路",
-            "to": "江苏路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "江苏路",
-            "to": "江苏路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "江苏路",
-            "to": "江苏路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "江苏路",
-            "to": "交通大学",
-            "geo_dist_km": 2.07
-          },
-          {
-            "from": "交通大学",
-            "to": "隆德路",
-            "geo_dist_km": 3.337
-          },
-          {
-            "from": "隆德路",
-            "to": "交通大学",
-            "geo_dist_km": 3.337
-          },
-          {
-            "from": "交通大学",
-            "to": "隆德路",
-            "geo_dist_km": 3.337
-          },
-          {
-            "from": "隆德路",
-            "to": "徐家汇",
-            "geo_dist_km": 4.084
-          },
-          {
-            "from": "徐家汇",
-            "to": "曹杨路",
-            "geo_dist_km": 5.19
-          },
-          {
-            "from": "曹杨路",
-            "to": "徐家汇",
-            "geo_dist_km": 5.19
-          },
-          {
-            "from": "徐家汇",
-            "to": "曹杨路",
-            "geo_dist_km": 5.19
-          },
-          {
-            "from": "曹杨路",
-            "to": "上海游泳馆",
-            "geo_dist_km": 7.062
-          },
-          {
-            "from": "上海游泳馆",
-            "to": "枫桥路",
-            "geo_dist_km": 7.537
-          },
-          {
-            "from": "枫桥路",
-            "to": "上海游泳馆",
-            "geo_dist_km": 7.537
-          },
-          {
-            "from": "上海游泳馆",
-            "to": "枫桥路",
-            "geo_dist_km": 7.537
-          },
-          {
-            "from": "枫桥路",
-            "to": "龙华",
-            "geo_dist_km": 8.648
-          },
-          {
-            "from": "龙华",
-            "to": "真如",
-            "geo_dist_km": 9.712
-          },
-          {
-            "from": "真如",
-            "to": "龙华",
-            "geo_dist_km": 9.712
-          },
-          {
-            "from": "龙华",
-            "to": "真如",
-            "geo_dist_km": 9.712
-          },
-          {
-            "from": "真如",
-            "to": "云锦路",
-            "geo_dist_km": 10.565
-          },
-          {
-            "from": "云锦路",
-            "to": "上海西站",
-            "geo_dist_km": 12.018
-          },
-          {
-            "from": "上海西站",
-            "to": "云锦路",
-            "geo_dist_km": 12.018
-          },
-          {
-            "from": "云锦路",
-            "to": "上海西站",
-            "geo_dist_km": 12.018
-          },
-          {
-            "from": "上海西站",
-            "to": "龙耀路",
-            "geo_dist_km": 12.742
-          },
-          {
-            "from": "龙耀路",
-            "to": "李子园",
-            "geo_dist_km": 13.845
-          },
-          {
-            "from": "李子园",
-            "to": "龙耀路",
-            "geo_dist_km": 13.845
-          },
-          {
-            "from": "龙耀路",
-            "to": "李子园",
-            "geo_dist_km": 13.845
-          },
-          {
-            "from": "李子园",
-            "to": "东方体育中心",
-            "geo_dist_km": 15.466
-          },
-          {
-            "from": "东方体育中心",
-            "to": "祁连山路",
-            "geo_dist_km": 16.472
-          },
-          {
-            "from": "祁连山路",
-            "to": "东方体育中心",
-            "geo_dist_km": 16.472
-          },
-          {
-            "from": "东方体育中心",
-            "to": "祁连山路",
-            "geo_dist_km": 16.472
-          },
-          {
-            "from": "祁连山路",
-            "to": "三林",
-            "geo_dist_km": 19.252
-          },
-          {
-            "from": "三林",
-            "to": "武威路",
-            "geo_dist_km": 20.393
-          },
-          {
-            "from": "武威路",
-            "to": "三林",
-            "geo_dist_km": 20.393
-          },
-          {
-            "from": "三林",
-            "to": "武威路",
-            "geo_dist_km": 20.393
-          },
-          {
-            "from": "武威路",
-            "to": "三林东",
-            "geo_dist_km": 20.887
-          },
-          {
-            "from": "三林东",
-            "to": "桃浦新村",
-            "geo_dist_km": 22.308
-          },
-          {
-            "from": "桃浦新村",
-            "to": "三林东",
-            "geo_dist_km": 22.308
-          },
-          {
-            "from": "三林东",
-            "to": "桃浦新村",
-            "geo_dist_km": 22.308
-          },
-          {
-            "from": "桃浦新村",
-            "to": "浦三路",
-            "geo_dist_km": 23.145
-          },
-          {
-            "from": "浦三路",
-            "to": "南翔",
-            "geo_dist_km": 26.176
-          },
-          {
-            "from": "南翔",
-            "to": "浦三路",
-            "geo_dist_km": 26.176
-          },
-          {
-            "from": "浦三路",
-            "to": "南翔",
-            "geo_dist_km": 26.176
-          },
-          {
-            "from": "南翔",
-            "to": "康恒路",
-            "geo_dist_km": 27.064
-          },
-          {
-            "from": "康恒路",
-            "to": "陈翔公路",
-            "geo_dist_km": 28.944
-          },
-          {
-            "from": "陈翔公路",
-            "to": "康恒路",
-            "geo_dist_km": 28.944
-          },
-          {
-            "from": "康恒路",
-            "to": "陈翔公路",
-            "geo_dist_km": 28.944
-          },
-          {
-            "from": "陈翔公路",
-            "to": "御桥",
-            "geo_dist_km": 30.046
-          },
-          {
-            "from": "御桥",
-            "to": "马陆",
-            "geo_dist_km": 33.226
-          },
-          {
-            "from": "马陆",
-            "to": "御桥",
-            "geo_dist_km": 33.226
-          },
-          {
-            "from": "御桥",
-            "to": "马陆",
-            "geo_dist_km": 33.226
-          },
-          {
-            "from": "马陆",
-            "to": "罗山路",
-            "geo_dist_km": 35.305
-          },
-          {
-            "from": "罗山路",
-            "to": "嘉定新城",
-            "geo_dist_km": 37.74
-          },
-          {
-            "from": "嘉定新城",
-            "to": "罗山路",
-            "geo_dist_km": 37.74
-          },
-          {
-            "from": "罗山路",
-            "to": "嘉定新城",
-            "geo_dist_km": 37.74
-          },
-          {
-            "from": "嘉定新城",
-            "to": "秀沿路",
-            "geo_dist_km": 39.062
-          },
-          {
-            "from": "秀沿路",
-            "to": "上海赛车场",
-            "geo_dist_km": 41.438
-          },
-          {
-            "from": "上海赛车场",
-            "to": "秀沿路",
-            "geo_dist_km": 41.438
-          },
-          {
-            "from": "秀沿路",
-            "to": "上海赛车场",
-            "geo_dist_km": 41.438
-          },
-          {
-            "from": "上海赛车场",
-            "to": "康新公路",
-            "geo_dist_km": 43.412
-          },
-          {
-            "from": "康新公路",
-            "to": "昌吉东路",
-            "geo_dist_km": 43.595
-          },
-          {
-            "from": "昌吉东路",
-            "to": "康新公路",
-            "geo_dist_km": 43.595
-          },
-          {
-            "from": "康新公路",
-            "to": "昌吉东路",
-            "geo_dist_km": 43.595
-          },
-          {
-            "from": "昌吉东路",
-            "to": "迪士尼",
-            "geo_dist_km": 47.582
-          },
-          {
-            "from": "迪士尼",
-            "to": "上海汽车城",
-            "geo_dist_km": 49.027
-          },
-          {
-            "from": "上海汽车城",
-            "to": "迪士尼",
-            "geo_dist_km": 49.027
-          },
-          {
-            "from": "迪士尼",
-            "to": "上海汽车城",
-            "geo_dist_km": 49.027
-          },
-          {
-            "from": "上海汽车城",
-            "to": "安亭",
-            "geo_dist_km": 1.815
-          },
-          {
-            "from": "安亭",
-            "to": "安亭",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "安亭",
-            "to": "兆丰路",
-            "geo_dist_km": 1.111
-          },
-          {
-            "from": "兆丰路",
-            "to": "兆丰路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "兆丰路",
-            "to": "光明路",
-            "geo_dist_km": 3.247
-          },
-          {
-            "from": "光明路",
-            "to": "光明路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "光明路",
-            "to": "花桥",
-            "geo_dist_km": 1.248
-          },
-          {
-            "from": "花桥",
-            "to": "花桥",
-            "geo_dist_km": 0.0
           }
         ]
       },
@@ -910,271 +205,6 @@
         ]
       },
       {
-        "line_name": "5号线",
-        "station_count": 52,
-        "total_geo_dist_km": 102.23,
-        "topo_dist": 51,
-        "avg_segment_km": 2.004,
-        "distortion_rate": 2.004,
-        "segments": [
-          {
-            "from": "莘庄",
-            "to": "莘庄",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "莘庄",
-            "to": "莘庄",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "莘庄",
-            "to": "莘庄",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "莘庄",
-            "to": "春申路",
-            "geo_dist_km": 1.435
-          },
-          {
-            "from": "春申路",
-            "to": "春申路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "春申路",
-            "to": "春申路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "春申路",
-            "to": "春申路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "春申路",
-            "to": "银都路",
-            "geo_dist_km": 1.077
-          },
-          {
-            "from": "银都路",
-            "to": "银都路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "银都路",
-            "to": "银都路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "银都路",
-            "to": "银都路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "银都路",
-            "to": "颛桥",
-            "geo_dist_km": 2.718
-          },
-          {
-            "from": "颛桥",
-            "to": "颛桥",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "颛桥",
-            "to": "颛桥",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "颛桥",
-            "to": "颛桥",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "颛桥",
-            "to": "北桥",
-            "geo_dist_km": 2.557
-          },
-          {
-            "from": "北桥",
-            "to": "北桥",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "北桥",
-            "to": "北桥",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "北桥",
-            "to": "北桥",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "北桥",
-            "to": "剑川路",
-            "geo_dist_km": 2.163
-          },
-          {
-            "from": "剑川路",
-            "to": "剑川路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "剑川路",
-            "to": "剑川路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "剑川路",
-            "to": "剑川路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "剑川路",
-            "to": "东川路",
-            "geo_dist_km": 0.974
-          },
-          {
-            "from": "东川路",
-            "to": "东川路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "东川路",
-            "to": "东川路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "东川路",
-            "to": "东川路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "东川路",
-            "to": "金平路",
-            "geo_dist_km": 1.203
-          },
-          {
-            "from": "金平路",
-            "to": "江川路",
-            "geo_dist_km": 1.424
-          },
-          {
-            "from": "江川路",
-            "to": "金平路",
-            "geo_dist_km": 1.424
-          },
-          {
-            "from": "金平路",
-            "to": "江川路",
-            "geo_dist_km": 1.424
-          },
-          {
-            "from": "江川路",
-            "to": "华宁路",
-            "geo_dist_km": 2.699
-          },
-          {
-            "from": "华宁路",
-            "to": "西渡",
-            "geo_dist_km": 4.077
-          },
-          {
-            "from": "西渡",
-            "to": "华宁路",
-            "geo_dist_km": 4.077
-          },
-          {
-            "from": "华宁路",
-            "to": "西渡",
-            "geo_dist_km": 4.077
-          },
-          {
-            "from": "西渡",
-            "to": "文井路",
-            "geo_dist_km": 5.173
-          },
-          {
-            "from": "文井路",
-            "to": "萧塘",
-            "geo_dist_km": 7.175
-          },
-          {
-            "from": "萧塘",
-            "to": "文井路",
-            "geo_dist_km": 7.175
-          },
-          {
-            "from": "文井路",
-            "to": "萧塘",
-            "geo_dist_km": 7.175
-          },
-          {
-            "from": "萧塘",
-            "to": "闵行开发区",
-            "geo_dist_km": 7.888
-          },
-          {
-            "from": "闵行开发区",
-            "to": "奉浦大道",
-            "geo_dist_km": 9.977
-          },
-          {
-            "from": "奉浦大道",
-            "to": "闵行开发区",
-            "geo_dist_km": 9.977
-          },
-          {
-            "from": "闵行开发区",
-            "to": "奉浦大道",
-            "geo_dist_km": 9.977
-          },
-          {
-            "from": "奉浦大道",
-            "to": "环城东路",
-            "geo_dist_km": 1.818
-          },
-          {
-            "from": "环城东路",
-            "to": "环城东路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "环城东路",
-            "to": "望园路",
-            "geo_dist_km": 1.945
-          },
-          {
-            "from": "望园路",
-            "to": "望园路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "望园路",
-            "to": "金海湖",
-            "geo_dist_km": 0.92
-          },
-          {
-            "from": "金海湖",
-            "to": "金海湖",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "金海湖",
-            "to": "奉贤新城",
-            "geo_dist_km": 1.694
-          },
-          {
-            "from": "奉贤新城",
-            "to": "奉贤新城",
-            "geo_dist_km": 0.0
-          }
-        ]
-      },
-      {
         "line_name": "2号线",
         "station_count": 31,
         "total_geo_dist_km": 57.52,
@@ -1331,6 +361,446 @@
             "from": "国家会展中心",
             "to": "蟠祥路·国家会计学院",
             "geo_dist_km": 1.465
+          }
+        ]
+      },
+      {
+        "line_name": "11号线(2号线)",
+        "station_count": 37,
+        "total_geo_dist_km": 68.33,
+        "topo_dist": 36,
+        "avg_segment_km": 1.898,
+        "distortion_rate": 1.898,
+        "segments": [
+          {
+            "from": "迪士尼",
+            "to": "康新公路",
+            "geo_dist_km": 4.979
+          },
+          {
+            "from": "康新公路",
+            "to": "秀沿路",
+            "geo_dist_km": 1.984
+          },
+          {
+            "from": "秀沿路",
+            "to": "罗山路",
+            "geo_dist_km": 1.755
+          },
+          {
+            "from": "罗山路",
+            "to": "御桥",
+            "geo_dist_km": 2.184
+          },
+          {
+            "from": "御桥",
+            "to": "康恒路",
+            "geo_dist_km": 1.695
+          },
+          {
+            "from": "康恒路",
+            "to": "浦三路",
+            "geo_dist_km": 1.448
+          },
+          {
+            "from": "浦三路",
+            "to": "三林东",
+            "geo_dist_km": 1.6
+          },
+          {
+            "from": "三林东",
+            "to": "三林",
+            "geo_dist_km": 1.125
+          },
+          {
+            "from": "三林",
+            "to": "东方体育中心",
+            "geo_dist_km": 3.202
+          },
+          {
+            "from": "东方体育中心",
+            "to": "龙耀路",
+            "geo_dist_km": 2.084
+          },
+          {
+            "from": "龙耀路",
+            "to": "云锦路",
+            "geo_dist_km": 0.761
+          },
+          {
+            "from": "云锦路",
+            "to": "龙华",
+            "geo_dist_km": 0.868
+          },
+          {
+            "from": "龙华",
+            "to": "上海游泳馆",
+            "geo_dist_km": 1.311
+          },
+          {
+            "from": "上海游泳馆",
+            "to": "徐家汇",
+            "geo_dist_km": 1.879
+          },
+          {
+            "from": "徐家汇",
+            "to": "交通大学",
+            "geo_dist_km": 0.756
+          },
+          {
+            "from": "交通大学",
+            "to": "江苏路",
+            "geo_dist_km": 2.07
+          },
+          {
+            "from": "江苏路",
+            "to": "隆德路",
+            "geo_dist_km": 1.309
+          },
+          {
+            "from": "隆德路",
+            "to": "曹杨路",
+            "geo_dist_km": 1.126
+          },
+          {
+            "from": "曹杨路",
+            "to": "枫桥路",
+            "geo_dist_km": 0.662
+          },
+          {
+            "from": "枫桥路",
+            "to": "真如",
+            "geo_dist_km": 1.068
+          },
+          {
+            "from": "真如",
+            "to": "上海西站",
+            "geo_dist_km": 1.455
+          },
+          {
+            "from": "上海西站",
+            "to": "李子园",
+            "geo_dist_km": 1.257
+          },
+          {
+            "from": "李子园",
+            "to": "祁连山路",
+            "geo_dist_km": 1.356
+          },
+          {
+            "from": "祁连山路",
+            "to": "武威路",
+            "geo_dist_km": 1.214
+          },
+          {
+            "from": "武威路",
+            "to": "桃浦新村",
+            "geo_dist_km": 1.533
+          },
+          {
+            "from": "桃浦新村",
+            "to": "南翔",
+            "geo_dist_km": 3.041
+          },
+          {
+            "from": "南翔",
+            "to": "陈翔公路",
+            "geo_dist_km": 1.881
+          },
+          {
+            "from": "陈翔公路",
+            "to": "马陆",
+            "geo_dist_km": 3.195
+          },
+          {
+            "from": "马陆",
+            "to": "嘉定新城",
+            "geo_dist_km": 2.439
+          },
+          {
+            "from": "嘉定新城",
+            "to": "上海赛车场",
+            "geo_dist_km": 2.686
+          },
+          {
+            "from": "上海赛车场",
+            "to": "昌吉东路",
+            "geo_dist_km": 4.907
+          },
+          {
+            "from": "昌吉东路",
+            "to": "上海汽车城",
+            "geo_dist_km": 2.078
+          },
+          {
+            "from": "上海汽车城",
+            "to": "安亭",
+            "geo_dist_km": 1.815
+          },
+          {
+            "from": "安亭",
+            "to": "兆丰路",
+            "geo_dist_km": 1.111
+          },
+          {
+            "from": "兆丰路",
+            "to": "光明路",
+            "geo_dist_km": 3.247
+          },
+          {
+            "from": "光明路",
+            "to": "花桥",
+            "geo_dist_km": 1.248
+          }
+        ]
+      },
+      {
+        "line_name": "5号线(2号线)",
+        "station_count": 15,
+        "total_geo_dist_km": 26.24,
+        "topo_dist": 14,
+        "avg_segment_km": 1.874,
+        "distortion_rate": 1.874,
+        "segments": [
+          {
+            "from": "莘庄",
+            "to": "春申路",
+            "geo_dist_km": 1.435
+          },
+          {
+            "from": "春申路",
+            "to": "银都路",
+            "geo_dist_km": 1.077
+          },
+          {
+            "from": "银都路",
+            "to": "颛桥",
+            "geo_dist_km": 2.718
+          },
+          {
+            "from": "颛桥",
+            "to": "北桥",
+            "geo_dist_km": 2.557
+          },
+          {
+            "from": "北桥",
+            "to": "剑川路",
+            "geo_dist_km": 2.163
+          },
+          {
+            "from": "剑川路",
+            "to": "东川路",
+            "geo_dist_km": 0.974
+          },
+          {
+            "from": "东川路",
+            "to": "江川路",
+            "geo_dist_km": 1.46
+          },
+          {
+            "from": "江川路",
+            "to": "西渡",
+            "geo_dist_km": 1.982
+          },
+          {
+            "from": "西渡",
+            "to": "萧塘",
+            "geo_dist_km": 2.759
+          },
+          {
+            "from": "萧塘",
+            "to": "奉浦大道",
+            "geo_dist_km": 2.736
+          },
+          {
+            "from": "奉浦大道",
+            "to": "环城东路",
+            "geo_dist_km": 1.818
+          },
+          {
+            "from": "环城东路",
+            "to": "望园路",
+            "geo_dist_km": 1.945
+          },
+          {
+            "from": "望园路",
+            "to": "金海湖",
+            "geo_dist_km": 0.92
+          },
+          {
+            "from": "金海湖",
+            "to": "奉贤新城",
+            "geo_dist_km": 1.694
+          }
+        ]
+      },
+      {
+        "line_name": "11号线",
+        "station_count": 33,
+        "total_geo_dist_km": 58.88,
+        "topo_dist": 32,
+        "avg_segment_km": 1.84,
+        "distortion_rate": 1.84,
+        "segments": [
+          {
+            "from": "嘉定北",
+            "to": "嘉定西",
+            "geo_dist_km": 1.842
+          },
+          {
+            "from": "嘉定西",
+            "to": "白银路",
+            "geo_dist_km": 3.902
+          },
+          {
+            "from": "白银路",
+            "to": "嘉定新城",
+            "geo_dist_km": 1.901
+          },
+          {
+            "from": "嘉定新城",
+            "to": "马陆",
+            "geo_dist_km": 2.439
+          },
+          {
+            "from": "马陆",
+            "to": "陈翔公路",
+            "geo_dist_km": 3.195
+          },
+          {
+            "from": "陈翔公路",
+            "to": "南翔",
+            "geo_dist_km": 1.881
+          },
+          {
+            "from": "南翔",
+            "to": "桃浦新村",
+            "geo_dist_km": 3.041
+          },
+          {
+            "from": "桃浦新村",
+            "to": "武威路",
+            "geo_dist_km": 1.533
+          },
+          {
+            "from": "武威路",
+            "to": "祁连山路",
+            "geo_dist_km": 1.214
+          },
+          {
+            "from": "祁连山路",
+            "to": "李子园",
+            "geo_dist_km": 1.356
+          },
+          {
+            "from": "李子园",
+            "to": "上海西站",
+            "geo_dist_km": 1.257
+          },
+          {
+            "from": "上海西站",
+            "to": "真如",
+            "geo_dist_km": 1.455
+          },
+          {
+            "from": "真如",
+            "to": "枫桥路",
+            "geo_dist_km": 1.068
+          },
+          {
+            "from": "枫桥路",
+            "to": "曹杨路",
+            "geo_dist_km": 0.662
+          },
+          {
+            "from": "曹杨路",
+            "to": "隆德路",
+            "geo_dist_km": 1.126
+          },
+          {
+            "from": "隆德路",
+            "to": "江苏路",
+            "geo_dist_km": 1.309
+          },
+          {
+            "from": "江苏路",
+            "to": "交通大学",
+            "geo_dist_km": 2.07
+          },
+          {
+            "from": "交通大学",
+            "to": "徐家汇",
+            "geo_dist_km": 0.756
+          },
+          {
+            "from": "徐家汇",
+            "to": "上海游泳馆",
+            "geo_dist_km": 1.879
+          },
+          {
+            "from": "上海游泳馆",
+            "to": "龙华",
+            "geo_dist_km": 1.311
+          },
+          {
+            "from": "龙华",
+            "to": "云锦路",
+            "geo_dist_km": 0.868
+          },
+          {
+            "from": "云锦路",
+            "to": "龙耀路",
+            "geo_dist_km": 0.761
+          },
+          {
+            "from": "龙耀路",
+            "to": "东方体育中心",
+            "geo_dist_km": 2.084
+          },
+          {
+            "from": "东方体育中心",
+            "to": "三林",
+            "geo_dist_km": 3.202
+          },
+          {
+            "from": "三林",
+            "to": "三林东",
+            "geo_dist_km": 1.125
+          },
+          {
+            "from": "三林东",
+            "to": "浦三路",
+            "geo_dist_km": 1.6
+          },
+          {
+            "from": "浦三路",
+            "to": "康恒路",
+            "geo_dist_km": 1.448
+          },
+          {
+            "from": "康恒路",
+            "to": "御桥",
+            "geo_dist_km": 1.695
+          },
+          {
+            "from": "御桥",
+            "to": "罗山路",
+            "geo_dist_km": 2.184
+          },
+          {
+            "from": "罗山路",
+            "to": "秀沿路",
+            "geo_dist_km": 1.755
+          },
+          {
+            "from": "秀沿路",
+            "to": "康新公路",
+            "geo_dist_km": 1.984
+          },
+          {
+            "from": "康新公路",
+            "to": "迪士尼",
+            "geo_dist_km": 4.979
           }
         ]
       },
@@ -1511,6 +981,66 @@
             "from": "醉白池",
             "to": "上海松江站",
             "geo_dist_km": 1.819
+          }
+        ]
+      },
+      {
+        "line_name": "5号线",
+        "station_count": 11,
+        "total_geo_dist_km": 16.16,
+        "topo_dist": 10,
+        "avg_segment_km": 1.616,
+        "distortion_rate": 1.616,
+        "segments": [
+          {
+            "from": "莘庄",
+            "to": "春申路",
+            "geo_dist_km": 1.435
+          },
+          {
+            "from": "春申路",
+            "to": "银都路",
+            "geo_dist_km": 1.077
+          },
+          {
+            "from": "银都路",
+            "to": "颛桥",
+            "geo_dist_km": 2.718
+          },
+          {
+            "from": "颛桥",
+            "to": "北桥",
+            "geo_dist_km": 2.557
+          },
+          {
+            "from": "北桥",
+            "to": "剑川路",
+            "geo_dist_km": 2.163
+          },
+          {
+            "from": "剑川路",
+            "to": "东川路",
+            "geo_dist_km": 0.974
+          },
+          {
+            "from": "东川路",
+            "to": "金平路",
+            "geo_dist_km": 1.203
+          },
+          {
+            "from": "金平路",
+            "to": "华宁路",
+            "geo_dist_km": 1.485
+          },
+          {
+            "from": "华宁路",
+            "to": "文井路",
+            "geo_dist_km": 1.446
+          },
+          {
+            "from": "文井路",
+            "to": "闵行开发区",
+            "geo_dist_km": 1.105
           }
         ]
       },
@@ -3065,6 +2595,351 @@
         ]
       },
       {
+        "line_name": "10号线(2号线)",
+        "station_count": 34,
+        "total_geo_dist_km": 39.0,
+        "topo_dist": 33,
+        "avg_segment_km": 1.182,
+        "distortion_rate": 1.182,
+        "segments": [
+          {
+            "from": "基隆路",
+            "to": "港城路",
+            "geo_dist_km": 1.477
+          },
+          {
+            "from": "港城路",
+            "to": "高桥",
+            "geo_dist_km": 1.146
+          },
+          {
+            "from": "高桥",
+            "to": "高桥西",
+            "geo_dist_km": 1.306
+          },
+          {
+            "from": "高桥西",
+            "to": "双江路",
+            "geo_dist_km": 0.965
+          },
+          {
+            "from": "双江路",
+            "to": "国帆路",
+            "geo_dist_km": 2.943
+          },
+          {
+            "from": "国帆路",
+            "to": "新江湾城",
+            "geo_dist_km": 1.363
+          },
+          {
+            "from": "新江湾城",
+            "to": "殷高东路",
+            "geo_dist_km": 0.748
+          },
+          {
+            "from": "殷高东路",
+            "to": "三门路",
+            "geo_dist_km": 0.962
+          },
+          {
+            "from": "三门路",
+            "to": "江湾体育场",
+            "geo_dist_km": 1.099
+          },
+          {
+            "from": "江湾体育场",
+            "to": "五角场",
+            "geo_dist_km": 0.706
+          },
+          {
+            "from": "五角场",
+            "to": "国权路",
+            "geo_dist_km": 1.069
+          },
+          {
+            "from": "国权路",
+            "to": "同济大学",
+            "geo_dist_km": 0.872
+          },
+          {
+            "from": "同济大学",
+            "to": "四平路",
+            "geo_dist_km": 0.925
+          },
+          {
+            "from": "四平路",
+            "to": "邮电新村",
+            "geo_dist_km": 0.994
+          },
+          {
+            "from": "邮电新村",
+            "to": "海伦路",
+            "geo_dist_km": 1.144
+          },
+          {
+            "from": "海伦路",
+            "to": "四川北路",
+            "geo_dist_km": 0.914
+          },
+          {
+            "from": "四川北路",
+            "to": "天潼路",
+            "geo_dist_km": 0.931
+          },
+          {
+            "from": "天潼路",
+            "to": "南京东路",
+            "geo_dist_km": 0.672
+          },
+          {
+            "from": "南京东路",
+            "to": "豫园",
+            "geo_dist_km": 1.154
+          },
+          {
+            "from": "豫园",
+            "to": "老西门",
+            "geo_dist_km": 1.058
+          },
+          {
+            "from": "老西门",
+            "to": "一大会址·新天地",
+            "geo_dist_km": 0.87
+          },
+          {
+            "from": "一大会址·新天地",
+            "to": "陕西南路",
+            "geo_dist_km": 1.569
+          },
+          {
+            "from": "陕西南路",
+            "to": "上海图书馆",
+            "geo_dist_km": 1.584
+          },
+          {
+            "from": "上海图书馆",
+            "to": "交通大学",
+            "geo_dist_km": 1.077
+          },
+          {
+            "from": "交通大学",
+            "to": "虹桥路",
+            "geo_dist_km": 1.469
+          },
+          {
+            "from": "虹桥路",
+            "to": "宋园路",
+            "geo_dist_km": 0.838
+          },
+          {
+            "from": "宋园路",
+            "to": "伊犁路",
+            "geo_dist_km": 0.82
+          },
+          {
+            "from": "伊犁路",
+            "to": "水城路",
+            "geo_dist_km": 1.109
+          },
+          {
+            "from": "水城路",
+            "to": "龙溪路",
+            "geo_dist_km": 1.293
+          },
+          {
+            "from": "龙溪路",
+            "to": "上海动物园",
+            "geo_dist_km": 1.222
+          },
+          {
+            "from": "上海动物园",
+            "to": "虹桥1号航站楼",
+            "geo_dist_km": 1.979
+          },
+          {
+            "from": "虹桥1号航站楼",
+            "to": "虹桥2号航站楼",
+            "geo_dist_km": 2.201
+          },
+          {
+            "from": "虹桥2号航站楼",
+            "to": "虹桥火车站",
+            "geo_dist_km": 0.522
+          }
+        ]
+      },
+      {
+        "line_name": "10号线",
+        "station_count": 33,
+        "total_geo_dist_km": 37.21,
+        "topo_dist": 32,
+        "avg_segment_km": 1.163,
+        "distortion_rate": 1.163,
+        "segments": [
+          {
+            "from": "基隆路",
+            "to": "港城路",
+            "geo_dist_km": 1.477
+          },
+          {
+            "from": "港城路",
+            "to": "高桥",
+            "geo_dist_km": 1.146
+          },
+          {
+            "from": "高桥",
+            "to": "高桥西",
+            "geo_dist_km": 1.306
+          },
+          {
+            "from": "高桥西",
+            "to": "双江路",
+            "geo_dist_km": 0.965
+          },
+          {
+            "from": "双江路",
+            "to": "国帆路",
+            "geo_dist_km": 2.943
+          },
+          {
+            "from": "国帆路",
+            "to": "新江湾城",
+            "geo_dist_km": 1.363
+          },
+          {
+            "from": "新江湾城",
+            "to": "殷高东路",
+            "geo_dist_km": 0.748
+          },
+          {
+            "from": "殷高东路",
+            "to": "三门路",
+            "geo_dist_km": 0.962
+          },
+          {
+            "from": "三门路",
+            "to": "江湾体育场",
+            "geo_dist_km": 1.099
+          },
+          {
+            "from": "江湾体育场",
+            "to": "五角场",
+            "geo_dist_km": 0.706
+          },
+          {
+            "from": "五角场",
+            "to": "国权路",
+            "geo_dist_km": 1.069
+          },
+          {
+            "from": "国权路",
+            "to": "同济大学",
+            "geo_dist_km": 0.872
+          },
+          {
+            "from": "同济大学",
+            "to": "四平路",
+            "geo_dist_km": 0.925
+          },
+          {
+            "from": "四平路",
+            "to": "邮电新村",
+            "geo_dist_km": 0.994
+          },
+          {
+            "from": "邮电新村",
+            "to": "海伦路",
+            "geo_dist_km": 1.144
+          },
+          {
+            "from": "海伦路",
+            "to": "四川北路",
+            "geo_dist_km": 0.914
+          },
+          {
+            "from": "四川北路",
+            "to": "天潼路",
+            "geo_dist_km": 0.931
+          },
+          {
+            "from": "天潼路",
+            "to": "南京东路",
+            "geo_dist_km": 0.672
+          },
+          {
+            "from": "南京东路",
+            "to": "豫园",
+            "geo_dist_km": 1.154
+          },
+          {
+            "from": "豫园",
+            "to": "老西门",
+            "geo_dist_km": 1.058
+          },
+          {
+            "from": "老西门",
+            "to": "一大会址·新天地",
+            "geo_dist_km": 0.87
+          },
+          {
+            "from": "一大会址·新天地",
+            "to": "陕西南路",
+            "geo_dist_km": 1.569
+          },
+          {
+            "from": "陕西南路",
+            "to": "上海图书馆",
+            "geo_dist_km": 1.584
+          },
+          {
+            "from": "上海图书馆",
+            "to": "交通大学",
+            "geo_dist_km": 1.077
+          },
+          {
+            "from": "交通大学",
+            "to": "虹桥路",
+            "geo_dist_km": 1.469
+          },
+          {
+            "from": "虹桥路",
+            "to": "宋园路",
+            "geo_dist_km": 0.838
+          },
+          {
+            "from": "宋园路",
+            "to": "伊犁路",
+            "geo_dist_km": 0.82
+          },
+          {
+            "from": "伊犁路",
+            "to": "水城路",
+            "geo_dist_km": 1.109
+          },
+          {
+            "from": "水城路",
+            "to": "龙溪路",
+            "geo_dist_km": 1.293
+          },
+          {
+            "from": "龙溪路",
+            "to": "龙柏新村",
+            "geo_dist_km": 2.15
+          },
+          {
+            "from": "龙柏新村",
+            "to": "紫藤路",
+            "geo_dist_km": 0.965
+          },
+          {
+            "from": "紫藤路",
+            "to": "航中路",
+            "geo_dist_km": 1.02
+          }
+        ]
+      },
+      {
         "line_name": "6号线",
         "station_count": 28,
         "total_geo_dist_km": 31.23,
@@ -3241,681 +3116,6 @@
             "from": "东城一路",
             "to": "汇臻路",
             "geo_dist_km": 0.918
-          }
-        ]
-      },
-      {
-        "line_name": "10号线",
-        "station_count": 134,
-        "total_geo_dist_km": 67.33,
-        "topo_dist": 133,
-        "avg_segment_km": 0.506,
-        "distortion_rate": 0.506,
-        "segments": [
-          {
-            "from": "基隆路",
-            "to": "基隆路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "基隆路",
-            "to": "基隆路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "基隆路",
-            "to": "基隆路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "基隆路",
-            "to": "港城路",
-            "geo_dist_km": 1.477
-          },
-          {
-            "from": "港城路",
-            "to": "港城路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "港城路",
-            "to": "港城路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "港城路",
-            "to": "港城路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "港城路",
-            "to": "高桥",
-            "geo_dist_km": 1.146
-          },
-          {
-            "from": "高桥",
-            "to": "高桥",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "高桥",
-            "to": "高桥",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "高桥",
-            "to": "高桥",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "高桥",
-            "to": "高桥西",
-            "geo_dist_km": 1.306
-          },
-          {
-            "from": "高桥西",
-            "to": "高桥西",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "高桥西",
-            "to": "高桥西",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "高桥西",
-            "to": "高桥西",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "高桥西",
-            "to": "双江路",
-            "geo_dist_km": 0.965
-          },
-          {
-            "from": "双江路",
-            "to": "双江路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "双江路",
-            "to": "双江路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "双江路",
-            "to": "双江路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "双江路",
-            "to": "国帆路",
-            "geo_dist_km": 2.943
-          },
-          {
-            "from": "国帆路",
-            "to": "国帆路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "国帆路",
-            "to": "国帆路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "国帆路",
-            "to": "国帆路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "国帆路",
-            "to": "新江湾城",
-            "geo_dist_km": 1.363
-          },
-          {
-            "from": "新江湾城",
-            "to": "新江湾城",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "新江湾城",
-            "to": "新江湾城",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "新江湾城",
-            "to": "新江湾城",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "新江湾城",
-            "to": "殷高东路",
-            "geo_dist_km": 0.748
-          },
-          {
-            "from": "殷高东路",
-            "to": "殷高东路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "殷高东路",
-            "to": "殷高东路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "殷高东路",
-            "to": "殷高东路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "殷高东路",
-            "to": "三门路",
-            "geo_dist_km": 0.962
-          },
-          {
-            "from": "三门路",
-            "to": "三门路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "三门路",
-            "to": "三门路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "三门路",
-            "to": "三门路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "三门路",
-            "to": "江湾体育场",
-            "geo_dist_km": 1.099
-          },
-          {
-            "from": "江湾体育场",
-            "to": "江湾体育场",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "江湾体育场",
-            "to": "江湾体育场",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "江湾体育场",
-            "to": "江湾体育场",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "江湾体育场",
-            "to": "五角场",
-            "geo_dist_km": 0.706
-          },
-          {
-            "from": "五角场",
-            "to": "五角场",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "五角场",
-            "to": "五角场",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "五角场",
-            "to": "五角场",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "五角场",
-            "to": "国权路",
-            "geo_dist_km": 1.069
-          },
-          {
-            "from": "国权路",
-            "to": "国权路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "国权路",
-            "to": "国权路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "国权路",
-            "to": "国权路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "国权路",
-            "to": "同济大学",
-            "geo_dist_km": 0.872
-          },
-          {
-            "from": "同济大学",
-            "to": "同济大学",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "同济大学",
-            "to": "同济大学",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "同济大学",
-            "to": "同济大学",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "同济大学",
-            "to": "四平路",
-            "geo_dist_km": 0.925
-          },
-          {
-            "from": "四平路",
-            "to": "四平路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "四平路",
-            "to": "四平路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "四平路",
-            "to": "四平路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "四平路",
-            "to": "邮电新村",
-            "geo_dist_km": 0.994
-          },
-          {
-            "from": "邮电新村",
-            "to": "邮电新村",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "邮电新村",
-            "to": "邮电新村",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "邮电新村",
-            "to": "邮电新村",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "邮电新村",
-            "to": "海伦路",
-            "geo_dist_km": 1.144
-          },
-          {
-            "from": "海伦路",
-            "to": "海伦路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "海伦路",
-            "to": "海伦路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "海伦路",
-            "to": "海伦路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "海伦路",
-            "to": "四川北路",
-            "geo_dist_km": 0.914
-          },
-          {
-            "from": "四川北路",
-            "to": "四川北路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "四川北路",
-            "to": "四川北路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "四川北路",
-            "to": "四川北路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "四川北路",
-            "to": "天潼路",
-            "geo_dist_km": 0.931
-          },
-          {
-            "from": "天潼路",
-            "to": "天潼路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "天潼路",
-            "to": "天潼路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "天潼路",
-            "to": "天潼路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "天潼路",
-            "to": "南京东路",
-            "geo_dist_km": 0.672
-          },
-          {
-            "from": "南京东路",
-            "to": "南京东路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "南京东路",
-            "to": "南京东路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "南京东路",
-            "to": "南京东路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "南京东路",
-            "to": "豫园",
-            "geo_dist_km": 1.154
-          },
-          {
-            "from": "豫园",
-            "to": "豫园",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "豫园",
-            "to": "豫园",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "豫园",
-            "to": "豫园",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "豫园",
-            "to": "老西门",
-            "geo_dist_km": 1.058
-          },
-          {
-            "from": "老西门",
-            "to": "老西门",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "老西门",
-            "to": "老西门",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "老西门",
-            "to": "老西门",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "老西门",
-            "to": "一大会址·新天地",
-            "geo_dist_km": 0.87
-          },
-          {
-            "from": "一大会址·新天地",
-            "to": "一大会址·新天地",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "一大会址·新天地",
-            "to": "一大会址·新天地",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "一大会址·新天地",
-            "to": "一大会址·新天地",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "一大会址·新天地",
-            "to": "陕西南路",
-            "geo_dist_km": 1.569
-          },
-          {
-            "from": "陕西南路",
-            "to": "陕西南路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "陕西南路",
-            "to": "陕西南路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "陕西南路",
-            "to": "陕西南路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "陕西南路",
-            "to": "上海图书馆",
-            "geo_dist_km": 1.584
-          },
-          {
-            "from": "上海图书馆",
-            "to": "上海图书馆",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "上海图书馆",
-            "to": "上海图书馆",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "上海图书馆",
-            "to": "上海图书馆",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "上海图书馆",
-            "to": "交通大学",
-            "geo_dist_km": 1.077
-          },
-          {
-            "from": "交通大学",
-            "to": "交通大学",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "交通大学",
-            "to": "交通大学",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "交通大学",
-            "to": "交通大学",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "交通大学",
-            "to": "虹桥路",
-            "geo_dist_km": 1.469
-          },
-          {
-            "from": "虹桥路",
-            "to": "虹桥路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "虹桥路",
-            "to": "虹桥路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "虹桥路",
-            "to": "虹桥路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "虹桥路",
-            "to": "宋园路",
-            "geo_dist_km": 0.838
-          },
-          {
-            "from": "宋园路",
-            "to": "宋园路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "宋园路",
-            "to": "宋园路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "宋园路",
-            "to": "宋园路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "宋园路",
-            "to": "伊犁路",
-            "geo_dist_km": 0.82
-          },
-          {
-            "from": "伊犁路",
-            "to": "伊犁路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "伊犁路",
-            "to": "伊犁路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "伊犁路",
-            "to": "伊犁路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "伊犁路",
-            "to": "水城路",
-            "geo_dist_km": 1.109
-          },
-          {
-            "from": "水城路",
-            "to": "水城路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "水城路",
-            "to": "水城路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "水城路",
-            "to": "水城路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "水城路",
-            "to": "龙溪路",
-            "geo_dist_km": 1.293
-          },
-          {
-            "from": "龙溪路",
-            "to": "龙溪路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "龙溪路",
-            "to": "龙溪路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "龙溪路",
-            "to": "龙溪路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "龙溪路",
-            "to": "龙柏新村",
-            "geo_dist_km": 2.15
-          },
-          {
-            "from": "龙柏新村",
-            "to": "上海动物园",
-            "geo_dist_km": 1.503
-          },
-          {
-            "from": "上海动物园",
-            "to": "龙柏新村",
-            "geo_dist_km": 1.503
-          },
-          {
-            "from": "龙柏新村",
-            "to": "上海动物园",
-            "geo_dist_km": 1.503
-          },
-          {
-            "from": "上海动物园",
-            "to": "紫藤路",
-            "geo_dist_km": 2.309
-          },
-          {
-            "from": "紫藤路",
-            "to": "虹桥1号航站楼",
-            "geo_dist_km": 2.928
-          },
-          {
-            "from": "虹桥1号航站楼",
-            "to": "紫藤路",
-            "geo_dist_km": 2.928
-          },
-          {
-            "from": "紫藤路",
-            "to": "虹桥1号航站楼",
-            "geo_dist_km": 2.928
-          },
-          {
-            "from": "虹桥1号航站楼",
-            "to": "航中路",
-            "geo_dist_km": 2.983
-          },
-          {
-            "from": "航中路",
-            "to": "虹桥2号航站楼",
-            "geo_dist_km": 4.333
-          },
-          {
-            "from": "虹桥2号航站楼",
-            "to": "航中路",
-            "geo_dist_km": 4.333
-          },
-          {
-            "from": "航中路",
-            "to": "虹桥2号航站楼",
-            "geo_dist_km": 4.333
-          },
-          {
-            "from": "虹桥2号航站楼",
-            "to": "虹桥火车站",
-            "geo_dist_km": 0.522
-          },
-          {
-            "from": "虹桥火车站",
-            "to": "虹桥火车站",
-            "geo_dist_km": 0.0
           }
         ]
       }
@@ -8183,548 +7383,8 @@
   {
     "city": "广州",
     "city_code": "guangzhou",
-    "line_count": 21,
+    "line_count": 23,
     "lines": [
-      {
-        "line_name": "3号线",
-        "station_count": 70,
-        "total_geo_dist_km": 1497.08,
-        "topo_dist": 69,
-        "avg_segment_km": 21.697,
-        "distortion_rate": 21.697,
-        "segments": [
-          {
-            "from": "海傍",
-            "to": "机场北",
-            "geo_dist_km": 53.605
-          },
-          {
-            "from": "机场北",
-            "to": "海傍",
-            "geo_dist_km": 53.605
-          },
-          {
-            "from": "海傍",
-            "to": "机场北",
-            "geo_dist_km": 53.605
-          },
-          {
-            "from": "机场北",
-            "to": "海涌路",
-            "geo_dist_km": 52.786
-          },
-          {
-            "from": "海涌路",
-            "to": "机场南",
-            "geo_dist_km": 51.885
-          },
-          {
-            "from": "机场南",
-            "to": "海涌路",
-            "geo_dist_km": 51.885
-          },
-          {
-            "from": "海涌路",
-            "to": "机场南",
-            "geo_dist_km": 51.885
-          },
-          {
-            "from": "机场南",
-            "to": "石碁南",
-            "geo_dist_km": 51.776
-          },
-          {
-            "from": "石碁南",
-            "to": "高增",
-            "geo_dist_km": 48.667
-          },
-          {
-            "from": "高增",
-            "to": "石碁南",
-            "geo_dist_km": 48.667
-          },
-          {
-            "from": "石碁南",
-            "to": "高增",
-            "geo_dist_km": 48.667
-          },
-          {
-            "from": "高增",
-            "to": "傍江",
-            "geo_dist_km": 47.963
-          },
-          {
-            "from": "傍江",
-            "to": "人和",
-            "geo_dist_km": 45.803
-          },
-          {
-            "from": "人和",
-            "to": "傍江",
-            "geo_dist_km": 45.803
-          },
-          {
-            "from": "傍江",
-            "to": "人和",
-            "geo_dist_km": 45.803
-          },
-          {
-            "from": "人和",
-            "to": "番禺广场",
-            "geo_dist_km": 45.385
-          },
-          {
-            "from": "番禺广场",
-            "to": "龙归",
-            "geo_dist_km": 40.226
-          },
-          {
-            "from": "龙归",
-            "to": "番禺广场",
-            "geo_dist_km": 40.226
-          },
-          {
-            "from": "番禺广场",
-            "to": "龙归",
-            "geo_dist_km": 40.226
-          },
-          {
-            "from": "龙归",
-            "to": "市桥",
-            "geo_dist_km": 38.205
-          },
-          {
-            "from": "市桥",
-            "to": "嘉禾望岗",
-            "geo_dist_km": 32.84
-          },
-          {
-            "from": "嘉禾望岗",
-            "to": "市桥",
-            "geo_dist_km": 32.84
-          },
-          {
-            "from": "市桥",
-            "to": "嘉禾望岗",
-            "geo_dist_km": 32.84
-          },
-          {
-            "from": "嘉禾望岗",
-            "to": "汉溪长隆",
-            "geo_dist_km": 27.52
-          },
-          {
-            "from": "汉溪长隆",
-            "to": "白云大道北",
-            "geo_dist_km": 25.716
-          },
-          {
-            "from": "白云大道北",
-            "to": "汉溪长隆",
-            "geo_dist_km": 25.716
-          },
-          {
-            "from": "汉溪长隆",
-            "to": "白云大道北",
-            "geo_dist_km": 25.716
-          },
-          {
-            "from": "白云大道北",
-            "to": "大石",
-            "geo_dist_km": 22.862
-          },
-          {
-            "from": "大石",
-            "to": "永泰",
-            "geo_dist_km": 22.531
-          },
-          {
-            "from": "永泰",
-            "to": "大石",
-            "geo_dist_km": 22.531
-          },
-          {
-            "from": "大石",
-            "to": "永泰",
-            "geo_dist_km": 22.531
-          },
-          {
-            "from": "永泰",
-            "to": "厦滘",
-            "geo_dist_km": 20.279
-          },
-          {
-            "from": "厦滘",
-            "to": "同和",
-            "geo_dist_km": 17.695
-          },
-          {
-            "from": "同和",
-            "to": "厦滘",
-            "geo_dist_km": 17.695
-          },
-          {
-            "from": "厦滘",
-            "to": "同和",
-            "geo_dist_km": 17.695
-          },
-          {
-            "from": "同和",
-            "to": "沥滘",
-            "geo_dist_km": 15.835
-          },
-          {
-            "from": "沥滘",
-            "to": "京溪南方医院",
-            "geo_dist_km": 14.52
-          },
-          {
-            "from": "京溪南方医院",
-            "to": "沥滘",
-            "geo_dist_km": 14.52
-          },
-          {
-            "from": "沥滘",
-            "to": "京溪南方医院",
-            "geo_dist_km": 14.52
-          },
-          {
-            "from": "京溪南方医院",
-            "to": "大塘",
-            "geo_dist_km": 11.934
-          },
-          {
-            "from": "大塘",
-            "to": "梅花园",
-            "geo_dist_km": 10.8
-          },
-          {
-            "from": "梅花园",
-            "to": "大塘",
-            "geo_dist_km": 10.8
-          },
-          {
-            "from": "大塘",
-            "to": "梅花园",
-            "geo_dist_km": 10.8
-          },
-          {
-            "from": "梅花园",
-            "to": "客村",
-            "geo_dist_km": 8.773
-          },
-          {
-            "from": "客村",
-            "to": "燕塘",
-            "geo_dist_km": 7.156
-          },
-          {
-            "from": "燕塘",
-            "to": "客村",
-            "geo_dist_km": 7.156
-          },
-          {
-            "from": "客村",
-            "to": "燕塘",
-            "geo_dist_km": 7.156
-          },
-          {
-            "from": "燕塘",
-            "to": "广州塔",
-            "geo_dist_km": 5.991
-          },
-          {
-            "from": "广州塔",
-            "to": "广州东站",
-            "geo_dist_km": 4.96
-          },
-          {
-            "from": "广州东站",
-            "to": "广州塔",
-            "geo_dist_km": 4.96
-          },
-          {
-            "from": "广州塔",
-            "to": "广州东站",
-            "geo_dist_km": 4.96
-          },
-          {
-            "from": "广州东站",
-            "to": "珠江新城",
-            "geo_dist_km": 3.542
-          },
-          {
-            "from": "珠江新城",
-            "to": "林和西",
-            "geo_dist_km": 2.461
-          },
-          {
-            "from": "林和西",
-            "to": "珠江新城",
-            "geo_dist_km": 2.461
-          },
-          {
-            "from": "珠江新城",
-            "to": "林和西",
-            "geo_dist_km": 2.461
-          },
-          {
-            "from": "林和西",
-            "to": "体育西路",
-            "geo_dist_km": 1.163
-          },
-          {
-            "from": "体育西路",
-            "to": "体育西路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "体育西路",
-            "to": "体育西路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "体育西路",
-            "to": "体育西路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "体育西路",
-            "to": "石牌桥",
-            "geo_dist_km": 1.109
-          },
-          {
-            "from": "石牌桥",
-            "to": "石牌桥",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "石牌桥",
-            "to": "岗顶",
-            "geo_dist_km": 0.789
-          },
-          {
-            "from": "岗顶",
-            "to": "岗顶",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "岗顶",
-            "to": "华师",
-            "geo_dist_km": 0.84
-          },
-          {
-            "from": "华师",
-            "to": "华师",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "华师",
-            "to": "五山",
-            "geo_dist_km": 1.544
-          },
-          {
-            "from": "五山",
-            "to": "五山",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "五山",
-            "to": "天河客运站",
-            "geo_dist_km": 2.191
-          },
-          {
-            "from": "天河客运站",
-            "to": "天河客运站",
-            "geo_dist_km": 0.0
-          }
-        ]
-      },
-      {
-        "line_name": "12号线",
-        "station_count": 36,
-        "total_geo_dist_km": 562.99,
-        "topo_dist": 35,
-        "avg_segment_km": 16.085,
-        "distortion_rate": 16.085,
-        "segments": [
-          {
-            "from": "浔峰岗",
-            "to": "二沙岛",
-            "geo_dist_km": 12.051
-          },
-          {
-            "from": "二沙岛",
-            "to": "浔峰岗",
-            "geo_dist_km": 12.051
-          },
-          {
-            "from": "浔峰岗",
-            "to": "二沙岛",
-            "geo_dist_km": 12.051
-          },
-          {
-            "from": "二沙岛",
-            "to": "浔峰岗北",
-            "geo_dist_km": 12.128
-          },
-          {
-            "from": "浔峰岗北",
-            "to": "赤岗塔",
-            "geo_dist_km": 14.361
-          },
-          {
-            "from": "赤岗塔",
-            "to": "浔峰岗北",
-            "geo_dist_km": 14.361
-          },
-          {
-            "from": "浔峰岗北",
-            "to": "赤岗塔",
-            "geo_dist_km": 14.361
-          },
-          {
-            "from": "赤岗塔",
-            "to": "西洲",
-            "geo_dist_km": 13.777
-          },
-          {
-            "from": "西洲",
-            "to": "赤岗",
-            "geo_dist_km": 14.957
-          },
-          {
-            "from": "赤岗",
-            "to": "西洲",
-            "geo_dist_km": 14.957
-          },
-          {
-            "from": "西洲",
-            "to": "赤岗",
-            "geo_dist_km": 14.957
-          },
-          {
-            "from": "赤岗",
-            "to": "聚龙",
-            "geo_dist_km": 13.59
-          },
-          {
-            "from": "聚龙",
-            "to": "赤沙北",
-            "geo_dist_km": 14.983
-          },
-          {
-            "from": "赤沙北",
-            "to": "聚龙",
-            "geo_dist_km": 14.983
-          },
-          {
-            "from": "聚龙",
-            "to": "赤沙北",
-            "geo_dist_km": 14.983
-          },
-          {
-            "from": "赤沙北",
-            "to": "广州白云站",
-            "geo_dist_km": 15.118
-          },
-          {
-            "from": "广州白云站",
-            "to": "赤沙",
-            "geo_dist_km": 16.731
-          },
-          {
-            "from": "赤沙",
-            "to": "广州白云站",
-            "geo_dist_km": 16.731
-          },
-          {
-            "from": "广州白云站",
-            "to": "赤沙",
-            "geo_dist_km": 16.731
-          },
-          {
-            "from": "赤沙",
-            "to": "棠涌",
-            "geo_dist_km": 16.666
-          },
-          {
-            "from": "棠涌",
-            "to": "北山",
-            "geo_dist_km": 17.458
-          },
-          {
-            "from": "北山",
-            "to": "棠涌",
-            "geo_dist_km": 17.458
-          },
-          {
-            "from": "棠涌",
-            "to": "北山",
-            "geo_dist_km": 17.458
-          },
-          {
-            "from": "北山",
-            "to": "新市墟",
-            "geo_dist_km": 16.55
-          },
-          {
-            "from": "新市墟",
-            "to": "官洲",
-            "geo_dist_km": 18.13
-          },
-          {
-            "from": "官洲",
-            "to": "新市墟",
-            "geo_dist_km": 18.13
-          },
-          {
-            "from": "新市墟",
-            "to": "官洲",
-            "geo_dist_km": 18.13
-          },
-          {
-            "from": "官洲",
-            "to": "白云文化广场",
-            "geo_dist_km": 17.055
-          },
-          {
-            "from": "白云文化广场",
-            "to": "大学城北",
-            "geo_dist_km": 18.472
-          },
-          {
-            "from": "大学城北",
-            "to": "白云文化广场",
-            "geo_dist_km": 18.472
-          },
-          {
-            "from": "白云文化广场",
-            "to": "大学城北",
-            "geo_dist_km": 18.472
-          },
-          {
-            "from": "大学城北",
-            "to": "广州体育馆",
-            "geo_dist_km": 17.517
-          },
-          {
-            "from": "广州体育馆",
-            "to": "大学城南",
-            "geo_dist_km": 19.718
-          },
-          {
-            "from": "大学城南",
-            "to": "广州体育馆",
-            "geo_dist_km": 19.718
-          },
-          {
-            "from": "广州体育馆",
-            "to": "大学城南",
-            "geo_dist_km": 19.718
-          }
-        ]
-      },
       {
         "line_name": "18号线",
         "station_count": 8,
@@ -9226,6 +7886,86 @@
         ]
       },
       {
+        "line_name": "3号线(2号线)",
+        "station_count": 15,
+        "total_geo_dist_km": 31.59,
+        "topo_dist": 14,
+        "avg_segment_km": 2.256,
+        "distortion_rate": 2.256,
+        "segments": [
+          {
+            "from": "机场北",
+            "to": "机场南",
+            "geo_dist_km": 1.036
+          },
+          {
+            "from": "机场南",
+            "to": "高增",
+            "geo_dist_km": 3.559
+          },
+          {
+            "from": "高增",
+            "to": "人和",
+            "geo_dist_km": 2.218
+          },
+          {
+            "from": "人和",
+            "to": "龙归",
+            "geo_dist_km": 5.193
+          },
+          {
+            "from": "龙归",
+            "to": "嘉禾望岗",
+            "geo_dist_km": 5.823
+          },
+          {
+            "from": "嘉禾望岗",
+            "to": "白云大道北",
+            "geo_dist_km": 1.899
+          },
+          {
+            "from": "白云大道北",
+            "to": "永泰",
+            "geo_dist_km": 0.93
+          },
+          {
+            "from": "永泰",
+            "to": "同和",
+            "geo_dist_km": 3.26
+          },
+          {
+            "from": "同和",
+            "to": "京溪南方医院",
+            "geo_dist_km": 1.316
+          },
+          {
+            "from": "京溪南方医院",
+            "to": "梅花园",
+            "geo_dist_km": 1.269
+          },
+          {
+            "from": "梅花园",
+            "to": "燕塘",
+            "geo_dist_km": 1.785
+          },
+          {
+            "from": "燕塘",
+            "to": "广州东站",
+            "geo_dist_km": 1.054
+          },
+          {
+            "from": "广州东站",
+            "to": "林和西",
+            "geo_dist_km": 1.082
+          },
+          {
+            "from": "林和西",
+            "to": "体育西路",
+            "geo_dist_km": 1.163
+          }
+        ]
+      },
+      {
         "line_name": "14号线支线(知识城线)",
         "station_count": 10,
         "total_geo_dist_km": 19.79,
@@ -9277,6 +8017,111 @@
             "from": "镇龙北",
             "to": "镇龙",
             "geo_dist_km": 1.734
+          }
+        ]
+      },
+      {
+        "line_name": "3号线",
+        "station_count": 20,
+        "total_geo_dist_km": 40.04,
+        "topo_dist": 19,
+        "avg_segment_km": 2.107,
+        "distortion_rate": 2.107,
+        "segments": [
+          {
+            "from": "海傍",
+            "to": "海涌路",
+            "geo_dist_km": 1.825
+          },
+          {
+            "from": "海涌路",
+            "to": "石碁南",
+            "geo_dist_km": 1.879
+          },
+          {
+            "from": "石碁南",
+            "to": "傍江",
+            "geo_dist_km": 3.101
+          },
+          {
+            "from": "傍江",
+            "to": "番禺广场",
+            "geo_dist_km": 2.461
+          },
+          {
+            "from": "番禺广场",
+            "to": "市桥",
+            "geo_dist_km": 2.918
+          },
+          {
+            "from": "市桥",
+            "to": "汉溪长隆",
+            "geo_dist_km": 5.789
+          },
+          {
+            "from": "汉溪长隆",
+            "to": "大石",
+            "geo_dist_km": 2.899
+          },
+          {
+            "from": "大石",
+            "to": "厦滘",
+            "geo_dist_km": 2.253
+          },
+          {
+            "from": "厦滘",
+            "to": "沥滘",
+            "geo_dist_km": 1.874
+          },
+          {
+            "from": "沥滘",
+            "to": "大塘",
+            "geo_dist_km": 2.589
+          },
+          {
+            "from": "大塘",
+            "to": "客村",
+            "geo_dist_km": 2.031
+          },
+          {
+            "from": "客村",
+            "to": "广州塔",
+            "geo_dist_km": 1.188
+          },
+          {
+            "from": "广州塔",
+            "to": "珠江新城",
+            "geo_dist_km": 1.451
+          },
+          {
+            "from": "珠江新城",
+            "to": "体育西路",
+            "geo_dist_km": 1.309
+          },
+          {
+            "from": "体育西路",
+            "to": "石牌桥",
+            "geo_dist_km": 1.109
+          },
+          {
+            "from": "石牌桥",
+            "to": "岗顶",
+            "geo_dist_km": 0.789
+          },
+          {
+            "from": "岗顶",
+            "to": "华师",
+            "geo_dist_km": 0.84
+          },
+          {
+            "from": "华师",
+            "to": "五山",
+            "geo_dist_km": 1.544
+          },
+          {
+            "from": "五山",
+            "to": "天河客运站",
+            "geo_dist_km": 2.191
           }
         ]
       },
@@ -9567,6 +8412,56 @@
             "from": "花都汽车城",
             "to": "飞鹅岭",
             "geo_dist_km": 2.58
+          }
+        ]
+      },
+      {
+        "line_name": "12号线(2号线)",
+        "station_count": 9,
+        "total_geo_dist_km": 13.5,
+        "topo_dist": 8,
+        "avg_segment_km": 1.688,
+        "distortion_rate": 1.688,
+        "segments": [
+          {
+            "from": "二沙岛",
+            "to": "赤岗塔",
+            "geo_dist_km": 2.284
+          },
+          {
+            "from": "赤岗塔",
+            "to": "赤岗",
+            "geo_dist_km": 1.196
+          },
+          {
+            "from": "赤岗",
+            "to": "赤沙北",
+            "geo_dist_km": 1.436
+          },
+          {
+            "from": "赤沙北",
+            "to": "赤沙",
+            "geo_dist_km": 1.808
+          },
+          {
+            "from": "赤沙",
+            "to": "北山",
+            "geo_dist_km": 1.206
+          },
+          {
+            "from": "北山",
+            "to": "官洲",
+            "geo_dist_km": 1.949
+          },
+          {
+            "from": "官洲",
+            "to": "大学城北",
+            "geo_dist_km": 1.418
+          },
+          {
+            "from": "大学城北",
+            "to": "大学城南",
+            "geo_dist_km": 2.206
           }
         ]
       },
@@ -10201,6 +9096,56 @@
         ]
       },
       {
+        "line_name": "12号线",
+        "station_count": 9,
+        "total_geo_dist_km": 10.48,
+        "topo_dist": 8,
+        "avg_segment_km": 1.31,
+        "distortion_rate": 1.31,
+        "segments": [
+          {
+            "from": "浔峰岗",
+            "to": "浔峰岗北",
+            "geo_dist_km": 1.096
+          },
+          {
+            "from": "浔峰岗北",
+            "to": "西洲",
+            "geo_dist_km": 2.183
+          },
+          {
+            "from": "西洲",
+            "to": "聚龙",
+            "geo_dist_km": 1.544
+          },
+          {
+            "from": "聚龙",
+            "to": "广州白云站",
+            "geo_dist_km": 1.427
+          },
+          {
+            "from": "广州白云站",
+            "to": "棠涌",
+            "geo_dist_km": 0.876
+          },
+          {
+            "from": "棠涌",
+            "to": "新市墟",
+            "geo_dist_km": 1.139
+          },
+          {
+            "from": "新市墟",
+            "to": "白云文化广场",
+            "geo_dist_km": 1.184
+          },
+          {
+            "from": "白云文化广场",
+            "to": "广州体育馆",
+            "geo_dist_km": 1.032
+          }
+        ]
+      },
+      {
         "line_name": "6号线",
         "station_count": 32,
         "total_geo_dist_km": 39.49,
@@ -10650,583 +9595,8 @@
   {
     "city": "成都",
     "city_code": "chengdu",
-    "line_count": 17,
+    "line_count": 18,
     "lines": [
-      {
-        "line_name": "1号线",
-        "station_count": 114,
-        "total_geo_dist_km": 1003.79,
-        "topo_dist": 113,
-        "avg_segment_km": 8.883,
-        "distortion_rate": 8.883,
-        "segments": [
-          {
-            "from": "五根松",
-            "to": "科学城",
-            "geo_dist_km": 12.351
-          },
-          {
-            "from": "科学城",
-            "to": "五根松",
-            "geo_dist_km": 12.351
-          },
-          {
-            "from": "五根松",
-            "to": "科学城",
-            "geo_dist_km": 12.351
-          },
-          {
-            "from": "科学城",
-            "to": "广都",
-            "geo_dist_km": 13.293
-          },
-          {
-            "from": "广都",
-            "to": "兴隆湖",
-            "geo_dist_km": 11.737
-          },
-          {
-            "from": "兴隆湖",
-            "to": "广都",
-            "geo_dist_km": 11.737
-          },
-          {
-            "from": "广都",
-            "to": "兴隆湖",
-            "geo_dist_km": 11.737
-          },
-          {
-            "from": "兴隆湖",
-            "to": "四河",
-            "geo_dist_km": 12.35
-          },
-          {
-            "from": "四河",
-            "to": "广州路",
-            "geo_dist_km": 10.82
-          },
-          {
-            "from": "广州路",
-            "to": "四河",
-            "geo_dist_km": 10.82
-          },
-          {
-            "from": "四河",
-            "to": "广州路",
-            "geo_dist_km": 10.82
-          },
-          {
-            "from": "广州路",
-            "to": "华府大道",
-            "geo_dist_km": 11.889
-          },
-          {
-            "from": "华府大道",
-            "to": "西博城",
-            "geo_dist_km": 11.283
-          },
-          {
-            "from": "西博城",
-            "to": "华府大道",
-            "geo_dist_km": 11.283
-          },
-          {
-            "from": "华府大道",
-            "to": "西博城",
-            "geo_dist_km": 11.283
-          },
-          {
-            "from": "西博城",
-            "to": "天府五街",
-            "geo_dist_km": 12.547
-          },
-          {
-            "from": "天府五街",
-            "to": "天府公园",
-            "geo_dist_km": 11.606
-          },
-          {
-            "from": "天府公园",
-            "to": "天府五街",
-            "geo_dist_km": 11.606
-          },
-          {
-            "from": "天府五街",
-            "to": "天府公园",
-            "geo_dist_km": 11.606
-          },
-          {
-            "from": "天府公园",
-            "to": "天府三街",
-            "geo_dist_km": 12.617
-          },
-          {
-            "from": "天府三街",
-            "to": "武汉路",
-            "geo_dist_km": 11.635
-          },
-          {
-            "from": "武汉路",
-            "to": "天府三街",
-            "geo_dist_km": 11.635
-          },
-          {
-            "from": "天府三街",
-            "to": "武汉路",
-            "geo_dist_km": 11.635
-          },
-          {
-            "from": "武汉路",
-            "to": "世纪城",
-            "geo_dist_km": 12.599
-          },
-          {
-            "from": "世纪城",
-            "to": "麓湖",
-            "geo_dist_km": 11.165
-          },
-          {
-            "from": "麓湖",
-            "to": "世纪城",
-            "geo_dist_km": 11.165
-          },
-          {
-            "from": "世纪城",
-            "to": "麓湖",
-            "geo_dist_km": 11.165
-          },
-          {
-            "from": "麓湖",
-            "to": "锦城广场",
-            "geo_dist_km": 12.603
-          },
-          {
-            "from": "锦城广场",
-            "to": "红石公园",
-            "geo_dist_km": 11.522
-          },
-          {
-            "from": "红石公园",
-            "to": "锦城广场",
-            "geo_dist_km": 11.522
-          },
-          {
-            "from": "锦城广场",
-            "to": "红石公园",
-            "geo_dist_km": 11.522
-          },
-          {
-            "from": "红石公园",
-            "to": "孵化园",
-            "geo_dist_km": 12.439
-          },
-          {
-            "from": "孵化园",
-            "to": "广福",
-            "geo_dist_km": 10.817
-          },
-          {
-            "from": "广福",
-            "to": "孵化园",
-            "geo_dist_km": 10.817
-          },
-          {
-            "from": "孵化园",
-            "to": "广福",
-            "geo_dist_km": 10.817
-          },
-          {
-            "from": "广福",
-            "to": "金融城",
-            "geo_dist_km": 11.562
-          },
-          {
-            "from": "金融城",
-            "to": "海昌路",
-            "geo_dist_km": 10.011
-          },
-          {
-            "from": "海昌路",
-            "to": "金融城",
-            "geo_dist_km": 10.011
-          },
-          {
-            "from": "金融城",
-            "to": "海昌路",
-            "geo_dist_km": 10.011
-          },
-          {
-            "from": "海昌路",
-            "to": "高新",
-            "geo_dist_km": 11.321
-          },
-          {
-            "from": "高新",
-            "to": "华阳",
-            "geo_dist_km": 10.161
-          },
-          {
-            "from": "华阳",
-            "to": "高新",
-            "geo_dist_km": 10.161
-          },
-          {
-            "from": "高新",
-            "to": "华阳",
-            "geo_dist_km": 10.161
-          },
-          {
-            "from": "华阳",
-            "to": "火车南站",
-            "geo_dist_km": 11.378
-          },
-          {
-            "from": "火车南站",
-            "to": "四河",
-            "geo_dist_km": 9.936
-          },
-          {
-            "from": "四河",
-            "to": "火车南站",
-            "geo_dist_km": 9.936
-          },
-          {
-            "from": "火车南站",
-            "to": "四河",
-            "geo_dist_km": 9.936
-          },
-          {
-            "from": "四河",
-            "to": "桐梓林",
-            "geo_dist_km": 11.032
-          },
-          {
-            "from": "桐梓林",
-            "to": "华府大道",
-            "geo_dist_km": 9.962
-          },
-          {
-            "from": "华府大道",
-            "to": "桐梓林",
-            "geo_dist_km": 9.962
-          },
-          {
-            "from": "桐梓林",
-            "to": "华府大道",
-            "geo_dist_km": 9.962
-          },
-          {
-            "from": "华府大道",
-            "to": "倪家桥",
-            "geo_dist_km": 11.015
-          },
-          {
-            "from": "倪家桥",
-            "to": "天府五街",
-            "geo_dist_km": 9.751
-          },
-          {
-            "from": "天府五街",
-            "to": "倪家桥",
-            "geo_dist_km": 9.751
-          },
-          {
-            "from": "倪家桥",
-            "to": "天府五街",
-            "geo_dist_km": 9.751
-          },
-          {
-            "from": "天府五街",
-            "to": "省体育馆",
-            "geo_dist_km": 10.707
-          },
-          {
-            "from": "省体育馆",
-            "to": "天府三街",
-            "geo_dist_km": 9.695
-          },
-          {
-            "from": "天府三街",
-            "to": "省体育馆",
-            "geo_dist_km": 9.695
-          },
-          {
-            "from": "省体育馆",
-            "to": "天府三街",
-            "geo_dist_km": 9.695
-          },
-          {
-            "from": "天府三街",
-            "to": "华西坝",
-            "geo_dist_km": 10.747
-          },
-          {
-            "from": "华西坝",
-            "to": "世纪城",
-            "geo_dist_km": 9.783
-          },
-          {
-            "from": "世纪城",
-            "to": "华西坝",
-            "geo_dist_km": 9.783
-          },
-          {
-            "from": "华西坝",
-            "to": "世纪城",
-            "geo_dist_km": 9.783
-          },
-          {
-            "from": "世纪城",
-            "to": "锦江宾馆",
-            "geo_dist_km": 10.587
-          },
-          {
-            "from": "锦江宾馆",
-            "to": "锦城广场",
-            "geo_dist_km": 9.154
-          },
-          {
-            "from": "锦城广场",
-            "to": "锦江宾馆",
-            "geo_dist_km": 9.154
-          },
-          {
-            "from": "锦江宾馆",
-            "to": "锦城广场",
-            "geo_dist_km": 9.154
-          },
-          {
-            "from": "锦城广场",
-            "to": "天府广场",
-            "geo_dist_km": 9.943
-          },
-          {
-            "from": "天府广场",
-            "to": "孵化园",
-            "geo_dist_km": 9.038
-          },
-          {
-            "from": "孵化园",
-            "to": "天府广场",
-            "geo_dist_km": 9.038
-          },
-          {
-            "from": "天府广场",
-            "to": "孵化园",
-            "geo_dist_km": 9.038
-          },
-          {
-            "from": "孵化园",
-            "to": "骡马市",
-            "geo_dist_km": 10.08
-          },
-          {
-            "from": "骡马市",
-            "to": "金融城",
-            "geo_dist_km": 9.334
-          },
-          {
-            "from": "金融城",
-            "to": "骡马市",
-            "geo_dist_km": 9.334
-          },
-          {
-            "from": "骡马市",
-            "to": "金融城",
-            "geo_dist_km": 9.334
-          },
-          {
-            "from": "金融城",
-            "to": "文殊院",
-            "geo_dist_km": 10.01
-          },
-          {
-            "from": "文殊院",
-            "to": "高新",
-            "geo_dist_km": 8.701
-          },
-          {
-            "from": "高新",
-            "to": "文殊院",
-            "geo_dist_km": 8.701
-          },
-          {
-            "from": "文殊院",
-            "to": "高新",
-            "geo_dist_km": 8.701
-          },
-          {
-            "from": "高新",
-            "to": "人民北路",
-            "geo_dist_km": 10.098
-          },
-          {
-            "from": "人民北路",
-            "to": "火车南站",
-            "geo_dist_km": 8.843
-          },
-          {
-            "from": "火车南站",
-            "to": "人民北路",
-            "geo_dist_km": 8.843
-          },
-          {
-            "from": "人民北路",
-            "to": "火车南站",
-            "geo_dist_km": 8.843
-          },
-          {
-            "from": "火车南站",
-            "to": "火车北站",
-            "geo_dist_km": 10.034
-          },
-          {
-            "from": "火车北站",
-            "to": "桐梓林",
-            "geo_dist_km": 8.943
-          },
-          {
-            "from": "桐梓林",
-            "to": "火车北站",
-            "geo_dist_km": 8.943
-          },
-          {
-            "from": "火车北站",
-            "to": "桐梓林",
-            "geo_dist_km": 8.943
-          },
-          {
-            "from": "桐梓林",
-            "to": "升仙湖",
-            "geo_dist_km": 10.054
-          },
-          {
-            "from": "升仙湖",
-            "to": "倪家桥",
-            "geo_dist_km": 9.02
-          },
-          {
-            "from": "倪家桥",
-            "to": "升仙湖",
-            "geo_dist_km": 9.02
-          },
-          {
-            "from": "升仙湖",
-            "to": "倪家桥",
-            "geo_dist_km": 9.02
-          },
-          {
-            "from": "倪家桥",
-            "to": "韦家碾",
-            "geo_dist_km": 10.502
-          },
-          {
-            "from": "韦家碾",
-            "to": "省体育馆",
-            "geo_dist_km": 9.57
-          },
-          {
-            "from": "省体育馆",
-            "to": "韦家碾",
-            "geo_dist_km": 9.57
-          },
-          {
-            "from": "韦家碾",
-            "to": "省体育馆",
-            "geo_dist_km": 9.57
-          },
-          {
-            "from": "省体育馆",
-            "to": "华西坝",
-            "geo_dist_km": 1.052
-          },
-          {
-            "from": "华西坝",
-            "to": "华西坝",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "华西坝",
-            "to": "锦江宾馆",
-            "geo_dist_km": 0.804
-          },
-          {
-            "from": "锦江宾馆",
-            "to": "锦江宾馆",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "锦江宾馆",
-            "to": "天府广场",
-            "geo_dist_km": 0.789
-          },
-          {
-            "from": "天府广场",
-            "to": "天府广场",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "天府广场",
-            "to": "骡马市",
-            "geo_dist_km": 1.043
-          },
-          {
-            "from": "骡马市",
-            "to": "骡马市",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "骡马市",
-            "to": "文殊院",
-            "geo_dist_km": 0.708
-          },
-          {
-            "from": "文殊院",
-            "to": "文殊院",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "文殊院",
-            "to": "人民北路",
-            "geo_dist_km": 1.449
-          },
-          {
-            "from": "人民北路",
-            "to": "人民北路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "人民北路",
-            "to": "火车北站",
-            "geo_dist_km": 1.192
-          },
-          {
-            "from": "火车北站",
-            "to": "火车北站",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "火车北站",
-            "to": "升仙湖",
-            "geo_dist_km": 1.355
-          },
-          {
-            "from": "升仙湖",
-            "to": "升仙湖",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "升仙湖",
-            "to": "韦家碾",
-            "geo_dist_km": 1.483
-          },
-          {
-            "from": "韦家碾",
-            "to": "韦家碾",
-            "geo_dist_km": 0.0
-          }
-        ]
-      },
       {
         "line_name": "S3(资阳)线",
         "station_count": 7,
@@ -13123,6 +11493,176 @@
         ]
       },
       {
+        "line_name": "1号线(2号线)",
+        "station_count": 33,
+        "total_geo_dist_km": 37.22,
+        "topo_dist": 32,
+        "avg_segment_km": 1.163,
+        "distortion_rate": 1.163,
+        "segments": [
+          {
+            "from": "科学城",
+            "to": "兴隆湖",
+            "geo_dist_km": 1.6
+          },
+          {
+            "from": "兴隆湖",
+            "to": "广州路",
+            "geo_dist_km": 1.539
+          },
+          {
+            "from": "广州路",
+            "to": "西博城",
+            "geo_dist_km": 0.653
+          },
+          {
+            "from": "西博城",
+            "to": "天府公园",
+            "geo_dist_km": 1.012
+          },
+          {
+            "from": "天府公园",
+            "to": "武汉路",
+            "geo_dist_km": 1.067
+          },
+          {
+            "from": "武汉路",
+            "to": "麓湖",
+            "geo_dist_km": 1.436
+          },
+          {
+            "from": "麓湖",
+            "to": "红石公园",
+            "geo_dist_km": 1.082
+          },
+          {
+            "from": "红石公园",
+            "to": "广福",
+            "geo_dist_km": 1.644
+          },
+          {
+            "from": "广福",
+            "to": "海昌路",
+            "geo_dist_km": 1.581
+          },
+          {
+            "from": "海昌路",
+            "to": "华阳",
+            "geo_dist_km": 1.16
+          },
+          {
+            "from": "华阳",
+            "to": "四河",
+            "geo_dist_km": 1.442
+          },
+          {
+            "from": "四河",
+            "to": "华府大道",
+            "geo_dist_km": 1.069
+          },
+          {
+            "from": "华府大道",
+            "to": "天府五街",
+            "geo_dist_km": 1.264
+          },
+          {
+            "from": "天府五街",
+            "to": "天府三街",
+            "geo_dist_km": 1.012
+          },
+          {
+            "from": "天府三街",
+            "to": "世纪城",
+            "geo_dist_km": 0.964
+          },
+          {
+            "from": "世纪城",
+            "to": "锦城广场",
+            "geo_dist_km": 1.447
+          },
+          {
+            "from": "锦城广场",
+            "to": "孵化园",
+            "geo_dist_km": 0.931
+          },
+          {
+            "from": "孵化园",
+            "to": "金融城",
+            "geo_dist_km": 0.746
+          },
+          {
+            "from": "金融城",
+            "to": "高新",
+            "geo_dist_km": 1.311
+          },
+          {
+            "from": "高新",
+            "to": "火车南站",
+            "geo_dist_km": 1.279
+          },
+          {
+            "from": "火车南站",
+            "to": "桐梓林",
+            "geo_dist_km": 1.096
+          },
+          {
+            "from": "桐梓林",
+            "to": "倪家桥",
+            "geo_dist_km": 1.052
+          },
+          {
+            "from": "倪家桥",
+            "to": "省体育馆",
+            "geo_dist_km": 0.955
+          },
+          {
+            "from": "省体育馆",
+            "to": "华西坝",
+            "geo_dist_km": 1.052
+          },
+          {
+            "from": "华西坝",
+            "to": "锦江宾馆",
+            "geo_dist_km": 0.804
+          },
+          {
+            "from": "锦江宾馆",
+            "to": "天府广场",
+            "geo_dist_km": 0.789
+          },
+          {
+            "from": "天府广场",
+            "to": "骡马市",
+            "geo_dist_km": 1.043
+          },
+          {
+            "from": "骡马市",
+            "to": "文殊院",
+            "geo_dist_km": 0.708
+          },
+          {
+            "from": "文殊院",
+            "to": "人民北路",
+            "geo_dist_km": 1.449
+          },
+          {
+            "from": "人民北路",
+            "to": "火车北站",
+            "geo_dist_km": 1.192
+          },
+          {
+            "from": "火车北站",
+            "to": "升仙湖",
+            "geo_dist_km": 1.355
+          },
+          {
+            "from": "升仙湖",
+            "to": "韦家碾",
+            "geo_dist_km": 1.483
+          }
+        ]
+      },
+      {
         "line_name": "27号线",
         "station_count": 22,
         "total_geo_dist_km": 23.54,
@@ -13401,639 +11941,139 @@
             "geo_dist_km": 1.308
           }
         ]
+      },
+      {
+        "line_name": "1号线",
+        "station_count": 24,
+        "total_geo_dist_km": 24.92,
+        "topo_dist": 23,
+        "avg_segment_km": 1.083,
+        "distortion_rate": 1.083,
+        "segments": [
+          {
+            "from": "五根松",
+            "to": "广都",
+            "geo_dist_km": 1.11
+          },
+          {
+            "from": "广都",
+            "to": "四河",
+            "geo_dist_km": 0.803
+          },
+          {
+            "from": "四河",
+            "to": "华府大道",
+            "geo_dist_km": 1.069
+          },
+          {
+            "from": "华府大道",
+            "to": "天府五街",
+            "geo_dist_km": 1.264
+          },
+          {
+            "from": "天府五街",
+            "to": "天府三街",
+            "geo_dist_km": 1.012
+          },
+          {
+            "from": "天府三街",
+            "to": "世纪城",
+            "geo_dist_km": 0.964
+          },
+          {
+            "from": "世纪城",
+            "to": "锦城广场",
+            "geo_dist_km": 1.447
+          },
+          {
+            "from": "锦城广场",
+            "to": "孵化园",
+            "geo_dist_km": 0.931
+          },
+          {
+            "from": "孵化园",
+            "to": "金融城",
+            "geo_dist_km": 0.746
+          },
+          {
+            "from": "金融城",
+            "to": "高新",
+            "geo_dist_km": 1.311
+          },
+          {
+            "from": "高新",
+            "to": "火车南站",
+            "geo_dist_km": 1.279
+          },
+          {
+            "from": "火车南站",
+            "to": "桐梓林",
+            "geo_dist_km": 1.096
+          },
+          {
+            "from": "桐梓林",
+            "to": "倪家桥",
+            "geo_dist_km": 1.052
+          },
+          {
+            "from": "倪家桥",
+            "to": "省体育馆",
+            "geo_dist_km": 0.955
+          },
+          {
+            "from": "省体育馆",
+            "to": "华西坝",
+            "geo_dist_km": 1.052
+          },
+          {
+            "from": "华西坝",
+            "to": "锦江宾馆",
+            "geo_dist_km": 0.804
+          },
+          {
+            "from": "锦江宾馆",
+            "to": "天府广场",
+            "geo_dist_km": 0.789
+          },
+          {
+            "from": "天府广场",
+            "to": "骡马市",
+            "geo_dist_km": 1.043
+          },
+          {
+            "from": "骡马市",
+            "to": "文殊院",
+            "geo_dist_km": 0.708
+          },
+          {
+            "from": "文殊院",
+            "to": "人民北路",
+            "geo_dist_km": 1.449
+          },
+          {
+            "from": "人民北路",
+            "to": "火车北站",
+            "geo_dist_km": 1.192
+          },
+          {
+            "from": "火车北站",
+            "to": "升仙湖",
+            "geo_dist_km": 1.355
+          },
+          {
+            "from": "升仙湖",
+            "to": "韦家碾",
+            "geo_dist_km": 1.483
+          }
+        ]
       }
     ]
   },
   {
     "city": "杭州",
     "city_code": "hangzhou",
-    "line_count": 14,
+    "line_count": 16,
     "lines": [
-      {
-        "line_name": "3号线",
-        "station_count": 124,
-        "total_geo_dist_km": 1535.92,
-        "topo_dist": 123,
-        "avg_segment_km": 12.487,
-        "distortion_rate": 12.487,
-        "segments": [
-          {
-            "from": "吴山前村",
-            "to": "星桥",
-            "geo_dist_km": 28.54
-          },
-          {
-            "from": "星桥",
-            "to": "吴山前村",
-            "geo_dist_km": 28.54
-          },
-          {
-            "from": "吴山前村",
-            "to": "星桥",
-            "geo_dist_km": 28.54
-          },
-          {
-            "from": "星桥",
-            "to": "汤家村",
-            "geo_dist_km": 28.587
-          },
-          {
-            "from": "汤家村",
-            "to": "黄鹤山",
-            "geo_dist_km": 26.734
-          },
-          {
-            "from": "黄鹤山",
-            "to": "汤家村",
-            "geo_dist_km": 26.734
-          },
-          {
-            "from": "汤家村",
-            "to": "黄鹤山",
-            "geo_dist_km": 26.734
-          },
-          {
-            "from": "黄鹤山",
-            "to": "火车西站",
-            "geo_dist_km": 26.599
-          },
-          {
-            "from": "火车西站",
-            "to": "华鹤街",
-            "geo_dist_km": 25.424
-          },
-          {
-            "from": "华鹤街",
-            "to": "火车西站",
-            "geo_dist_km": 25.424
-          },
-          {
-            "from": "火车西站",
-            "to": "华鹤街",
-            "geo_dist_km": 25.424
-          },
-          {
-            "from": "华鹤街",
-            "to": "龙舟北路",
-            "geo_dist_km": 26.072
-          },
-          {
-            "from": "龙舟北路",
-            "to": "丁桥",
-            "geo_dist_km": 25.259
-          },
-          {
-            "from": "丁桥",
-            "to": "龙舟北路",
-            "geo_dist_km": 25.259
-          },
-          {
-            "from": "龙舟北路",
-            "to": "丁桥",
-            "geo_dist_km": 25.259
-          },
-          {
-            "from": "丁桥",
-            "to": "文一西路",
-            "geo_dist_km": 25.98
-          },
-          {
-            "from": "文一西路",
-            "to": "桃花湖公园",
-            "geo_dist_km": 24.617
-          },
-          {
-            "from": "桃花湖公园",
-            "to": "文一西路",
-            "geo_dist_km": 24.617
-          },
-          {
-            "from": "文一西路",
-            "to": "桃花湖公园",
-            "geo_dist_km": 24.617
-          },
-          {
-            "from": "桃花湖公园",
-            "to": "绿汀路",
-            "geo_dist_km": 24.238
-          },
-          {
-            "from": "绿汀路",
-            "to": "同协路",
-            "geo_dist_km": 23.088
-          },
-          {
-            "from": "同协路",
-            "to": "绿汀路",
-            "geo_dist_km": 23.088
-          },
-          {
-            "from": "绿汀路",
-            "to": "同协路",
-            "geo_dist_km": 23.088
-          },
-          {
-            "from": "同协路",
-            "to": "全丰",
-            "geo_dist_km": 22.367
-          },
-          {
-            "from": "全丰",
-            "to": "华丰路",
-            "geo_dist_km": 21.504
-          },
-          {
-            "from": "华丰路",
-            "to": "全丰",
-            "geo_dist_km": 21.504
-          },
-          {
-            "from": "全丰",
-            "to": "华丰路",
-            "geo_dist_km": 21.504
-          },
-          {
-            "from": "华丰路",
-            "to": "高教路",
-            "geo_dist_km": 20.789
-          },
-          {
-            "from": "高教路",
-            "to": "汽轮广场",
-            "geo_dist_km": 19.177
-          },
-          {
-            "from": "汽轮广场",
-            "to": "高教路",
-            "geo_dist_km": 19.177
-          },
-          {
-            "from": "高教路",
-            "to": "汽轮广场",
-            "geo_dist_km": 19.177
-          },
-          {
-            "from": "汽轮广场",
-            "to": "联胜路",
-            "geo_dist_km": 18.052
-          },
-          {
-            "from": "联胜路",
-            "to": "新天地街",
-            "geo_dist_km": 16.522
-          },
-          {
-            "from": "新天地街",
-            "to": "联胜路",
-            "geo_dist_km": 16.522
-          },
-          {
-            "from": "联胜路",
-            "to": "新天地街",
-            "geo_dist_km": 16.522
-          },
-          {
-            "from": "新天地街",
-            "to": "洪园",
-            "geo_dist_km": 14.819
-          },
-          {
-            "from": "洪园",
-            "to": "善贤",
-            "geo_dist_km": 13.089
-          },
-          {
-            "from": "善贤",
-            "to": "洪园",
-            "geo_dist_km": 13.089
-          },
-          {
-            "from": "洪园",
-            "to": "善贤",
-            "geo_dist_km": 13.089
-          },
-          {
-            "from": "善贤",
-            "to": "西溪湿地南",
-            "geo_dist_km": 11.839
-          },
-          {
-            "from": "西溪湿地南",
-            "to": "大关",
-            "geo_dist_km": 10.314
-          },
-          {
-            "from": "大关",
-            "to": "西溪湿地南",
-            "geo_dist_km": 10.314
-          },
-          {
-            "from": "西溪湿地南",
-            "to": "大关",
-            "geo_dist_km": 10.314
-          },
-          {
-            "from": "大关",
-            "to": "花坞",
-            "geo_dist_km": 8.703
-          },
-          {
-            "from": "花坞",
-            "to": "香积寺",
-            "geo_dist_km": 8.18
-          },
-          {
-            "from": "香积寺",
-            "to": "花坞",
-            "geo_dist_km": 8.18
-          },
-          {
-            "from": "花坞",
-            "to": "香积寺",
-            "geo_dist_km": 8.18
-          },
-          {
-            "from": "香积寺",
-            "to": "东岳",
-            "geo_dist_km": 7.075
-          },
-          {
-            "from": "东岳",
-            "to": "潮王路",
-            "geo_dist_km": 7.351
-          },
-          {
-            "from": "潮王路",
-            "to": "东岳",
-            "geo_dist_km": 7.351
-          },
-          {
-            "from": "东岳",
-            "to": "潮王路",
-            "geo_dist_km": 7.351
-          },
-          {
-            "from": "潮王路",
-            "to": "古墩路",
-            "geo_dist_km": 6.121
-          },
-          {
-            "from": "古墩路",
-            "to": "西湖文化广场",
-            "geo_dist_km": 6.315
-          },
-          {
-            "from": "西湖文化广场",
-            "to": "古墩路",
-            "geo_dist_km": 6.315
-          },
-          {
-            "from": "古墩路",
-            "to": "西湖文化广场",
-            "geo_dist_km": 6.315
-          },
-          {
-            "from": "西湖文化广场",
-            "to": "古荡新村",
-            "geo_dist_km": 5.337
-          },
-          {
-            "from": "古荡新村",
-            "to": "武林广场",
-            "geo_dist_km": 5.107
-          },
-          {
-            "from": "武林广场",
-            "to": "古荡新村",
-            "geo_dist_km": 5.107
-          },
-          {
-            "from": "古荡新村",
-            "to": "武林广场",
-            "geo_dist_km": 5.107
-          },
-          {
-            "from": "武林广场",
-            "to": "古荡",
-            "geo_dist_km": 4.024
-          },
-          {
-            "from": "古荡",
-            "to": "武林门",
-            "geo_dist_km": 3.163
-          },
-          {
-            "from": "武林门",
-            "to": "古荡",
-            "geo_dist_km": 3.163
-          },
-          {
-            "from": "古荡",
-            "to": "武林门",
-            "geo_dist_km": 3.163
-          },
-          {
-            "from": "武林门",
-            "to": "黄龙体育中心",
-            "geo_dist_km": 2.451
-          },
-          {
-            "from": "黄龙体育中心",
-            "to": "黄龙洞",
-            "geo_dist_km": 1.06
-          },
-          {
-            "from": "黄龙洞",
-            "to": "黄龙体育中心",
-            "geo_dist_km": 1.06
-          },
-          {
-            "from": "黄龙体育中心",
-            "to": "黄龙洞",
-            "geo_dist_km": 1.06
-          },
-          {
-            "from": "黄龙洞",
-            "to": "黄龙洞",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "黄龙洞",
-            "to": "黄龙体育中心",
-            "geo_dist_km": 1.06
-          },
-          {
-            "from": "黄龙体育中心",
-            "to": "黄龙洞",
-            "geo_dist_km": 1.06
-          },
-          {
-            "from": "黄龙洞",
-            "to": "黄龙体育中心",
-            "geo_dist_km": 1.06
-          },
-          {
-            "from": "黄龙体育中心",
-            "to": "武林门",
-            "geo_dist_km": 2.451
-          },
-          {
-            "from": "武林门",
-            "to": "古荡",
-            "geo_dist_km": 3.163
-          },
-          {
-            "from": "古荡",
-            "to": "武林门",
-            "geo_dist_km": 3.163
-          },
-          {
-            "from": "武林门",
-            "to": "古荡",
-            "geo_dist_km": 3.163
-          },
-          {
-            "from": "古荡",
-            "to": "武林广场",
-            "geo_dist_km": 4.024
-          },
-          {
-            "from": "武林广场",
-            "to": "古荡新村",
-            "geo_dist_km": 5.107
-          },
-          {
-            "from": "古荡新村",
-            "to": "武林广场",
-            "geo_dist_km": 5.107
-          },
-          {
-            "from": "武林广场",
-            "to": "古荡新村",
-            "geo_dist_km": 5.107
-          },
-          {
-            "from": "古荡新村",
-            "to": "西湖文化广场",
-            "geo_dist_km": 5.337
-          },
-          {
-            "from": "西湖文化广场",
-            "to": "古墩路",
-            "geo_dist_km": 6.315
-          },
-          {
-            "from": "古墩路",
-            "to": "西湖文化广场",
-            "geo_dist_km": 6.315
-          },
-          {
-            "from": "西湖文化广场",
-            "to": "古墩路",
-            "geo_dist_km": 6.315
-          },
-          {
-            "from": "古墩路",
-            "to": "潮王路",
-            "geo_dist_km": 6.121
-          },
-          {
-            "from": "潮王路",
-            "to": "东岳",
-            "geo_dist_km": 7.351
-          },
-          {
-            "from": "东岳",
-            "to": "潮王路",
-            "geo_dist_km": 7.351
-          },
-          {
-            "from": "潮王路",
-            "to": "东岳",
-            "geo_dist_km": 7.351
-          },
-          {
-            "from": "东岳",
-            "to": "香积寺",
-            "geo_dist_km": 7.075
-          },
-          {
-            "from": "香积寺",
-            "to": "花坞",
-            "geo_dist_km": 8.18
-          },
-          {
-            "from": "花坞",
-            "to": "香积寺",
-            "geo_dist_km": 8.18
-          },
-          {
-            "from": "香积寺",
-            "to": "花坞",
-            "geo_dist_km": 8.18
-          },
-          {
-            "from": "花坞",
-            "to": "大关",
-            "geo_dist_km": 8.703
-          },
-          {
-            "from": "大关",
-            "to": "西溪湿地南",
-            "geo_dist_km": 10.314
-          },
-          {
-            "from": "西溪湿地南",
-            "to": "大关",
-            "geo_dist_km": 10.314
-          },
-          {
-            "from": "大关",
-            "to": "西溪湿地南",
-            "geo_dist_km": 10.314
-          },
-          {
-            "from": "西溪湿地南",
-            "to": "善贤",
-            "geo_dist_km": 11.839
-          },
-          {
-            "from": "善贤",
-            "to": "留下",
-            "geo_dist_km": 13.449
-          },
-          {
-            "from": "留下",
-            "to": "善贤",
-            "geo_dist_km": 13.449
-          },
-          {
-            "from": "善贤",
-            "to": "留下",
-            "geo_dist_km": 13.449
-          },
-          {
-            "from": "留下",
-            "to": "新天地街",
-            "geo_dist_km": 15.14
-          },
-          {
-            "from": "新天地街",
-            "to": "屏峰",
-            "geo_dist_km": 17.499
-          },
-          {
-            "from": "屏峰",
-            "to": "新天地街",
-            "geo_dist_km": 17.499
-          },
-          {
-            "from": "新天地街",
-            "to": "屏峰",
-            "geo_dist_km": 17.499
-          },
-          {
-            "from": "屏峰",
-            "to": "汽轮广场",
-            "geo_dist_km": 19.118
-          },
-          {
-            "from": "汽轮广场",
-            "to": "小和山",
-            "geo_dist_km": 21.097
-          },
-          {
-            "from": "小和山",
-            "to": "汽轮广场",
-            "geo_dist_km": 21.097
-          },
-          {
-            "from": "汽轮广场",
-            "to": "小和山",
-            "geo_dist_km": 21.097
-          },
-          {
-            "from": "小和山",
-            "to": "华丰路",
-            "geo_dist_km": 22.65
-          },
-          {
-            "from": "华丰路",
-            "to": "石马",
-            "geo_dist_km": 23.766
-          },
-          {
-            "from": "石马",
-            "to": "华丰路",
-            "geo_dist_km": 23.766
-          },
-          {
-            "from": "华丰路",
-            "to": "石马",
-            "geo_dist_km": 23.766
-          },
-          {
-            "from": "石马",
-            "to": "同协路",
-            "geo_dist_km": 24.628
-          },
-          {
-            "from": "同协路",
-            "to": "同协路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "同协路",
-            "to": "桃花湖公园",
-            "geo_dist_km": 1.2
-          },
-          {
-            "from": "桃花湖公园",
-            "to": "桃花湖公园",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "桃花湖公园",
-            "to": "丁桥",
-            "geo_dist_km": 1.363
-          },
-          {
-            "from": "丁桥",
-            "to": "丁桥",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "丁桥",
-            "to": "华鹤街",
-            "geo_dist_km": 1.653
-          },
-          {
-            "from": "华鹤街",
-            "to": "华鹤街",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "华鹤街",
-            "to": "黄鹤山",
-            "geo_dist_km": 1.439
-          },
-          {
-            "from": "黄鹤山",
-            "to": "黄鹤山",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "黄鹤山",
-            "to": "星桥",
-            "geo_dist_km": 1.885
-          },
-          {
-            "from": "星桥",
-            "to": "星桥",
-            "geo_dist_km": 0.0
-          }
-        ]
-      },
       {
         "line_name": "7号线",
         "station_count": 24,
@@ -14160,6 +12200,136 @@
         ]
       },
       {
+        "line_name": "6号线(2号线)",
+        "station_count": 25,
+        "total_geo_dist_km": 105.14,
+        "topo_dist": 24,
+        "avg_segment_km": 4.381,
+        "distortion_rate": 4.381,
+        "segments": [
+          {
+            "from": "枸桔弄",
+            "to": "火车东站",
+            "geo_dist_km": 1.279
+          },
+          {
+            "from": "火车东站",
+            "to": "元宝塘",
+            "geo_dist_km": 1.082
+          },
+          {
+            "from": "元宝塘",
+            "to": "昙花庵路",
+            "geo_dist_km": 0.874
+          },
+          {
+            "from": "昙花庵路",
+            "to": "三堡",
+            "geo_dist_km": 1.172
+          },
+          {
+            "from": "三堡",
+            "to": "亚运村",
+            "geo_dist_km": 2.125
+          },
+          {
+            "from": "亚运村",
+            "to": "丰北",
+            "geo_dist_km": 0.892
+          },
+          {
+            "from": "丰北",
+            "to": "钱江世纪城",
+            "geo_dist_km": 1.209
+          },
+          {
+            "from": "钱江世纪城",
+            "to": "博览中心",
+            "geo_dist_km": 1.168
+          },
+          {
+            "from": "博览中心",
+            "to": "奥体中心",
+            "geo_dist_km": 37.565
+          },
+          {
+            "from": "奥体中心",
+            "to": "星民",
+            "geo_dist_km": 37.57
+          },
+          {
+            "from": "星民",
+            "to": "江陵路",
+            "geo_dist_km": 0.84
+          },
+          {
+            "from": "江陵路",
+            "to": "江汉路",
+            "geo_dist_km": 1.313
+          },
+          {
+            "from": "江汉路",
+            "to": "长河",
+            "geo_dist_km": 1.226
+          },
+          {
+            "from": "长河",
+            "to": "建业路",
+            "geo_dist_km": 1.643
+          },
+          {
+            "from": "建业路",
+            "to": "诚业路",
+            "geo_dist_km": 0.937
+          },
+          {
+            "from": "诚业路",
+            "to": "伟业路",
+            "geo_dist_km": 1.159
+          },
+          {
+            "from": "伟业路",
+            "to": "中医药大学",
+            "geo_dist_km": 1.416
+          },
+          {
+            "from": "中医药大学",
+            "to": "西浦路",
+            "geo_dist_km": 1.157
+          },
+          {
+            "from": "西浦路",
+            "to": "之江文化中心",
+            "geo_dist_km": 3.115
+          },
+          {
+            "from": "之江文化中心",
+            "to": "枫桦西路",
+            "geo_dist_km": 0.937
+          },
+          {
+            "from": "枫桦西路",
+            "to": "美院象山",
+            "geo_dist_km": 1.711
+          },
+          {
+            "from": "美院象山",
+            "to": "霞鸣街",
+            "geo_dist_km": 1.181
+          },
+          {
+            "from": "霞鸣街",
+            "to": "科海路",
+            "geo_dist_km": 2.022
+          },
+          {
+            "from": "科海路",
+            "to": "双浦",
+            "geo_dist_km": 1.541
+          }
+        ]
+      },
+      {
         "line_name": "杭海城际",
         "station_count": 12,
         "total_geo_dist_km": 43.97,
@@ -14221,6 +12391,176 @@
             "from": "海昌路",
             "to": "浙大国际校区",
             "geo_dist_km": 2.375
+          }
+        ]
+      },
+      {
+        "line_name": "6号线",
+        "station_count": 33,
+        "total_geo_dist_km": 122.58,
+        "topo_dist": 32,
+        "avg_segment_km": 3.831,
+        "distortion_rate": 3.831,
+        "segments": [
+          {
+            "from": "枸桔弄",
+            "to": "火车东站",
+            "geo_dist_km": 1.279
+          },
+          {
+            "from": "火车东站",
+            "to": "元宝塘",
+            "geo_dist_km": 1.082
+          },
+          {
+            "from": "元宝塘",
+            "to": "昙花庵路",
+            "geo_dist_km": 0.874
+          },
+          {
+            "from": "昙花庵路",
+            "to": "三堡",
+            "geo_dist_km": 1.172
+          },
+          {
+            "from": "三堡",
+            "to": "亚运村",
+            "geo_dist_km": 2.125
+          },
+          {
+            "from": "亚运村",
+            "to": "丰北",
+            "geo_dist_km": 0.892
+          },
+          {
+            "from": "丰北",
+            "to": "钱江世纪城",
+            "geo_dist_km": 1.209
+          },
+          {
+            "from": "钱江世纪城",
+            "to": "博览中心",
+            "geo_dist_km": 1.168
+          },
+          {
+            "from": "博览中心",
+            "to": "奥体中心",
+            "geo_dist_km": 37.565
+          },
+          {
+            "from": "奥体中心",
+            "to": "星民",
+            "geo_dist_km": 37.57
+          },
+          {
+            "from": "星民",
+            "to": "江陵路",
+            "geo_dist_km": 0.84
+          },
+          {
+            "from": "江陵路",
+            "to": "江汉路",
+            "geo_dist_km": 1.313
+          },
+          {
+            "from": "江汉路",
+            "to": "长河",
+            "geo_dist_km": 1.226
+          },
+          {
+            "from": "长河",
+            "to": "建业路",
+            "geo_dist_km": 1.643
+          },
+          {
+            "from": "建业路",
+            "to": "诚业路",
+            "geo_dist_km": 0.937
+          },
+          {
+            "from": "诚业路",
+            "to": "伟业路",
+            "geo_dist_km": 1.159
+          },
+          {
+            "from": "伟业路",
+            "to": "中医药大学",
+            "geo_dist_km": 1.416
+          },
+          {
+            "from": "中医药大学",
+            "to": "西浦路",
+            "geo_dist_km": 1.157
+          },
+          {
+            "from": "西浦路",
+            "to": "之江文化中心",
+            "geo_dist_km": 3.115
+          },
+          {
+            "from": "之江文化中心",
+            "to": "枫桦西路",
+            "geo_dist_km": 0.937
+          },
+          {
+            "from": "枫桦西路",
+            "to": "美院象山",
+            "geo_dist_km": 1.711
+          },
+          {
+            "from": "美院象山",
+            "to": "音乐学院",
+            "geo_dist_km": 2.277
+          },
+          {
+            "from": "音乐学院",
+            "to": "中村",
+            "geo_dist_km": 1.848
+          },
+          {
+            "from": "中村",
+            "to": "野生动物园东",
+            "geo_dist_km": 3.572
+          },
+          {
+            "from": "野生动物园东",
+            "to": "银湖",
+            "geo_dist_km": 1.486
+          },
+          {
+            "from": "银湖",
+            "to": "虎啸杏",
+            "geo_dist_km": 1.943
+          },
+          {
+            "from": "虎啸杏",
+            "to": "受降",
+            "geo_dist_km": 1.395
+          },
+          {
+            "from": "受降",
+            "to": "富阳客运中心",
+            "geo_dist_km": 2.607
+          },
+          {
+            "from": "富阳客运中心",
+            "to": "高桥",
+            "geo_dist_km": 1.884
+          },
+          {
+            "from": "高桥",
+            "to": "阳陂湖",
+            "geo_dist_km": 1.464
+          },
+          {
+            "from": "阳陂湖",
+            "to": "公望街",
+            "geo_dist_km": 1.809
+          },
+          {
+            "from": "公望街",
+            "to": "桂花西路",
+            "geo_dist_km": 1.904
           }
         ]
       },
@@ -14575,591 +12915,6 @@
         ]
       },
       {
-        "line_name": "6号线",
-        "station_count": 116,
-        "total_geo_dist_km": 182.55,
-        "topo_dist": 115,
-        "avg_segment_km": 1.587,
-        "distortion_rate": 1.587,
-        "segments": [
-          {
-            "from": "枸桔弄",
-            "to": "枸桔弄",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "枸桔弄",
-            "to": "枸桔弄",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "枸桔弄",
-            "to": "枸桔弄",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "枸桔弄",
-            "to": "火车东站",
-            "geo_dist_km": 1.279
-          },
-          {
-            "from": "火车东站",
-            "to": "火车东站",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "火车东站",
-            "to": "火车东站",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "火车东站",
-            "to": "火车东站",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "火车东站",
-            "to": "元宝塘",
-            "geo_dist_km": 1.082
-          },
-          {
-            "from": "元宝塘",
-            "to": "元宝塘",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "元宝塘",
-            "to": "元宝塘",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "元宝塘",
-            "to": "元宝塘",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "元宝塘",
-            "to": "昙花庵路",
-            "geo_dist_km": 0.874
-          },
-          {
-            "from": "昙花庵路",
-            "to": "昙花庵路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "昙花庵路",
-            "to": "昙花庵路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "昙花庵路",
-            "to": "昙花庵路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "昙花庵路",
-            "to": "三堡",
-            "geo_dist_km": 1.172
-          },
-          {
-            "from": "三堡",
-            "to": "三堡",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "三堡",
-            "to": "三堡",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "三堡",
-            "to": "三堡",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "三堡",
-            "to": "亚运村",
-            "geo_dist_km": 2.125
-          },
-          {
-            "from": "亚运村",
-            "to": "亚运村",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "亚运村",
-            "to": "亚运村",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "亚运村",
-            "to": "亚运村",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "亚运村",
-            "to": "丰北",
-            "geo_dist_km": 0.892
-          },
-          {
-            "from": "丰北",
-            "to": "丰北",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "丰北",
-            "to": "丰北",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "丰北",
-            "to": "丰北",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "丰北",
-            "to": "钱江世纪城",
-            "geo_dist_km": 1.209
-          },
-          {
-            "from": "钱江世纪城",
-            "to": "钱江世纪城",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "钱江世纪城",
-            "to": "钱江世纪城",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "钱江世纪城",
-            "to": "钱江世纪城",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "钱江世纪城",
-            "to": "博览中心",
-            "geo_dist_km": 1.168
-          },
-          {
-            "from": "博览中心",
-            "to": "博览中心",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "博览中心",
-            "to": "博览中心",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "博览中心",
-            "to": "博览中心",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "博览中心",
-            "to": "奥体中心",
-            "geo_dist_km": 37.565
-          },
-          {
-            "from": "奥体中心",
-            "to": "奥体中心",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "奥体中心",
-            "to": "奥体中心",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "奥体中心",
-            "to": "奥体中心",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "奥体中心",
-            "to": "星民",
-            "geo_dist_km": 37.57
-          },
-          {
-            "from": "星民",
-            "to": "星民",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "星民",
-            "to": "星民",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "星民",
-            "to": "星民",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "星民",
-            "to": "江陵路",
-            "geo_dist_km": 0.84
-          },
-          {
-            "from": "江陵路",
-            "to": "江陵路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "江陵路",
-            "to": "江陵路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "江陵路",
-            "to": "江陵路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "江陵路",
-            "to": "江汉路",
-            "geo_dist_km": 1.313
-          },
-          {
-            "from": "江汉路",
-            "to": "江汉路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "江汉路",
-            "to": "江汉路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "江汉路",
-            "to": "江汉路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "江汉路",
-            "to": "长河",
-            "geo_dist_km": 1.226
-          },
-          {
-            "from": "长河",
-            "to": "长河",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "长河",
-            "to": "长河",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "长河",
-            "to": "长河",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "长河",
-            "to": "建业路",
-            "geo_dist_km": 1.643
-          },
-          {
-            "from": "建业路",
-            "to": "建业路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "建业路",
-            "to": "建业路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "建业路",
-            "to": "建业路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "建业路",
-            "to": "诚业路",
-            "geo_dist_km": 0.937
-          },
-          {
-            "from": "诚业路",
-            "to": "诚业路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "诚业路",
-            "to": "诚业路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "诚业路",
-            "to": "诚业路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "诚业路",
-            "to": "伟业路",
-            "geo_dist_km": 1.159
-          },
-          {
-            "from": "伟业路",
-            "to": "伟业路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "伟业路",
-            "to": "伟业路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "伟业路",
-            "to": "伟业路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "伟业路",
-            "to": "中医药大学",
-            "geo_dist_km": 1.416
-          },
-          {
-            "from": "中医药大学",
-            "to": "中医药大学",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "中医药大学",
-            "to": "中医药大学",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "中医药大学",
-            "to": "中医药大学",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "中医药大学",
-            "to": "西浦路",
-            "geo_dist_km": 1.157
-          },
-          {
-            "from": "西浦路",
-            "to": "西浦路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "西浦路",
-            "to": "西浦路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "西浦路",
-            "to": "西浦路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "西浦路",
-            "to": "之江文化中心",
-            "geo_dist_km": 3.115
-          },
-          {
-            "from": "之江文化中心",
-            "to": "之江文化中心",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "之江文化中心",
-            "to": "之江文化中心",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "之江文化中心",
-            "to": "之江文化中心",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "之江文化中心",
-            "to": "枫桦西路",
-            "geo_dist_km": 0.937
-          },
-          {
-            "from": "枫桦西路",
-            "to": "枫桦西路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "枫桦西路",
-            "to": "枫桦西路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "枫桦西路",
-            "to": "枫桦西路",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "枫桦西路",
-            "to": "美院象山",
-            "geo_dist_km": 1.711
-          },
-          {
-            "from": "美院象山",
-            "to": "美院象山",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "美院象山",
-            "to": "美院象山",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "美院象山",
-            "to": "美院象山",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "美院象山",
-            "to": "音乐学院",
-            "geo_dist_km": 2.277
-          },
-          {
-            "from": "音乐学院",
-            "to": "霞鸣街",
-            "geo_dist_km": 1.542
-          },
-          {
-            "from": "霞鸣街",
-            "to": "音乐学院",
-            "geo_dist_km": 1.542
-          },
-          {
-            "from": "音乐学院",
-            "to": "霞鸣街",
-            "geo_dist_km": 1.542
-          },
-          {
-            "from": "霞鸣街",
-            "to": "中村",
-            "geo_dist_km": 3.337
-          },
-          {
-            "from": "中村",
-            "to": "科海路",
-            "geo_dist_km": 5.04
-          },
-          {
-            "from": "科海路",
-            "to": "中村",
-            "geo_dist_km": 5.04
-          },
-          {
-            "from": "中村",
-            "to": "科海路",
-            "geo_dist_km": 5.04
-          },
-          {
-            "from": "科海路",
-            "to": "野生动物园东",
-            "geo_dist_km": 8.432
-          },
-          {
-            "from": "野生动物园东",
-            "to": "双浦",
-            "geo_dist_km": 8.612
-          },
-          {
-            "from": "双浦",
-            "to": "野生动物园东",
-            "geo_dist_km": 8.612
-          },
-          {
-            "from": "野生动物园东",
-            "to": "双浦",
-            "geo_dist_km": 8.612
-          },
-          {
-            "from": "双浦",
-            "to": "银湖",
-            "geo_dist_km": 9.524
-          },
-          {
-            "from": "银湖",
-            "to": "银湖",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "银湖",
-            "to": "虎啸杏",
-            "geo_dist_km": 1.943
-          },
-          {
-            "from": "虎啸杏",
-            "to": "虎啸杏",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "虎啸杏",
-            "to": "受降",
-            "geo_dist_km": 1.395
-          },
-          {
-            "from": "受降",
-            "to": "受降",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "受降",
-            "to": "富阳客运中心",
-            "geo_dist_km": 2.607
-          },
-          {
-            "from": "富阳客运中心",
-            "to": "富阳客运中心",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "富阳客运中心",
-            "to": "高桥",
-            "geo_dist_km": 1.884
-          },
-          {
-            "from": "高桥",
-            "to": "高桥",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "高桥",
-            "to": "阳陂湖",
-            "geo_dist_km": 1.464
-          },
-          {
-            "from": "阳陂湖",
-            "to": "阳陂湖",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "阳陂湖",
-            "to": "公望街",
-            "geo_dist_km": 1.809
-          },
-          {
-            "from": "公望街",
-            "to": "公望街",
-            "geo_dist_km": 0.0
-          },
-          {
-            "from": "公望街",
-            "to": "桂花西路",
-            "geo_dist_km": 1.904
-          },
-          {
-            "from": "桂花西路",
-            "to": "桂花西路",
-            "geo_dist_km": 0.0
-          }
-        ]
-      },
-      {
         "line_name": "1号线",
         "station_count": 33,
         "total_geo_dist_km": 49.32,
@@ -15440,6 +13195,151 @@
         ]
       },
       {
+        "line_name": "3号线(2号线)",
+        "station_count": 28,
+        "total_geo_dist_km": 37.43,
+        "topo_dist": 27,
+        "avg_segment_km": 1.386,
+        "distortion_rate": 1.386,
+        "segments": [
+          {
+            "from": "星桥",
+            "to": "黄鹤山",
+            "geo_dist_km": 1.885
+          },
+          {
+            "from": "黄鹤山",
+            "to": "华鹤街",
+            "geo_dist_km": 1.439
+          },
+          {
+            "from": "华鹤街",
+            "to": "丁桥",
+            "geo_dist_km": 1.653
+          },
+          {
+            "from": "丁桥",
+            "to": "桃花湖公园",
+            "geo_dist_km": 1.363
+          },
+          {
+            "from": "桃花湖公园",
+            "to": "同协路",
+            "geo_dist_km": 1.2
+          },
+          {
+            "from": "同协路",
+            "to": "华丰路",
+            "geo_dist_km": 0.865
+          },
+          {
+            "from": "华丰路",
+            "to": "汽轮广场",
+            "geo_dist_km": 1.645
+          },
+          {
+            "from": "汽轮广场",
+            "to": "新天地街",
+            "geo_dist_km": 1.742
+          },
+          {
+            "from": "新天地街",
+            "to": "善贤",
+            "geo_dist_km": 1.863
+          },
+          {
+            "from": "善贤",
+            "to": "大关",
+            "geo_dist_km": 1.541
+          },
+          {
+            "from": "大关",
+            "to": "香积寺",
+            "geo_dist_km": 0.873
+          },
+          {
+            "from": "香积寺",
+            "to": "潮王路",
+            "geo_dist_km": 1.441
+          },
+          {
+            "from": "潮王路",
+            "to": "西湖文化广场",
+            "geo_dist_km": 1.362
+          },
+          {
+            "from": "西湖文化广场",
+            "to": "武林广场",
+            "geo_dist_km": 0.812
+          },
+          {
+            "from": "武林广场",
+            "to": "武林门",
+            "geo_dist_km": 0.911
+          },
+          {
+            "from": "武林门",
+            "to": "黄龙洞",
+            "geo_dist_km": 1.51
+          },
+          {
+            "from": "黄龙洞",
+            "to": "黄龙体育中心",
+            "geo_dist_km": 1.06
+          },
+          {
+            "from": "黄龙体育中心",
+            "to": "古荡",
+            "geo_dist_km": 0.773
+          },
+          {
+            "from": "古荡",
+            "to": "古荡新村",
+            "geo_dist_km": 1.085
+          },
+          {
+            "from": "古荡新村",
+            "to": "古墩路",
+            "geo_dist_km": 1.016
+          },
+          {
+            "from": "古墩路",
+            "to": "东岳",
+            "geo_dist_km": 1.247
+          },
+          {
+            "from": "东岳",
+            "to": "花坞",
+            "geo_dist_km": 1.24
+          },
+          {
+            "from": "花坞",
+            "to": "西溪湿地南",
+            "geo_dist_km": 1.627
+          },
+          {
+            "from": "西溪湿地南",
+            "to": "留下",
+            "geo_dist_km": 1.701
+          },
+          {
+            "from": "留下",
+            "to": "屏峰",
+            "geo_dist_km": 2.471
+          },
+          {
+            "from": "屏峰",
+            "to": "小和山",
+            "geo_dist_km": 1.981
+          },
+          {
+            "from": "小和山",
+            "to": "石马",
+            "geo_dist_km": 1.127
+          }
+        ]
+      },
+      {
         "line_name": "5号线",
         "station_count": 40,
         "total_geo_dist_km": 53.51,
@@ -15641,6 +13541,181 @@
             "from": "双桥",
             "to": "姑娘桥",
             "geo_dist_km": 2.095
+          }
+        ]
+      },
+      {
+        "line_name": "3号线",
+        "station_count": 34,
+        "total_geo_dist_km": 43.98,
+        "topo_dist": 33,
+        "avg_segment_km": 1.333,
+        "distortion_rate": 1.333,
+        "segments": [
+          {
+            "from": "吴山前村",
+            "to": "汤家村",
+            "geo_dist_km": 0.674
+          },
+          {
+            "from": "汤家村",
+            "to": "火车西站",
+            "geo_dist_km": 0.954
+          },
+          {
+            "from": "火车西站",
+            "to": "龙舟北路",
+            "geo_dist_km": 1.137
+          },
+          {
+            "from": "龙舟北路",
+            "to": "文一西路",
+            "geo_dist_km": 1.471
+          },
+          {
+            "from": "文一西路",
+            "to": "绿汀路",
+            "geo_dist_km": 1.982
+          },
+          {
+            "from": "绿汀路",
+            "to": "全丰",
+            "geo_dist_km": 2.135
+          },
+          {
+            "from": "全丰",
+            "to": "高教路",
+            "geo_dist_km": 1.171
+          },
+          {
+            "from": "高教路",
+            "to": "联胜路",
+            "geo_dist_km": 1.264
+          },
+          {
+            "from": "联胜路",
+            "to": "洪园",
+            "geo_dist_km": 1.78
+          },
+          {
+            "from": "洪园",
+            "to": "西溪湿地南",
+            "geo_dist_km": 1.259
+          },
+          {
+            "from": "西溪湿地南",
+            "to": "花坞",
+            "geo_dist_km": 1.627
+          },
+          {
+            "from": "花坞",
+            "to": "东岳",
+            "geo_dist_km": 1.24
+          },
+          {
+            "from": "东岳",
+            "to": "古墩路",
+            "geo_dist_km": 1.247
+          },
+          {
+            "from": "古墩路",
+            "to": "古荡新村",
+            "geo_dist_km": 1.016
+          },
+          {
+            "from": "古荡新村",
+            "to": "古荡",
+            "geo_dist_km": 1.085
+          },
+          {
+            "from": "古荡",
+            "to": "黄龙体育中心",
+            "geo_dist_km": 0.773
+          },
+          {
+            "from": "黄龙体育中心",
+            "to": "黄龙洞",
+            "geo_dist_km": 1.06
+          },
+          {
+            "from": "黄龙洞",
+            "to": "武林门",
+            "geo_dist_km": 1.51
+          },
+          {
+            "from": "武林门",
+            "to": "武林广场",
+            "geo_dist_km": 0.911
+          },
+          {
+            "from": "武林广场",
+            "to": "西湖文化广场",
+            "geo_dist_km": 0.812
+          },
+          {
+            "from": "西湖文化广场",
+            "to": "潮王路",
+            "geo_dist_km": 1.362
+          },
+          {
+            "from": "潮王路",
+            "to": "香积寺",
+            "geo_dist_km": 1.441
+          },
+          {
+            "from": "香积寺",
+            "to": "大关",
+            "geo_dist_km": 0.873
+          },
+          {
+            "from": "大关",
+            "to": "善贤",
+            "geo_dist_km": 1.541
+          },
+          {
+            "from": "善贤",
+            "to": "新天地街",
+            "geo_dist_km": 1.863
+          },
+          {
+            "from": "新天地街",
+            "to": "汽轮广场",
+            "geo_dist_km": 1.742
+          },
+          {
+            "from": "汽轮广场",
+            "to": "华丰路",
+            "geo_dist_km": 1.645
+          },
+          {
+            "from": "华丰路",
+            "to": "同协路",
+            "geo_dist_km": 0.865
+          },
+          {
+            "from": "同协路",
+            "to": "桃花湖公园",
+            "geo_dist_km": 1.2
+          },
+          {
+            "from": "桃花湖公园",
+            "to": "丁桥",
+            "geo_dist_km": 1.363
+          },
+          {
+            "from": "丁桥",
+            "to": "华鹤街",
+            "geo_dist_km": 1.653
+          },
+          {
+            "from": "华鹤街",
+            "to": "黄鹤山",
+            "geo_dist_km": 1.439
+          },
+          {
+            "from": "黄鹤山",
+            "to": "星桥",
+            "geo_dist_km": 1.885
           }
         ]
       },

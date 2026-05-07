@@ -26,7 +26,7 @@
       "station_count": 11
     },
     {
-      "line_name": "5号线",
+      "line_name": "5号线(2号线)",
       "line_color": "96499A",
       "station_count": 15
     },
@@ -56,7 +56,7 @@
       "station_count": 33
     },
     {
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "line_color": "C6AFD4",
       "station_count": 34
     },
@@ -66,7 +66,7 @@
       "station_count": 33
     },
     {
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "line_color": "871C2A",
       "station_count": 37
     },
@@ -132,7 +132,8 @@
       "is_transfer": true,
       "transfer_lines": [
         "1号线",
-        "5号线"
+        "5号线",
+        "5号线(2号线)"
       ]
     },
     {
@@ -215,6 +216,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "1号线",
         "9号线"
       ]
@@ -252,6 +254,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "12号线",
         "1号线"
       ]
@@ -645,6 +648,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "2号线"
       ]
     },
@@ -700,6 +704,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "2号线"
       ]
     },
@@ -769,7 +774,7 @@
       "sequence": 27,
       "is_transfer": true,
       "transfer_lines": [
-        "10号线",
+        "10号线(2号线)",
         "2号线",
         "市域机场线"
       ]
@@ -783,7 +788,7 @@
       "sequence": 28,
       "is_transfer": true,
       "transfer_lines": [
-        "10号线",
+        "10号线(2号线)",
         "17号线",
         "2号线"
       ]
@@ -1031,6 +1036,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "14号线",
         "3号线",
         "4号线"
@@ -1087,6 +1093,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "3号线",
         "4号线"
       ]
@@ -1176,6 +1183,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "3号线",
         "4号线"
       ]
@@ -1231,6 +1239,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "14号线",
         "3号线",
         "4号线"
@@ -1300,6 +1309,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "4号线"
       ]
     },
@@ -1489,7 +1499,8 @@
       "is_transfer": true,
       "transfer_lines": [
         "1号线",
-        "5号线"
+        "5号线",
+        "5号线(2号线)"
       ]
     },
     {
@@ -1499,8 +1510,11 @@
       "latitude": 31.09825,
       "line_name": "5号线",
       "sequence": 1,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "5号线",
+        "5号线(2号线)"
+      ]
     },
     {
       "station_name": "银都路",
@@ -1509,8 +1523,11 @@
       "latitude": 31.089345,
       "line_name": "5号线",
       "sequence": 2,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "5号线",
+        "5号线(2号线)"
+      ]
     },
     {
       "station_name": "颛桥",
@@ -1519,8 +1536,11 @@
       "latitude": 31.067013,
       "line_name": "5号线",
       "sequence": 3,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "5号线",
+        "5号线(2号线)"
+      ]
     },
     {
       "station_name": "北桥",
@@ -1529,8 +1549,11 @@
       "latitude": 31.045112,
       "line_name": "5号线",
       "sequence": 4,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "5号线",
+        "5号线(2号线)"
+      ]
     },
     {
       "station_name": "剑川路",
@@ -1539,8 +1562,11 @@
       "latitude": 31.026483,
       "line_name": "5号线",
       "sequence": 5,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "5号线",
+        "5号线(2号线)"
+      ]
     },
     {
       "station_name": "东川路",
@@ -1549,8 +1575,11 @@
       "latitude": 31.018197,
       "line_name": "5号线",
       "sequence": 6,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "5号线",
+        "5号线(2号线)"
+      ]
     },
     {
       "station_name": "金平路",
@@ -1597,12 +1626,13 @@
       "original_name": "莘庄",
       "longitude": 121.385373,
       "latitude": 31.111152,
-      "line_name": "5号线",
+      "line_name": "5号线(2号线)",
       "sequence": 0,
       "is_transfer": true,
       "transfer_lines": [
         "1号线",
-        "5号线"
+        "5号线",
+        "5号线(2号线)"
       ]
     },
     {
@@ -1610,67 +1640,85 @@
       "original_name": "春申路",
       "longitude": 121.385818,
       "latitude": 31.09825,
-      "line_name": "5号线",
+      "line_name": "5号线(2号线)",
       "sequence": 1,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "5号线",
+        "5号线(2号线)"
+      ]
     },
     {
       "station_name": "银都路",
       "original_name": "银都路",
       "longitude": 121.390264,
       "latitude": 31.089345,
-      "line_name": "5号线",
+      "line_name": "5号线(2号线)",
       "sequence": 2,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "5号线",
+        "5号线(2号线)"
+      ]
     },
     {
       "station_name": "颛桥",
       "original_name": "颛桥",
       "longitude": 121.401868,
       "latitude": 31.067013,
-      "line_name": "5号线",
+      "line_name": "5号线(2号线)",
       "sequence": 3,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "5号线",
+        "5号线(2号线)"
+      ]
     },
     {
       "station_name": "北桥",
       "original_name": "北桥",
       "longitude": 121.410054,
       "latitude": 31.045112,
-      "line_name": "5号线",
+      "line_name": "5号线(2号线)",
       "sequence": 4,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "5号线",
+        "5号线(2号线)"
+      ]
     },
     {
       "station_name": "剑川路",
       "original_name": "剑川路",
       "longitude": 121.416582,
       "latitude": 31.026483,
-      "line_name": "5号线",
+      "line_name": "5号线(2号线)",
       "sequence": 5,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "5号线",
+        "5号线(2号线)"
+      ]
     },
     {
       "station_name": "东川路",
       "original_name": "东川路",
       "longitude": 121.419901,
       "latitude": 31.018197,
-      "line_name": "5号线",
+      "line_name": "5号线(2号线)",
       "sequence": 6,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "5号线",
+        "5号线(2号线)"
+      ]
     },
     {
       "station_name": "江川路",
       "original_name": "江川路",
       "longitude": 121.423474,
       "latitude": 31.005428,
-      "line_name": "5号线",
+      "line_name": "5号线(2号线)",
       "sequence": 7,
       "is_transfer": false,
       "transfer_lines": []
@@ -1680,7 +1728,7 @@
       "original_name": "西渡",
       "longitude": 121.432441,
       "latitude": 30.98935,
-      "line_name": "5号线",
+      "line_name": "5号线(2号线)",
       "sequence": 8,
       "is_transfer": false,
       "transfer_lines": []
@@ -1690,7 +1738,7 @@
       "original_name": "萧塘",
       "longitude": 121.441857,
       "latitude": 30.965888,
-      "line_name": "5号线",
+      "line_name": "5号线(2号线)",
       "sequence": 9,
       "is_transfer": false,
       "transfer_lines": []
@@ -1700,7 +1748,7 @@
       "original_name": "奉浦大道",
       "longitude": 121.448984,
       "latitude": 30.942055,
-      "line_name": "5号线",
+      "line_name": "5号线(2号线)",
       "sequence": 10,
       "is_transfer": false,
       "transfer_lines": []
@@ -1710,7 +1758,7 @@
       "original_name": "环城东路",
       "longitude": 121.463204,
       "latitude": 30.931168,
-      "line_name": "5号线",
+      "line_name": "5号线(2号线)",
       "sequence": 11,
       "is_transfer": false,
       "transfer_lines": []
@@ -1720,7 +1768,7 @@
       "original_name": "望园路",
       "longitude": 121.48358,
       "latitude": 30.93194,
-      "line_name": "5号线",
+      "line_name": "5号线(2号线)",
       "sequence": 12,
       "is_transfer": false,
       "transfer_lines": []
@@ -1730,7 +1778,7 @@
       "original_name": "金海湖",
       "longitude": 121.492506,
       "latitude": 30.928805,
-      "line_name": "5号线",
+      "line_name": "5号线(2号线)",
       "sequence": 13,
       "is_transfer": false,
       "transfer_lines": []
@@ -1740,7 +1788,7 @@
       "original_name": "奉贤新城",
       "longitude": 121.49629,
       "latitude": 30.913916,
-      "line_name": "5号线",
+      "line_name": "5号线(2号线)",
       "sequence": 14,
       "is_transfer": false,
       "transfer_lines": []
@@ -1755,6 +1803,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "6号线",
         "8号线"
       ]
@@ -2052,6 +2101,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "6号线"
       ]
     },
@@ -2499,6 +2549,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "6号线",
         "8号线"
       ]
@@ -2585,6 +2636,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "8号线"
       ]
     },
@@ -2681,6 +2733,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "8号线"
       ]
     },
@@ -2983,6 +3036,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "1号线",
         "9号线"
       ]
@@ -3164,8 +3218,11 @@
       "latitude": 31.351311,
       "line_name": "10号线",
       "sequence": 0,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "港城路",
@@ -3177,6 +3234,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "6号线"
       ]
     },
@@ -3187,8 +3245,11 @@
       "latitude": 31.352622,
       "line_name": "10号线",
       "sequence": 2,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "高桥西",
@@ -3197,8 +3258,11 @@
       "latitude": 31.351489,
       "line_name": "10号线",
       "sequence": 3,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "双江路",
@@ -3207,8 +3271,11 @@
       "latitude": 31.353601,
       "line_name": "10号线",
       "sequence": 4,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "国帆路",
@@ -3217,8 +3284,11 @@
       "latitude": 31.339548,
       "line_name": "10号线",
       "sequence": 5,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "新江湾城",
@@ -3227,8 +3297,11 @@
       "latitude": 31.328496,
       "line_name": "10号线",
       "sequence": 6,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "殷高东路",
@@ -3237,8 +3310,11 @@
       "latitude": 31.321768,
       "line_name": "10号线",
       "sequence": 7,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "三门路",
@@ -3247,8 +3323,11 @@
       "latitude": 31.313214,
       "line_name": "10号线",
       "sequence": 8,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "江湾体育场",
@@ -3257,8 +3336,11 @@
       "latitude": 31.304293,
       "line_name": "10号线",
       "sequence": 9,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "五角场",
@@ -3267,8 +3349,11 @@
       "latitude": 31.298043,
       "line_name": "10号线",
       "sequence": 10,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "国权路",
@@ -3280,6 +3365,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "18号线"
       ]
     },
@@ -3290,8 +3376,11 @@
       "latitude": 31.282086,
       "line_name": "10号线",
       "sequence": 12,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "四平路",
@@ -3303,6 +3392,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "8号线"
       ]
     },
@@ -3313,8 +3403,11 @@
       "latitude": 31.268431,
       "line_name": "10号线",
       "sequence": 14,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "海伦路",
@@ -3326,6 +3419,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "4号线"
       ]
     },
@@ -3336,8 +3430,11 @@
       "latitude": 31.252035,
       "line_name": "10号线",
       "sequence": 16,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "天潼路",
@@ -3349,6 +3446,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "12号线"
       ]
     },
@@ -3362,6 +3460,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "2号线"
       ]
     },
@@ -3375,6 +3474,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "14号线"
       ]
     },
@@ -3388,6 +3488,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "8号线"
       ]
     },
@@ -3401,6 +3502,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "13号线"
       ]
     },
@@ -3414,6 +3516,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "12号线",
         "1号线"
       ]
@@ -3425,8 +3528,11 @@
       "latitude": 31.20796,
       "line_name": "10号线",
       "sequence": 23,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "交通大学",
@@ -3438,7 +3544,9 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
-        "11号线"
+        "10号线(2号线)",
+        "11号线",
+        "11号线(2号线)"
       ]
     },
     {
@@ -3451,6 +3559,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "3号线",
         "4号线"
       ]
@@ -3462,8 +3571,11 @@
       "latitude": 31.19654,
       "line_name": "10号线",
       "sequence": 26,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "伊犁路",
@@ -3472,8 +3584,11 @@
       "latitude": 31.19888,
       "line_name": "10号线",
       "sequence": 27,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "水城路",
@@ -3482,8 +3597,11 @@
       "latitude": 31.199482,
       "line_name": "10号线",
       "sequence": 28,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "龙溪路",
@@ -3492,8 +3610,11 @@
       "latitude": 31.1944,
       "line_name": "10号线",
       "sequence": 29,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "龙柏新村",
@@ -3530,21 +3651,25 @@
       "original_name": "基隆路",
       "longitude": 121.590411,
       "latitude": 31.351311,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 0,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "港城路",
       "original_name": "港城路",
       "longitude": 121.575017,
       "latitude": 31.353223,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 1,
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "6号线"
       ]
     },
@@ -3553,101 +3678,129 @@
       "original_name": "高桥",
       "longitude": 121.562971,
       "latitude": 31.352622,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 2,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "高桥西",
       "original_name": "高桥西",
       "longitude": 121.54928,
       "latitude": 31.351489,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 3,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "双江路",
       "original_name": "双江路",
       "longitude": 121.539425,
       "latitude": 31.353601,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 4,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "国帆路",
       "original_name": "国帆路",
       "longitude": 121.513168,
       "latitude": 31.339548,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 5,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "新江湾城",
       "original_name": "新江湾城",
       "longitude": 121.506951,
       "latitude": 31.328496,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 6,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "殷高东路",
       "original_name": "殷高东路",
       "longitude": 121.506797,
       "latitude": 31.321768,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 7,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "三门路",
       "original_name": "三门路",
       "longitude": 121.50834,
       "latitude": 31.313214,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 8,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "江湾体育场",
       "original_name": "江湾体育场",
       "longitude": 121.513314,
       "latitude": 31.304293,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 9,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "五角场",
       "original_name": "五角场",
       "longitude": 121.514632,
       "latitude": 31.298043,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 10,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "国权路",
       "original_name": "国权路",
       "longitude": 121.510024,
       "latitude": 31.289276,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 11,
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "18号线"
       ]
     },
@@ -3656,21 +3809,25 @@
       "original_name": "同济大学",
       "longitude": 121.506357,
       "latitude": 31.282086,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 12,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "四平路",
       "original_name": "四平路",
       "longitude": 121.501488,
       "latitude": 31.27488,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 13,
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "8号线"
       ]
     },
@@ -3679,21 +3836,25 @@
       "original_name": "邮电新村",
       "longitude": 121.494247,
       "latitude": 31.268431,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 14,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "海伦路",
       "original_name": "海伦路",
       "longitude": 121.488697,
       "latitude": 31.259303,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 15,
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "4号线"
       ]
     },
@@ -3702,21 +3863,25 @@
       "original_name": "四川北路",
       "longitude": 121.484208,
       "latitude": 31.252035,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 16,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "天潼路",
       "original_name": "天潼路",
       "longitude": 121.482321,
       "latitude": 31.243815,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 17,
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "12号线"
       ]
     },
@@ -3725,11 +3890,12 @@
       "original_name": "南京东路",
       "longitude": 121.484628,
       "latitude": 31.238101,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 18,
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "2号线"
       ]
     },
@@ -3738,11 +3904,12 @@
       "original_name": "豫园",
       "longitude": 121.487426,
       "latitude": 31.228005,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 19,
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "14号线"
       ]
     },
@@ -3751,11 +3918,12 @@
       "original_name": "老西门",
       "longitude": 121.483793,
       "latitude": 31.219014,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 20,
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "8号线"
       ]
     },
@@ -3764,11 +3932,12 @@
       "original_name": "一大会址·新天地",
       "longitude": 121.475182,
       "latitude": 31.216367,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 21,
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "13号线"
       ]
     },
@@ -3777,11 +3946,12 @@
       "original_name": "陕西南路",
       "longitude": 121.458741,
       "latitude": 31.215148,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 22,
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "12号线",
         "1号线"
       ]
@@ -3791,22 +3961,27 @@
       "original_name": "上海图书馆",
       "longitude": 121.444363,
       "latitude": 31.20796,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 23,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "交通大学",
       "original_name": "交通大学",
       "longitude": 121.435253,
       "latitude": 31.202213,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 24,
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
-        "11号线"
+        "10号线(2号线)",
+        "11号线",
+        "11号线(2号线)"
       ]
     },
     {
@@ -3814,11 +3989,12 @@
       "original_name": "虹桥路",
       "longitude": 121.420814,
       "latitude": 31.197524,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 25,
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "3号线",
         "4号线"
       ]
@@ -3828,47 +4004,59 @@
       "original_name": "宋园路",
       "longitude": 121.41208,
       "latitude": 31.19654,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 26,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "伊犁路",
       "original_name": "伊犁路",
       "longitude": 121.403899,
       "latitude": 31.19888,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 27,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "水城路",
       "original_name": "水城路",
       "longitude": 121.392259,
       "latitude": 31.199482,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 28,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "龙溪路",
       "original_name": "龙溪路",
       "longitude": 121.380034,
       "latitude": 31.1944,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 29,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "10号线",
+        "10号线(2号线)"
+      ]
     },
     {
       "station_name": "上海动物园",
       "original_name": "上海动物园",
       "longitude": 121.368137,
       "latitude": 31.190246,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 30,
       "is_transfer": false,
       "transfer_lines": []
@@ -3878,7 +4066,7 @@
       "original_name": "虹桥1号航站楼",
       "longitude": 121.347371,
       "latitude": 31.191363,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 31,
       "is_transfer": false,
       "transfer_lines": []
@@ -3888,11 +4076,11 @@
       "original_name": "虹桥2号航站楼",
       "longitude": 121.324443,
       "latitude": 31.194055,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 32,
       "is_transfer": true,
       "transfer_lines": [
-        "10号线",
+        "10号线(2号线)",
         "2号线",
         "市域机场线"
       ]
@@ -3902,11 +4090,11 @@
       "original_name": "虹桥火车站",
       "longitude": 121.31895,
       "latitude": 31.194022,
-      "line_name": "10号线",
+      "line_name": "10号线(2号线)",
       "sequence": 33,
       "is_transfer": true,
       "transfer_lines": [
-        "10号线",
+        "10号线(2号线)",
         "17号线",
         "2号线"
       ]
@@ -3948,8 +4136,11 @@
       "latitude": 31.330062,
       "line_name": "11号线",
       "sequence": 3,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "马陆",
@@ -3958,8 +4149,11 @@
       "latitude": 31.319675,
       "line_name": "11号线",
       "sequence": 4,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "陈翔公路",
@@ -3968,8 +4162,11 @@
       "latitude": 31.306484,
       "line_name": "11号线",
       "sequence": 5,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "南翔",
@@ -3978,8 +4175,11 @@
       "latitude": 31.296952,
       "line_name": "11号线",
       "sequence": 6,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "桃浦新村",
@@ -3988,8 +4188,11 @@
       "latitude": 31.281603,
       "line_name": "11号线",
       "sequence": 7,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "武威路",
@@ -3998,8 +4201,11 @@
       "latitude": 31.276646,
       "line_name": "11号线",
       "sequence": 8,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "祁连山路",
@@ -4008,8 +4214,11 @@
       "latitude": 31.27165,
       "line_name": "11号线",
       "sequence": 9,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "李子园",
@@ -4018,8 +4227,11 @@
       "latitude": 31.26902,
       "line_name": "11号线",
       "sequence": 10,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "上海西站",
@@ -4031,6 +4243,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "15号线"
       ]
     },
@@ -4044,6 +4257,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "14号线"
       ]
     },
@@ -4054,8 +4268,11 @@
       "latitude": 31.24185,
       "line_name": "11号线",
       "sequence": 13,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "曹杨路",
@@ -4067,6 +4284,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "14号线",
         "3号线",
         "4号线"
@@ -4082,6 +4300,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "13号线"
       ]
     },
@@ -4095,6 +4314,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "2号线"
       ]
     },
@@ -4108,7 +4328,9 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
-        "11号线"
+        "10号线(2号线)",
+        "11号线",
+        "11号线(2号线)"
       ]
     },
     {
@@ -4121,6 +4343,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "1号线",
         "9号线"
       ]
@@ -4132,8 +4355,11 @@
       "latitude": 31.179123,
       "line_name": "11号线",
       "sequence": 19,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "龙华",
@@ -4145,6 +4371,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "12号线"
       ]
     },
@@ -4155,8 +4382,11 @@
       "latitude": 31.166488,
       "line_name": "11号线",
       "sequence": 21,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "龙耀路",
@@ -4165,8 +4395,11 @@
       "latitude": 31.15972,
       "line_name": "11号线",
       "sequence": 22,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "东方体育中心",
@@ -4178,6 +4411,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "6号线",
         "8号线"
       ]
@@ -4189,8 +4423,11 @@
       "latitude": 31.143224,
       "line_name": "11号线",
       "sequence": 24,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "三林东",
@@ -4199,8 +4436,11 @@
       "latitude": 31.146459,
       "line_name": "11号线",
       "sequence": 25,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "浦三路",
@@ -4209,8 +4449,11 @@
       "latitude": 31.150861,
       "line_name": "11号线",
       "sequence": 26,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "康恒路",
@@ -4219,8 +4462,11 @@
       "latitude": 31.154229,
       "line_name": "11号线",
       "sequence": 27,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "御桥",
@@ -4232,6 +4478,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "18号线"
       ]
     },
@@ -4245,6 +4492,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "16号线"
       ]
     },
@@ -4255,8 +4503,11 @@
       "latitude": 31.138128,
       "line_name": "11号线",
       "sequence": 30,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "康新公路",
@@ -4265,8 +4516,11 @@
       "latitude": 31.130439,
       "line_name": "11号线",
       "sequence": 31,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "迪士尼",
@@ -4275,49 +4529,62 @@
       "latitude": 31.141263,
       "line_name": "11号线",
       "sequence": 32,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "迪士尼",
       "original_name": "迪士尼",
       "longitude": 121.667959,
       "latitude": 31.141263,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 0,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "康新公路",
       "original_name": "康新公路",
       "longitude": 121.617199,
       "latitude": 31.130439,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 1,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "秀沿路",
       "original_name": "秀沿路",
       "longitude": 121.59839,
       "latitude": 31.138128,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 2,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "罗山路",
       "original_name": "罗山路",
       "longitude": 121.593152,
       "latitude": 31.153259,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 3,
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "16号线"
       ]
     },
@@ -4326,11 +4593,12 @@
       "original_name": "御桥",
       "longitude": 121.570914,
       "latitude": 31.158131,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 4,
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "18号线"
       ]
     },
@@ -4339,51 +4607,64 @@
       "original_name": "康恒路",
       "longitude": 121.553699,
       "latitude": 31.154229,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 5,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "浦三路",
       "original_name": "浦三路",
       "longitude": 121.539005,
       "latitude": 31.150861,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 6,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "三林东",
       "original_name": "三林东",
       "longitude": 121.522999,
       "latitude": 31.146459,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 7,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "三林",
       "original_name": "三林",
       "longitude": 121.511796,
       "latitude": 31.143224,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 8,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "东方体育中心",
       "original_name": "东方体育中心",
       "longitude": 121.480304,
       "latitude": 31.153366,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 9,
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "6号线",
         "8号线"
       ]
@@ -4393,31 +4674,38 @@
       "original_name": "龙耀路",
       "longitude": 121.459702,
       "latitude": 31.15972,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 10,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "云锦路",
       "original_name": "云锦路",
       "longitude": 121.458519,
       "latitude": 31.166488,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 11,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "龙华",
       "original_name": "龙华",
       "longitude": 121.452958,
       "latitude": 31.172672,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 12,
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "12号线"
       ]
     },
@@ -4426,21 +4714,25 @@
       "original_name": "上海游泳馆",
       "longitude": 121.441424,
       "latitude": 31.179123,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 13,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "徐家汇",
       "original_name": "徐家汇",
       "longitude": 121.436603,
       "latitude": 31.195514,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 14,
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "1号线",
         "9号线"
       ]
@@ -4450,12 +4742,14 @@
       "original_name": "交通大学",
       "longitude": 121.435253,
       "latitude": 31.202213,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 15,
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
-        "11号线"
+        "10号线(2号线)",
+        "11号线",
+        "11号线(2号线)"
       ]
     },
     {
@@ -4463,11 +4757,12 @@
       "original_name": "江苏路",
       "longitude": 121.430642,
       "latitude": 31.220411,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 16,
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "2号线"
       ]
     },
@@ -4476,11 +4771,12 @@
       "original_name": "隆德路",
       "longitude": 121.423576,
       "latitude": 31.230509,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 17,
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "13号线"
       ]
     },
@@ -4489,11 +4785,12 @@
       "original_name": "曹杨路",
       "longitude": 121.417701,
       "latitude": 31.239302,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 18,
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "14号线",
         "3号线",
         "4号线"
@@ -4504,21 +4801,25 @@
       "original_name": "枫桥路",
       "longitude": 121.411402,
       "latitude": 31.24185,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 19,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "真如",
       "original_name": "真如",
       "longitude": 121.407219,
       "latitude": 31.250767,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 20,
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "14号线"
       ]
     },
@@ -4527,11 +4828,12 @@
       "original_name": "上海西站",
       "longitude": 121.400926,
       "latitude": 31.262693,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 21,
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "15号线"
       ]
     },
@@ -4540,87 +4842,111 @@
       "original_name": "李子园",
       "longitude": 121.389969,
       "latitude": 31.26902,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 22,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "祁连山路",
       "original_name": "祁连山路",
       "longitude": 121.376035,
       "latitude": 31.27165,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 23,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "武威路",
       "original_name": "武威路",
       "longitude": 121.364678,
       "latitude": 31.276646,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 24,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "桃浦新村",
       "original_name": "桃浦新村",
       "longitude": 121.349623,
       "latitude": 31.281603,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 25,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "南翔",
       "original_name": "南翔",
       "longitude": 121.323141,
       "latitude": 31.296952,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 26,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "陈翔公路",
       "original_name": "陈翔公路",
       "longitude": 121.306787,
       "latitude": 31.306484,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 27,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "马陆",
       "original_name": "马陆",
       "longitude": 121.276906,
       "latitude": 31.319675,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 28,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "嘉定新城",
       "original_name": "嘉定新城",
       "longitude": 121.254294,
       "latitude": 31.330062,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 29,
-      "is_transfer": false,
-      "transfer_lines": []
+      "is_transfer": true,
+      "transfer_lines": [
+        "11号线",
+        "11号线(2号线)"
+      ]
     },
     {
       "station_name": "上海赛车场",
       "original_name": "上海赛车场",
       "longitude": 121.226098,
       "latitude": 31.331898,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 30,
       "is_transfer": false,
       "transfer_lines": []
@@ -4630,7 +4956,7 @@
       "original_name": "昌吉东路",
       "longitude": 121.200384,
       "latitude": 31.29362,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 31,
       "is_transfer": false,
       "transfer_lines": []
@@ -4640,7 +4966,7 @@
       "original_name": "上海汽车城",
       "longitude": 121.180742,
       "latitude": 31.285403,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 32,
       "is_transfer": false,
       "transfer_lines": []
@@ -4650,7 +4976,7 @@
       "original_name": "安亭",
       "longitude": 121.161985,
       "latitude": 31.28849,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 33,
       "is_transfer": false,
       "transfer_lines": []
@@ -4660,7 +4986,7 @@
       "original_name": "兆丰路",
       "longitude": 121.150315,
       "latitude": 31.289048,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 34,
       "is_transfer": false,
       "transfer_lines": []
@@ -4670,7 +4996,7 @@
       "original_name": "光明路",
       "longitude": 121.117186,
       "latitude": 31.29621,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 35,
       "is_transfer": false,
       "transfer_lines": []
@@ -4680,7 +5006,7 @@
       "original_name": "花桥",
       "longitude": 121.104407,
       "latitude": 31.29879,
-      "line_name": "11号线",
+      "line_name": "11号线(2号线)",
       "sequence": 36,
       "is_transfer": false,
       "transfer_lines": []
@@ -4794,6 +5120,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "12号线"
       ]
     },
@@ -4846,6 +5173,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "12号线",
         "1号线"
       ]
@@ -4901,6 +5229,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "12号线"
       ]
     },
@@ -5143,6 +5472,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "13号线"
       ]
     },
@@ -5240,6 +5570,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "13号线"
       ]
     },
@@ -5504,6 +5835,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "14号线"
       ]
     },
@@ -5527,6 +5859,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "14号线",
         "3号线",
         "4号线"
@@ -5605,6 +5938,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "14号线"
       ]
     },
@@ -5839,6 +6173,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "15号线"
       ]
     },
@@ -6123,6 +6458,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "16号线"
       ]
     },
@@ -6235,7 +6571,7 @@
       "sequence": 0,
       "is_transfer": true,
       "transfer_lines": [
-        "10号线",
+        "10号线(2号线)",
         "17号线",
         "2号线"
       ]
@@ -6479,6 +6815,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "10号线",
+        "10号线(2号线)",
         "18号线"
       ]
     },
@@ -6646,6 +6983,7 @@
       "is_transfer": true,
       "transfer_lines": [
         "11号线",
+        "11号线(2号线)",
         "18号线"
       ]
     },
@@ -6821,7 +7159,7 @@
       "sequence": 0,
       "is_transfer": true,
       "transfer_lines": [
-        "10号线",
+        "10号线(2号线)",
         "2号线",
         "市域机场线"
       ]

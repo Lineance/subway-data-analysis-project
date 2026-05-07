@@ -82,28 +82,39 @@ def insert_city_data(conn: sqlite3.Connection, city_code: str, data: dict):
     cursor = conn.cursor()
     city_name = CITY_NAME_MAP.get(city_code, city_code)
 
+    # 先删除该城市的旧数据
+    cursor.execute(
+        "DELETE FROM line_station WHERE line_id IN (SELECT line_id FROM lines WHERE city_code = ?)",
+        (city_code,),
+    )
+    cursor.execute("DELETE FROM lines WHERE city_code = ?", (city_code,))
+    cursor.execute("DELETE FROM stations WHERE city_code = ?", (city_code,))
+    cursor.execute("DELETE FROM cities WHERE city_code = ?", (city_code,))
+
     transfer_count = sum(1 for s in data["stations"] if s.get("is_transfer"))
     unique_stations = len(set(s["station_name"] for s in data["stations"]))
 
     cursor.execute(
         "INSERT OR REPLACE INTO cities (city_code, city_name, line_count, station_count) VALUES (?, ?, ?, ?)",
-        (city_code, city_name, len(data["lines"]), unique_stations)
+        (city_code, city_name, len(data["lines"]), unique_stations),
     )
 
     for line in data["lines"]:
         cursor.execute(
             "INSERT INTO lines (city_code, line_name, line_color, station_count) VALUES (?, ?, ?, ?)",
-            (city_code, line["line_name"], line["line_color"], line["station_count"])
+            (city_code, line["line_name"], line["line_color"], line["station_count"]),
         )
         line_id = cursor.lastrowid
 
-        line_stations = [s for s in data["stations"] if s["line_name"] == line["line_name"]]
+        line_stations = [
+            s for s in data["stations"] if s["line_name"] == line["line_name"]
+        ]
         line_stations.sort(key=lambda x: x["sequence"])
 
         for station in line_stations:
             cursor.execute(
                 "SELECT station_id FROM stations WHERE city_code = ? AND station_name = ?",
-                (city_code, station["station_name"])
+                (city_code, station["station_name"]),
             )
             row = cursor.fetchone()
 
@@ -118,14 +129,16 @@ def insert_city_data(conn: sqlite3.Connection, city_code: str, data: dict):
                         station["longitude"],
                         station["latitude"],
                         1 if station.get("is_transfer") else 0,
-                        json.dumps(station.get("transfer_lines", []), ensure_ascii=False)
-                    )
+                        json.dumps(
+                            station.get("transfer_lines", []), ensure_ascii=False
+                        ),
+                    ),
                 )
                 station_id = cursor.lastrowid
 
             cursor.execute(
                 "INSERT INTO line_station (line_id, station_id, sequence) VALUES (?, ?, ?)",
-                (line_id, station_id, station["sequence"])
+                (line_id, station_id, station["sequence"]),
             )
 
     conn.commit()
@@ -141,7 +154,9 @@ def import_all():
         print("错误: data/processed/ 目录不存在，请先运行 cleaner.py")
         return
 
-    files = [f.replace(".json", "") for f in os.listdir(PROCESSED_DIR) if f.endswith(".json")]
+    files = [
+        f.replace(".json", "") for f in os.listdir(PROCESSED_DIR) if f.endswith(".json")
+    ]
     print(f"发现 {len(files)} 个城市数据\n")
 
     conn = sqlite3.connect(DB_PATH)
